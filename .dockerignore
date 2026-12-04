@@ -1,0 +1,10 @@
+node_modules
+collector/node_modules
+collector/.env
+collector/.profile
+.env*
+.dev.vars*
+.git
+.wrangler
+.sites-runtime
+dist

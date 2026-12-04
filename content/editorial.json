@@ -1,0 +1,1087 @@
+{
+  "en": {
+    "ui": {
+      "guides": "Reset guides",
+      "reports": "Community reports",
+      "home": "Reset tracker",
+      "intro": "Clear answers about Antigravity reset times, quota limits, and public announcements.",
+      "updated": "Reviewed",
+      "sources": "Sources",
+      "related": "Keep reading",
+      "all": "All reports",
+      "quota": "Quota",
+      "performance": "Performance",
+      "experience": "Experience",
+      "userReport": "User report",
+      "readSource": "Read original",
+      "context": "Context",
+      "caution": "What this does not prove",
+      "methodTitle": "How we select reports",
+      "method": "We select public, first-hand accounts with a source, date, and useful context. These are individual experiences, not a representative survey or confirmed incidents. Translations and editorial summaries preserve the attribution.",
+      "nextTitle": "What happens next",
+      "next": "We update the same collection when new evidence or a follow-up appears. A separate topic page needs multiple independent sources, clear scope, and an original explanation; one complaint is not enough.",
+      "back": "All guides",
+      "reportIntro": "First-hand experiences, with dates, context, and the limits of what they tell us."
+    },
+    "guides": [
+      {
+        "slug": "antigravity-quota-reset-time",
+        "title": "Antigravity reset time: when does your quota refresh?",
+        "description": "Understand personal quota refreshes, weekly limits, and public Antigravity reset announcements.",
+        "answer": "Your personal refresh time comes from your account’s usage panel. A public all-user reset announcement is a separate event; this tracker’s timer measures elapsed time since an announcement.",
+        "sections": [
+          {
+            "title": "Find the time that applies to you",
+            "body": "Open model usage in Antigravity Settings. In the CLI, open /usage or /quota. Record the affected model and the refresh time shown for your account. That is more useful than copying another user’s countdown. [usage]"
+          },
+          {
+            "title": "A short window can coexist with a weekly limit",
+            "body": "A short-window refresh does not necessarily restore access after a weekly cap is reached. Compare both windows in the usage panel, alongside your current plan and available model. [plans]"
+          },
+          {
+            "title": "Read the tracker correctly",
+            "body": "Select the date beneath the homepage timer to switch between Silicon Valley time (PST or PDT) and your local time. The history calendar uses your browser’s time zone, so the same announcement can fall on different dates. The clock counts from the announcement. Check your account’s usage panel for your own refresh time."
+          },
+          {
+            "title": "If the expected refresh passes",
+            "body": "Check the same model and window again, and record the exact message and time zone. Continue with the quota-exceeded guide if the displayed balance and availability still disagree."
+          }
+        ]
+      },
+      {
+        "slug": "gemini-reset",
+        "title": "Gemini Reset: Latest Dates and Quota Refresh Times",
+        "description": "See the latest verified Gemini quota reset in Antigravity, with dates and original announcements. Compare refresh times for Antigravity, Gemini Apps and API.",
+        "answer": "Antigravity publishes occasional Gemini quota resets. Your regular refresh time depends on which product you use and which usage limit you reached.",
+        "sections": [
+          {
+            "title": "Why am I still limited after five hours?",
+            "body": "A weekly cap can still block access after a short window refreshes. Confirm the product, model, plan and both usage windows before assuming the refresh failed. Antigravity’s detailed limits guide explains the paid-plan and trial distinctions. [plans]"
+          },
+          {
+            "title": "What if Gemini quota has not reset at the displayed time?",
+            "body": "Capture the exact message, model, account plan, displayed refresh time and time zone. Recheck the product’s usage panel. For API errors, identify which rate limit was exceeded in the correct project; a daily refresh does not remove a per-minute limit. Use our Antigravity quota-exceeded guide if that is where the error appears. [geminiApi]"
+          },
+          {
+            "title": "Can I reset Gemini quota by starting a new chat?",
+            "body": "A new conversation changes the conversation context; it is not an account-quota reset control. Google describes usage limits in terms of compute and plan, while API limits apply to a project. Deleting chats, reinstalling a client or replacing an API key should not be presented as a verified way to restore quota. [geminiApps] [geminiApi]"
+          },
+          {
+            "title": "Can this tracker predict the next Gemini reset?",
+            "body": "No confirmed public-announcement schedule is available here. The homepage clock measures time since the latest recorded Antigravity reset, not time until the next one. Use your own usage panel for scheduled personal refreshes and the linked original announcements for public reset events."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-quota-exceeded",
+        "title": "Antigravity quota exceeded or not resetting: what to check",
+        "description": "A practical checklist for a quota limit message or a refresh that appears delayed.",
+        "answer": "Start with the exact model, account plan, and limit window. A quota message alone does not establish that a reset failed.",
+        "sections": [
+          {
+            "title": "Capture the message before changing anything",
+            "body": "Save the exact wording, time, time zone, client version, plan, and selected model. Note whether it says quota exceeded, no capacity, or something else. Those are different observations; avoid treating all of them as a reset failure."
+          },
+          {
+            "title": "Check your account’s own usage",
+            "body": "Open Settings → model usage, or /usage in the CLI. Compare the short and weekly windows. Refreshing the panel retrieves quota information; it is not a command to replenish quota. [usage]"
+          },
+          {
+            "title": "Compare the announcement’s scope",
+            "body": "An announcement may name specific models or a group of users. Check the source and timestamp before assuming it applies to your account. Another user regaining access is useful context, but does not verify your own balance."
+          },
+          {
+            "title": "Escalate with reproducible details",
+            "body": "If the account view and actual access still conflict, use the product’s feedback or support options with the details you saved. Redact private logs. Reinstalling, deleting local files, or repeatedly retrying has no demonstrated universal reset benefit; this site does not promise a workaround."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-usage-limits",
+        "title": "Antigravity usage limits: short windows and weekly caps",
+        "description": "How to read quota windows and understand why different tasks consume different amounts.",
+        "answer": "Read usage by model and window, rather than assuming a fixed number of prompts or a universal daily reset.",
+        "sections": [
+          {
+            "title": "Treat plan rules as a baseline",
+            "body": "Checked November 24, 2026: Google lists five-hour refreshes and weekly limits for Ultra and paid Pro, while free and AI Plus baseline quota refreshes weekly. Model access and capacity vary by plan. Check your account’s usage panel for the time that actually applies to you. [plans]"
+          },
+          {
+            "title": "Distinguish paid Pro from a Pro trial",
+            "body": "Standard free and promotional Pro trials do not have all paid Pro benefits. Eligible premium-device trials are an exception in Google’s plan documentation. Paid Pro has a shared Gemini allowance covering Neon, Carbon, Argon and Hydrogen. When reporting unavailable models, record whether the plan is paid, a trial or a promotion before assuming an account-sync fault. [plans]"
+          },
+          {
+            "title": "One prompt is not a fixed unit of work",
+            "body": "An agent may perform several reasoning and tool steps for one request. Comparing prompt counts without task complexity, model, and conversation context can be misleading. For your own comparison, keep these conditions similar and record usage before and after."
+          },
+          {
+            "title": "Does a custom CLI agent use more quota?",
+            "body": "Yes. In the Antigravity CLI repository, a collaborator explained that custom agents, plugin agents and their subagents draw quota at a higher rate. To use the standard rate with your own instructions, run the default agent and put the instructions in rules or skills. The reply did not specify a multiplier. [customAgents]"
+          },
+          {
+            "title": "Credits and baseline quota are different",
+            "body": "Paid overage credits are separate from baseline quota; review spending settings and terms before enabling them. [plans] The May 19 official announcement describes a shared Gemini quota drawn down according to API pricing, with comparable input/output/cache-token ratios. It does not give a fixed prompt count or verify community-reported model multipliers. [planChanges]"
+          },
+          {
+            "title": "Use reports as leads, not guarantees",
+            "body": "Community measurements can suggest a useful experiment. They do not establish a fixed multiplier for everyone. Separate personal observations from official rules and check the date and client version before applying a result."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-reset-announcements",
+        "title": "How we verify Antigravity reset announcements",
+        "description": "What our reset history records, what it excludes, and how to check the original source.",
+        "answer": "A recorded reset is a source-attributed public announcement. It is not a measurement of every account’s quota.",
+        "sections": [
+          {
+            "title": "Check author, wording, and scope",
+            "body": "We retain the source post URL, author, publication time, and affected models. A qualifying announcement explicitly describes a quota reset. Questions, requests for a reset, and personal anecdotes are not reset events."
+          },
+          {
+            "title": "Keep one record per announcement",
+            "body": "We deduplicate by source post ID. The timestamp represents publication, not the instant every account received quota. The same UTC event may fall on different calendar dates in different time zones."
+          },
+          {
+            "title": "Understand coverage gaps",
+            "body": "Collection depends on available sources and collectors. The homepage exposes the last successful check and monitor state; an offline or stale monitor cannot establish that no reset happened. This history may be incomplete. We do not predict a schedule from sparse records."
+          },
+          {
+            "title": "Separate three kinds of content",
+            "body": "Reset history contains announcements. Community prayers contain published requests. Community reports contain attributed user experiences. None of these grants us access to your Google account. If a record is wrong, compare its source and send the correction through the linked community."
+          }
+        ]
+      }
+    ]
+  },
+  "zh-CN": {
+    "ui": {
+      "guides": "重置指南",
+      "reports": "社区反馈",
+      "home": "重置监控",
+      "intro": "了解 Antigravity 的个人额度刷新时间、每周限制和公开重置公告。选择下方指南，查看用量面板、排查额度问题或核对公告来源。",
+      "updated": "核查日期",
+      "sources": "参考来源",
+      "related": "继续阅读",
+      "all": "全部反馈",
+      "quota": "额度",
+      "performance": "性能",
+      "experience": "使用体验",
+      "userReport": "用户反馈",
+      "readSource": "查看原帖",
+      "context": "使用背景",
+      "caution": "这条反馈不能证明什么",
+      "methodTitle": "我们如何筛选",
+      "method": "只收录有原始来源、日期和使用背景的公开亲身体验。这些是个人经历，不代表整体用户，也不等于已确认故障。译文和编辑整理保留来源归属。",
+      "nextTitle": "后续如何更新",
+      "next": "出现新证据或后续进展时更新同一页面。独立专题需有多个独立来源、明确范围和原创分析，一条抱怨不足以建立专题。",
+      "back": "所有指南",
+      "reportIntro": "查看公开的 Antigravity 使用经历，包括额度、模型和客户端表现。每条反馈附原始来源、日期和使用背景，便于了解其适用范围。"
+    },
+    "guides": [
+      {
+        "slug": "antigravity-quota-reset-time",
+        "title": "Antigravity 什么时候重置额度？",
+        "description": "区分个人额度刷新、每周限制与 Antigravity 全员重置公告。",
+        "answer": "个人刷新时间以你账户的用量面板为准。面向所有用户的公开重置是另一类事件；本站走表显示距公告发布经过了多久。",
+        "sections": [
+          {
+            "title": "查自己的刷新时间",
+            "body": "打开 Antigravity 设置中的模型用量。CLI 可输入 /usage 或 /quota。记下受限模型和账户显示的刷新时间，不要直接套用其他用户的倒计时。[usage]"
+          },
+          {
+            "title": "短周期刷新与每周限制可以同时存在",
+            "body": "达到每周上限后，一次短周期刷新不一定恢复使用。请同时查看两类额度、当前套餐与可用模型。[plans]"
+          },
+          {
+            "title": "正确理解本站计时",
+            "body": "首页计时器下方的日期默认显示硅谷时间（PST 或 PDT），点击可切换为本地时间。历史日历使用浏览器时区。同一条公告在两处可能相差一天。计时器从公告发布时开始走，个人额度的刷新时间请看账号用量面板。"
+          },
+          {
+            "title": "预计时间过后仍未恢复",
+            "body": "再次核对同一模型和额度窗口，保存报错原文、时间及时区。如果余额显示与实际可用状态不一致，继续阅读额度排查指南。"
+          }
+        ]
+      },
+      {
+        "slug": "gemini-reset",
+        "title": "Gemini 重置日期与额度刷新时间",
+        "description": "查看 Antigravity 最近几次已核验的 Gemini 额度重置日期、适用范围和公告原文，并了解 Gemini App、API 和 Antigravity 的额度刷新规则。",
+        "answer": "Antigravity 偶尔会公开宣布 Gemini 额度重置。个人额度何时恢复，取决于使用的产品和已达到的限额。",
+        "sections": [
+          {
+            "title": "为什么过了五小时还是不能用？",
+            "body": "短窗口恢复后，每周上限仍可能阻止继续使用。先确认产品、模型、套餐以及两个使用窗口，再判断是否恢复失败。本站的额度指南进一步解释了付费套餐与试用权益的区别。[plans]"
+          },
+          {
+            "title": "到了显示的时间，Gemini 额度还没恢复怎么办？",
+            "body": "记录完整报错、模型、账户套餐、显示的恢复时间和时区，然后重新查看对应产品的用量面板。API 用户应在正确的项目中确认触发了哪一项限制；每日额度恢复不会消除每分钟限制。若错误发生在 Antigravity，可继续查看本站的额度耗尽排查指南。[geminiApi]"
+          },
+          {
+            "title": "新建聊天可以手动重置 Gemini 额度吗？",
+            "body": "新建会话改变的是对话上下文，不是账户额度的重置开关。Google 将使用限制与计算量、套餐关联，API 则按项目限流。删除聊天、重装客户端或更换 API key 都不应被当成已经证实的额度恢复方法。[geminiApps] [geminiApi]"
+          },
+          {
+            "title": "本站能预测下一次 Gemini 重置吗？",
+            "body": "本站没有可确认的公开公告固定排期。首页计时表示距离最近一次已记录的 Antigravity 重置过去了多久，不是下一次重置的倒计时。个人定时恢复请看自己的用量面板，公开事件请看链接中的原始公告。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-quota-exceeded",
+        "title": "Antigravity 额度用完或没有重置，怎么办？",
+        "description": "额度超限或看起来延迟刷新时的排查步骤。",
+        "answer": "先确认具体模型、账户套餐和受限周期。看到额度提示，不等于已经确认重置失败。",
+        "sections": [
+          {
+            "title": "先保存提示信息",
+            "body": "记下完整提示、发生时间、时区、客户端版本、套餐和所选模型。区分额度超限、容量不足和其他报错，不把它们都归为重置失败。"
+          },
+          {
+            "title": "检查账户自己的用量",
+            "body": "打开设置中的模型用量，CLI 可用 /usage。分别核对短周期与每周额度。刷新面板只是重新读取用量，不是补充额度的指令。[usage]"
+          },
+          {
+            "title": "核对公告覆盖范围",
+            "body": "公告可能只涉及特定模型或用户。先看原帖和时间，再判断是否适用于自己。其他人恢复使用只能提供线索，不能验证你的账户余额。"
+          },
+          {
+            "title": "带着可复现信息反馈",
+            "body": "若账户面板与实际访问仍矛盾，通过产品内反馈或支持渠道提交已保存的信息，并遮去日志中的隐私。重装、删除本地文件、反复重试没有普遍有效的重置依据，本站不承诺恢复技巧。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-usage-limits",
+        "title": "Antigravity 额度规则：短周期与每周上限",
+        "description": "读懂不同额度窗口，以及不同任务为何消耗不同。",
+        "answer": "按模型和周期查看额度，不要假设每次提问消耗相同，或所有人每天统一重置。",
+        "sections": [
+          {
+            "title": "套餐说明只是起点",
+            "body": "截至 2026 年 11 月 24 日，Google 列出的 Ultra 与付费 Pro 规则包括每五小时刷新和每周限额；免费与 AI Plus 的基础额度按周刷新。模型权限和容量因套餐而异，具体适用时间请看自己账号的用量面板。[plans]"
+          },
+          {
+            "title": "区分付费 Pro 与 Pro 试用",
+            "body": "标准免费试用和促销 Pro 试用不具备全部付费 Pro 权益；Google 套餐文档对符合条件的高端设备附赠试用另有例外。付费 Pro 的 Neon、Carbon、Argon 与 Hydrogen 使用共享 Gemini 额度。反馈模型不可用时，先注明是付费、试用还是促销套餐，再判断是否存在账号同步问题。[plans]"
+          },
+          {
+            "title": "一次提问不等于固定工作量",
+            "body": "一次请求可能包含多轮推理和工具调用。不控制任务复杂度、模型和上下文，只比较提问次数容易误导。自己做对照时，尽量保持条件一致，记录前后用量。"
+          },
+          {
+            "title": "自定义 CLI 代理会消耗更多额度吗？",
+            "body": "会。Antigravity CLI 代码库的协作者说明，自定义代理、插件代理及其子代理按较高费率扣减额度。想用自己的指令并按标准费率计量，可以运行默认代理，把指令写进规则或技能。回复没有给出具体倍数。[customAgents]"
+          },
+          {
+            "title": "额外积分与基础额度分开看",
+            "body": "付费超额积分与基础额度分开，启用前先检查消费设置和费用条款。[plans] 官方 5 月 19 日公告说明，Gemini 共享额度按 API 定价扣减，对比须考虑输入、输出与缓存 token 比例；这不等于固定提问次数，也不能证实社区自报的模型倍率。[planChanges]"
+          },
+          {
+            "title": "把社区测量当作线索",
+            "body": "用户测试可以提示值得验证的现象，不能证明所有账户都有固定倍率。区分个人观察与官方规则，应用结论前检查日期和客户端版本。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-reset-announcements",
+        "title": "我们如何核实 Antigravity 重置公告",
+        "description": "了解重置历史的收录标准、排除项与来源核查方法。",
+        "answer": "本站记录带原始来源的公开公告，不测量每个账户的实际额度。",
+        "sections": [
+          {
+            "title": "核对作者、措辞和范围",
+            "body": "保留原帖链接、作者、发布时间和涉及模型。合格公告需明确说明额度重置。询问、求重置的帖子和个人经历不会记成重置事件。"
+          },
+          {
+            "title": "一条公告只记一次",
+            "body": "按原帖 ID 去重。时间戳表示发布时刻，不代表所有账户同时收到额度。同一个 UTC 事件，在不同时区可能落在不同日期。"
+          },
+          {
+            "title": "理解采集空档",
+            "body": "记录依赖可访问来源与采集器。首页显示最后成功检查时间和监控状态；离线或过期状态不能证明没有发生重置。历史可能不完整，也不会凭少量记录预测固定周期。"
+          },
+          {
+            "title": "区分三类内容",
+            "body": "重置历史收录公告；大家的祈祷收录已发布的请求；社区反馈收录带来源的使用体验。它们都不授予本站访问 Google 账户的权限。发现记录错误时，请对照原帖，通过网站链接的社区提供更正。"
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "ui": {
+      "guides": "Guías de reinicio",
+      "reports": "Informes de la comunidad",
+      "home": "Monitor de reinicios",
+      "intro": "Respuestas sobre horarios de reinicio, límites de cuota y anuncios de Antigravity.",
+      "updated": "Revisado",
+      "sources": "Fuentes",
+      "related": "Sigue leyendo",
+      "all": "Todos",
+      "quota": "Cuota",
+      "performance": "Rendimiento",
+      "experience": "Experiencia",
+      "userReport": "Informe de usuario",
+      "readSource": "Ver publicación",
+      "context": "Contexto",
+      "caution": "Qué no demuestra",
+      "methodTitle": "Cómo seleccionamos",
+      "method": "Seleccionamos experiencias públicas de primera mano con fuente, fecha y contexto. No son una encuesta representativa ni incidentes confirmados. Las traducciones y los resúmenes conservan la atribución.",
+      "nextTitle": "Próximos pasos",
+      "next": "Actualizamos esta misma colección con nuevas pruebas y novedades. Un tema independiente requiere varias fuentes independientes, un alcance claro y análisis propio; una queja no basta.",
+      "back": "Todas las guías",
+      "reportIntro": "Experiencias reales con fechas, contexto y límites de sus conclusiones."
+    },
+    "guides": [
+      {
+        "slug": "antigravity-quota-reset-time",
+        "title": "Antigravity reset: ¿cuándo se renueva tu cuota?",
+        "description": "Distingue la renovación personal, los límites semanales y los anuncios generales.",
+        "answer": "La hora personal aparece en el panel de uso de tu cuenta. Un anuncio de reinicio para todos es otro evento; nuestro reloj mide el tiempo transcurrido desde ese anuncio.",
+        "sections": [
+          {
+            "title": "Consulta tu propia hora",
+            "body": "Abre el uso de modelos en los ajustes de Antigravity. En la CLI usa /usage o /quota. Anota el modelo afectado y la hora que muestra tu cuenta, en vez de copiar el contador de otra persona. [usage]"
+          },
+          {
+            "title": "Dos ventanas pueden coexistir",
+            "body": "Una renovación corta no garantiza acceso si ya alcanzaste el límite semanal. Comprueba ambas ventanas, tu plan y el modelo disponible. [plans]"
+          },
+          {
+            "title": "Interpreta el monitor",
+            "body": "Selecciona la fecha bajo el contador para alternar entre la hora de Silicon Valley (PST o PDT) y la hora local. El calendario del historial usa la zona horaria del navegador, así que un mismo anuncio puede figurar en días distintos. El reloj cuenta desde la publicación del anuncio. Consulta el panel de uso de tu cuenta para ver cuándo se renueva tu cuota."
+          },
+          {
+            "title": "Si pasa la hora prevista",
+            "body": "Vuelve a comprobar el mismo modelo y ventana. Guarda el mensaje y la zona horaria; si el saldo y el acceso no coinciden, sigue la guía de cuota agotada."
+          }
+        ]
+      },
+      {
+        "slug": "gemini-reset",
+        "title": "Reinicio de Gemini: últimas fechas y horarios de la cuota",
+        "description": "Consulta las fechas verificadas de reinicio de cuota de Gemini en Antigravity y los anuncios originales. Compara cuándo se renueva en Antigravity, la app y la API.",
+        "answer": "Antigravity publica reinicios ocasionales de cuota de Gemini. La hora de renovación de tu cuenta depende del producto y del límite alcanzado.",
+        "sections": [
+          {
+            "title": "¿Por qué sigo limitado después de cinco horas?",
+            "body": "El tope semanal puede impedir el acceso aunque se renueve una ventana corta. Comprueba producto, modelo, plan y ambas ventanas antes de asumir un fallo. Nuestra guía de límites de Antigravity explica las diferencias entre planes de pago y pruebas. [plans]"
+          },
+          {
+            "title": "¿Qué hago si la cuota no se renueva a la hora indicada?",
+            "body": "Guarda el mensaje exacto, modelo, plan, hora de renovación y zona horaria. Revisa el panel del producto. En la API, identifica el límite superado en el proyecto correcto: renovar la cuota diaria no elimina un límite por minuto. Si ocurre en Antigravity, consulta nuestra guía de cuota agotada. [geminiApi]"
+          },
+          {
+            "title": "¿Abrir otro chat restablece manualmente la cuota?",
+            "body": "Una conversación nueva cambia el contexto; no es un control de restablecimiento de cuota. Google vincula los límites al cómputo y al plan, y la API al proyecto. No se debe presentar borrar chats, reinstalar o cambiar una clave como una solución verificada para recuperar cuota. [geminiApps] [geminiApi]"
+          },
+          {
+            "title": "¿Puede este monitor predecir el próximo restablecimiento?",
+            "body": "Aquí no hay un calendario confirmado de anuncios públicos. El reloj de inicio mide el tiempo desde el último restablecimiento registrado de Antigravity, no hasta el siguiente. Para renovaciones personales consulta tu panel; para eventos públicos, los anuncios originales enlazados."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-quota-exceeded",
+        "title": "Cuota de Antigravity agotada o sin renovarse",
+        "description": "Qué comprobar cuando aparece un límite o la renovación parece retrasarse.",
+        "answer": "Identifica primero el modelo, el plan y la ventana del límite. Un aviso de cuota no demuestra por sí solo un fallo de reinicio.",
+        "sections": [
+          {
+            "title": "Guarda el mensaje",
+            "body": "Anota el texto exacto, la hora, zona horaria, versión, plan y modelo. Distingue cuota agotada de falta de capacidad y de otros errores."
+          },
+          {
+            "title": "Comprueba el uso de tu cuenta",
+            "body": "Abre el uso de modelos en Ajustes, o /usage en la CLI. Revisa las ventanas corta y semanal. Actualizar el panel consulta el uso; no repone cuota. [usage]"
+          },
+          {
+            "title": "Lee el alcance del anuncio",
+            "body": "Puede afectar solo a ciertos modelos o usuarios. Revisa la fuente y la fecha. Que otra persona recupere acceso no confirma tu saldo."
+          },
+          {
+            "title": "Envía información reproducible",
+            "body": "Si el panel y el acceso siguen contradiciéndose, usa los canales de ayuda del producto con esos datos y oculta información privada de los registros. Reinstalar, borrar archivos o repetir solicitudes no es una solución universal demostrada."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-usage-limits",
+        "title": "Límites de Antigravity: ventanas cortas y cuota semanal",
+        "description": "Cómo interpretar las ventanas de uso y comparar el consumo de tareas.",
+        "answer": "Consulta cada modelo y ventana. No supongas un número fijo de consultas ni un reinicio diario universal.",
+        "sections": [
+          {
+            "title": "Empieza por las reglas del plan",
+            "body": "Comprobado el 24 de noviembre de 2026: Google indica renovaciones cada cinco horas y límites semanales para Ultra y Pro de pago; la cuota básica gratuita y de AI Plus se renueva semanalmente. Los modelos y la capacidad dependen del plan. Consulta el panel de tu cuenta para conocer tu hora efectiva. [plans]"
+          },
+          {
+            "title": "Distingue Pro de pago de una prueba de Pro",
+            "body": "Las pruebas gratuitas estándar y promocionales de Pro no incluyen todas las ventajas de Pro de pago. La documentación de Google contempla una excepción para pruebas asociadas a ciertos dispositivos de gama alta. Pro de pago comparte cuota Gemini entre Neon, Carbon, Argon y Hydrogen. Al informar de modelos no disponibles, especifica si el plan es de pago, de prueba o promocional antes de atribuirlo a una desincronización. [plans]"
+          },
+          {
+            "title": "Una consulta puede generar varios pasos",
+            "body": "El agente puede razonar y usar herramientas varias veces. Comparar consultas sin controlar tarea, modelo y contexto puede engañar. Mantén condiciones similares y anota el uso antes y después."
+          },
+          {
+            "title": "¿Consume más cuota un agente personalizado de la CLI?",
+            "body": "Sí. Un colaborador del repositorio de Antigravity CLI explicó que los agentes personalizados, los agentes de complementos y sus subagentes consumen cuota a una tasa mayor. Para usar tus propias instrucciones a la tasa estándar, ejecuta el agente predeterminado y guarda las instrucciones en reglas o habilidades. La respuesta no especificó un multiplicador. [customAgents]"
+          },
+          {
+            "title": "Créditos y cuota base son distintos",
+            "body": "Los créditos de exceso son distintos de la cuota base; revisa los ajustes y condiciones de gasto antes de activarlos. [plans] El anuncio oficial del 19 de mayo describe una cuota Gemini compartida según precios de API, con proporciones comparables de tokens de entrada, salida y caché. No fija un número de consultas ni verifica los multiplicadores comunicados por usuarios. [planChanges]"
+          },
+          {
+            "title": "Los informes son pistas",
+            "body": "Una medición individual sugiere qué probar, pero no establece un multiplicador universal. Separa observaciones de reglas oficiales y comprueba fecha y versión."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-reset-announcements",
+        "title": "Cómo verificamos los anuncios de Antigravity reset",
+        "description": "Criterios de registro, exclusiones y comprobación de fuentes.",
+        "answer": "Registramos anuncios públicos con su fuente; no medimos la cuota de cada cuenta.",
+        "sections": [
+          {
+            "title": "Autor, texto y alcance",
+            "body": "Conservamos URL, autor, fecha y modelos afectados. El anuncio debe describir expresamente un reinicio. Preguntas, peticiones y experiencias personales no son eventos de reinicio."
+          },
+          {
+            "title": "Un registro por anuncio",
+            "body": "El ID de la publicación evita duplicados. La fecha corresponde a la publicación, no a la reposición simultánea de todas las cuentas. Un mismo evento UTC puede caer en días locales distintos."
+          },
+          {
+            "title": "Puede haber lagunas",
+            "body": "La recopilación depende de fuentes y recolectores disponibles. La portada muestra el último control correcto y el estado del monitor. Un monitor desconectado no demuestra ausencia de reinicios. No predecimos ciclos con pocos registros."
+          },
+          {
+            "title": "Tres tipos de contenido",
+            "body": "El historial contiene anuncios; las oraciones, peticiones publicadas; los informes, experiencias atribuidas. No tenemos acceso a tu cuenta. Compara cualquier error con la fuente y envía una corrección por la comunidad enlazada."
+          }
+        ]
+      }
+    ]
+  },
+  "zh-TW": {
+    "ui": {
+      "guides": "重置指南",
+      "reports": "社群回饋",
+      "home": "重置監控",
+      "intro": "了解 Antigravity 的個人額度更新時間、每週限制和公開重置公告。選擇下方指南，查看用量面板、排查額度問題或核對公告來源。",
+      "updated": "查核日期",
+      "sources": "參考來源",
+      "related": "繼續閱讀",
+      "all": "全部回饋",
+      "quota": "額度",
+      "performance": "效能",
+      "experience": "使用體驗",
+      "userReport": "使用者回饋",
+      "readSource": "查看原文",
+      "context": "使用背景",
+      "caution": "這則回饋不能證明什麼",
+      "methodTitle": "我們如何篩選",
+      "method": "只收錄有原始來源、日期和使用背景的公開親身體驗。這些是個人經歷，不代表整體使用者，也不等於已確認故障。譯文和編輯整理保留來源歸屬。",
+      "nextTitle": "後續如何更新",
+      "next": "出現新證據或後續進展時更新同一頁面。獨立專題需有多個獨立來源、明確範圍和原創分析，一則抱怨不足以建立專題。",
+      "back": "所有指南",
+      "reportIntro": "查看公開的 Antigravity 使用經歷，包括額度、模型和用戶端表現。每筆回饋附原始來源、日期和使用背景，便於了解其適用範圍。"
+    },
+    "guides": [
+      {
+        "slug": "antigravity-quota-reset-time",
+        "title": "Antigravity 什麼時候重置額度？",
+        "description": "區分個人額度刷新、每週限制與 Antigravity 全員重置公告。",
+        "answer": "個人刷新時間以你帳戶的用量面板為準。面向所有使用者的公開重置是另一類事件；本站計時顯示距公告發布經過多久。",
+        "sections": [
+          {
+            "title": "查自己的刷新時間",
+            "body": "開啟 Antigravity 設定中的模型用量。CLI 可輸入 /usage 或 /quota。記下受限模型和帳戶顯示的刷新時間，不要直接套用其他使用者的倒數計時。[usage]"
+          },
+          {
+            "title": "短週期刷新與每週限制可以同時存在",
+            "body": "達到每週上限後，一次短週期刷新不一定恢復使用。請同時查看兩類額度、目前方案與可用模型。[plans]"
+          },
+          {
+            "title": "正確理解本站計時",
+            "body": "首頁計時器下方的日期預設顯示矽谷時間（PST 或 PDT），點選可切換為本地時間。歷史日曆採用瀏覽器時區。同一則公告在兩處可能相差一天。計時器從公告發布時開始計算，個人配額的更新時間請看帳戶的用量面板。"
+          },
+          {
+            "title": "預計時間過後仍未恢復",
+            "body": "再次核對同一模型和額度視窗，保存錯誤原文、時間及時區。如果餘額顯示與實際可用狀態不一致，繼續閱讀額度排查指南。"
+          }
+        ]
+      },
+      {
+        "slug": "gemini-reset",
+        "title": "Gemini 重置日期與額度更新時間",
+        "description": "查看 Antigravity 最近幾次已查證的 Gemini 額度重置日期、適用範圍及公告原文，並了解 Gemini App、API 與 Antigravity 的額度更新規則。",
+        "answer": "Antigravity 偶爾會公開宣布 Gemini 額度重置。個人額度何時恢復，取決於使用的產品和已達到的限制。",
+        "sections": [
+          {
+            "title": "為什麼過了五小時仍無法使用？",
+            "body": "短視窗恢復後，每週上限仍可能阻止使用。先確認產品、模型、方案與兩個使用視窗，再判斷是否恢復失敗。本站額度指南進一步說明付費方案與試用權益的區別。[plans]"
+          },
+          {
+            "title": "到了顯示的時間，Gemini 額度仍未恢復怎麼辦？",
+            "body": "記錄完整錯誤、模型、帳戶方案、顯示的恢復時間與時區，再查看對應產品的用量面板。API 使用者應在正確專案中確認觸發哪項限制；每日額度恢復不會消除每分鐘限制。若錯誤發生在 Antigravity，可繼續查看本站額度耗盡排查指南。[geminiApi]"
+          },
+          {
+            "title": "開啟新對話可以手動重設 Gemini 額度嗎？",
+            "body": "新對話改變的是對話脈絡，不是帳戶額度的重設開關。Google 將使用限制與運算量、方案關聯，API 則依專案限流。刪除聊天、重裝用戶端或更換 API key 不應被當作已證實的額度恢復方法。[geminiApps] [geminiApi]"
+          },
+          {
+            "title": "本站能預測下一次 Gemini 重設嗎？",
+            "body": "本站沒有可確認的公開公告固定排程。首頁計時表示距離最近一次已記錄的 Antigravity 重設過了多久，不是下一次重設的倒數。個人定時恢復請看自己的用量面板，公開事件請看連結中的原始公告。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-quota-exceeded",
+        "title": "Antigravity 額度用完或沒有重置，怎麼辦？",
+        "description": "額度超限或看起來延遲刷新時的排查步驟。",
+        "answer": "先確認具體模型、帳戶方案和受限週期。看到額度提示，不等於已經確認重置失敗。",
+        "sections": [
+          {
+            "title": "先保存提示資訊",
+            "body": "記下完整提示、發生時間、時區、用戶端版本、方案和所選模型。區分額度超限、容量不足和其他錯誤，不把它們都歸為重置失敗。"
+          },
+          {
+            "title": "檢查帳戶自己的用量",
+            "body": "開啟設定中的模型用量，CLI 可用 /usage。分別核對短週期與每週額度。刷新面板只是重新讀取用量，不是補充額度的指令。[usage]"
+          },
+          {
+            "title": "核對公告涵蓋範圍",
+            "body": "公告可能只涉及特定模型或使用者。先看原文和時間，再判斷是否適用於自己。其他人恢復使用只能提供線索，不能驗證你的帳戶餘額。"
+          },
+          {
+            "title": "帶著可重現資訊回饋",
+            "body": "若帳戶面板與實際存取仍矛盾，透過產品內回饋或支援管道提交已保存的資訊，並遮去日誌中的隱私。重新安裝、刪除本機檔案、反覆重試沒有普遍有效的重置依據，本站不承諾恢復技巧。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-usage-limits",
+        "title": "Antigravity 額度規則：短週期與每週上限",
+        "description": "讀懂不同額度視窗，以及不同任務為何消耗不同。",
+        "answer": "按模型和週期查看額度，不要假設每次提問消耗相同，或所有人每天統一重置。",
+        "sections": [
+          {
+            "title": "方案說明只是起點",
+            "body": "截至 2026 年 11 月 24 日，Google 列出的 Ultra 與付費 Pro 規則包含每五小時更新及每週上限；免費與 AI Plus 的基礎配額按週更新。模型權限與容量依方案而異，實際適用時間請看自己帳戶的用量面板。[plans]"
+          },
+          {
+            "title": "區分付費 Pro 與 Pro 試用",
+            "body": "標準免費試用與促銷 Pro 試用不具備全部付費 Pro 權益；Google 方案文件對符合資格的高階裝置附贈試用另有例外。付費 Pro 的 Neon、Carbon、Argon 與 Hydrogen 使用共用 Gemini 配額。回報模型無法使用時，先註明是付費、試用或促銷方案，再判斷是否有帳戶同步問題。[plans]"
+          },
+          {
+            "title": "一次提問不等於固定工作量",
+            "body": "一次請求可能包含多輪推理和工具呼叫。不控制任務複雜度、模型和上下文，只比較提問次數容易誤導。自己做對照時，盡量保持條件一致，紀錄前後用量。"
+          },
+          {
+            "title": "自訂 CLI 代理會消耗較多配額嗎？",
+            "body": "會。Antigravity CLI 程式碼庫的協作者說明，自訂代理、外掛代理及其子代理會以較高費率扣抵配額。若想保留自己的指令並按標準費率計量，可使用預設代理，將指令寫進規則或技能。回覆未提供確切倍數。[customAgents]"
+          },
+          {
+            "title": "額外點數與基礎額度分開看",
+            "body": "付費超額點數與基礎額度分開，啟用前先檢查消費設定與費用條款。[plans] 官方 5 月 19 日公告說明，Gemini 共享額度依 API 定價扣減，比較須考慮輸入、輸出與快取 token 比例；這不等於固定提問次數，也不能證實社群自述的模型倍率。[planChanges]"
+          },
+          {
+            "title": "把社群測量當作線索",
+            "body": "使用者測試可以提示值得驗證的現象，不能證明所有帳戶都有固定倍率。區分個人觀察與官方規則，應用結論前檢查日期和用戶端版本。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-reset-announcements",
+        "title": "我們如何核實 Antigravity 重置公告",
+        "description": "了解重置歷史的收錄標準、排除項與來源查核方法。",
+        "answer": "本站紀錄帶原始來源的公開公告，不測量每個帳戶的實際額度。",
+        "sections": [
+          {
+            "title": "核對作者、措辭和範圍",
+            "body": "保留原文連結、作者、發布時間和涉及模型。合格公告需明確說明額度重置。詢問、求重置的貼文和個人經歷不會記成重置事件。"
+          },
+          {
+            "title": "一則公告只記一次",
+            "body": "按原文 ID 去重。時間戳表示發布時刻，不代表所有帳戶同時收到額度。同一個 UTC 事件，在不同時區可能落在不同日期。"
+          },
+          {
+            "title": "理解蒐集空檔",
+            "body": "紀錄依賴可存取來源與蒐集器。首頁顯示最後成功檢查時間和監控狀態；離線或過期狀態不能證明沒有發生重置。歷史可能不完整，也不會憑少量紀錄預測固定週期。"
+          },
+          {
+            "title": "區分三類內容",
+            "body": "重置歷史收錄公告；大家的祈禱收錄已發布的請求；社群回饋收錄帶來源的使用體驗。它們都不授予本站存取 Google 帳戶的權限。發現紀錄錯誤時，請對照原文，透過網站連結的社群提供更正。"
+          }
+        ]
+      }
+    ]
+  },
+  "ja": {
+    "ui": {
+      "guides": "リセットガイド",
+      "reports": "コミュニティ報告",
+      "home": "リセット追跡",
+      "intro": "Antigravity の利用枠の更新時刻、週間上限、公開リセット告知を理解するためのガイドです。利用状況の確認、エラーの調査、告知の出典確認に役立ちます。",
+      "updated": "確認日",
+      "sources": "参照元",
+      "related": "関連記事",
+      "all": "すべて",
+      "quota": "利用枠",
+      "performance": "性能",
+      "experience": "使用感",
+      "userReport": "ユーザー報告",
+      "readSource": "元の投稿",
+      "context": "利用環境",
+      "caution": "この報告だけでは分からないこと",
+      "methodTitle": "報告の選び方",
+      "method": "出典、日付、利用環境が確認できる公開の実体験を選びます。個人の経験であり、全体を代表する調査や確認済みの障害ではありません。翻訳や要約でも出典を明記します。",
+      "nextTitle": "今後の更新",
+      "next": "新しい証拠や続報があれば同じページを更新します。独立した特集には複数の独立した出典、明確な対象範囲、独自の分析が必要です。苦情が一件あるだけでは作りません。",
+      "back": "すべてのガイド",
+      "reportIntro": "Antigravity の利用枠、モデル、クライアントに関する公開体験談を紹介します。原文へのリンクと日付、利用環境、判断できる範囲を併記しています。"
+    },
+    "guides": [
+      {
+        "slug": "antigravity-quota-reset-time",
+        "title": "Antigravity の利用枠はいつリセットされる？",
+        "description": "個人の更新時刻、週次制限、一斉リセットの違い。",
+        "answer": "個人の更新時刻は自分の利用状況画面で確認します。全ユーザー向けの告知は別の出来事で、当サイトの時計はその告知からの経過時間です。",
+        "sections": [
+          {
+            "title": "自分の更新時刻を確認",
+            "body": "設定のモデル使用量を開きます。CLI では /usage または /quota を入力します。対象モデルと表示された更新時刻を記録し、他人のカウントダウンをそのまま使わないでください。[usage]"
+          },
+          {
+            "title": "短期枠と週次枠",
+            "body": "週次上限に達すると、短期枠が更新されても利用が再開しない場合があります。両方の枠、契約プラン、使用可能モデルを確認します。[plans]"
+          },
+          {
+            "title": "時計の意味",
+            "body": "ホームの時計の下の日時を選ぶと、シリコンバレー時間（PST または PDT）と端末の現地時間を切り替えられます。履歴カレンダーはブラウザーのタイムゾーンで表示します。同じ告知の日付が1日ずれることがあります。時計が示すのは告知からの経過時間です。個人の利用枠の更新時刻はアカウントの使用状況画面で確認できます。"
+          },
+          {
+            "title": "予定時刻を過ぎたら",
+            "body": "同じモデルと枠を再確認し、エラー全文、時刻、タイムゾーンを保存します。残量と利用可否が一致しない場合は、利用枠の確認ガイドへ進んでください。"
+          }
+        ]
+      },
+      {
+        "slug": "gemini-reset",
+        "title": "Gemini リセットの最新日と利用枠の回復時刻",
+        "description": "Antigravity の Gemini 利用枠リセットの最新日、対象範囲、告知の原文を確認。Antigravity、Gemini アプリ、API の回復ルールも比較できます。",
+        "answer": "Antigravity は Gemini 利用枠を臨時にリセットすることがあります。アカウントの通常の回復時刻は、利用している製品と到達した上限によって異なります。",
+        "sections": [
+          {
+            "title": "5時間経っても使えないのはなぜですか？",
+            "body": "短いウィンドウが回復しても、週間上限で利用できない場合があります。製品、モデル、プランと両方の使用量ウィンドウを確認してください。有料プランと試用版の違いは Antigravity 利用制限ガイドで説明しています。[plans]"
+          },
+          {
+            "title": "表示時刻を過ぎても利用枠が戻らない場合は？",
+            "body": "正確なエラー、モデル、プラン、表示された回復時刻、タイムゾーンを記録し、製品の使用量画面を再確認します。API は正しいプロジェクトでどの制限に達したかを確認してください。日次枠の回復でも毎分の制限は残ります。Antigravity の場合は利用枠超過の対処ガイドをご覧ください。[geminiApi]"
+          },
+          {
+            "title": "新しいチャットを始めると手動でリセットできますか？",
+            "body": "新しい会話で変わるのは会話の文脈であり、アカウントの利用枠を戻す操作ではありません。Google は計算量とプラン、API はプロジェクトに基づく制限を説明しています。チャット削除、再インストール、キー変更を、確認済みの利用枠回復方法として扱うべきではありません。[geminiApps] [geminiApi]"
+          },
+          {
+            "title": "次の Gemini リセットを予測できますか？",
+            "body": "当サイトには確認された公開告知の固定日程はありません。ホームの時計は、記録済みの最新 Antigravity リセットからの経過時間であり、次回までのカウントダウンではありません。個人の定期回復は使用量画面、公開イベントはリンク先の原告知で確認してください。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-quota-exceeded",
+        "title": "Antigravity の利用枠超過・更新されないとき",
+        "description": "制限表示や更新の遅れを調べるための手順。",
+        "answer": "まずモデル、プラン、制限の期間を特定します。利用枠の警告だけでリセットの失敗と判断できません。",
+        "sections": [
+          {
+            "title": "変更前に記録",
+            "body": "正確な文言、時刻、タイムゾーン、バージョン、プラン、モデルを控えます。利用枠超過と処理容量不足、その他のエラーは区別します。"
+          },
+          {
+            "title": "自分の使用量を確認",
+            "body": "設定のモデル使用量、または CLI の /usage で短期枠と週次枠を確認します。画面の更新は使用量を再取得する操作で、枠を補充する命令ではありません。[usage]"
+          },
+          {
+            "title": "告知の対象を確認",
+            "body": "特定モデルや利用者だけが対象の場合があります。原文と日時を確認してください。他人の利用再開は参考情報で、自分の残量を証明しません。"
+          },
+          {
+            "title": "再現可能な情報を報告",
+            "body": "表示と利用可否が矛盾する場合は、記録した情報を製品のフィードバックやサポートに送ります。ログの個人情報は隠してください。再インストール、ファイル削除、連続再試行を万能な解決策として推奨しません。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-usage-limits",
+        "title": "Antigravity の利用制限：短期枠と週次上限",
+        "description": "更新期間とタスクごとの消費量を理解する。",
+        "answer": "一定の質問回数や全員共通の日次更新を想定せず、モデルと期間ごとに確認します。",
+        "sections": [
+          {
+            "title": "プランの説明を出発点に",
+            "body": "2026年11月24日の確認時点で、Google は Ultra と有料 Pro に5時間ごとの更新と週次上限を設け、無料プランと AI Plus の基本利用枠は週ごとに更新すると説明しています。モデルへのアクセスや容量はプランで異なります。自分に適用される時刻はアカウントの使用状況で確認してください。[plans]"
+          },
+          {
+            "title": "有料 Pro と Pro トライアルを区別する",
+            "body": "標準の無料・プロモーション Pro トライアルには、有料 Pro のすべての特典が含まれるわけではありません。Google の文書では、対象の高性能デバイスに付属するトライアルを例外としています。有料 Pro の Neon、Carbon、Argon、Hydrogen は Gemini 利用枠を共有します。モデルが利用できない場合は、同期不具合と判断する前に、有料・トライアル・プロモーションのどれかを記録してください。[plans]"
+          },
+          {
+            "title": "一つの質問にも複数ステップ",
+            "body": "エージェントは一度の依頼で推論やツール実行を繰り返します。タスク、モデル、会話の文脈を揃えず質問回数だけを比較すると誤解が生じます。比較時は前後の使用量を記録します。"
+          },
+          {
+            "title": "CLI のカスタムエージェントは利用枠を多く消費しますか？",
+            "body": "はい。Antigravity CLI リポジトリのコラボレーターによると、カスタムエージェント、プラグインのエージェント、およびそれらのサブエージェントには高い消費率が適用されます。標準の消費率で独自の指示を使うには、デフォルトのエージェントを起動し、ルールやスキルに指示を記述します。回答に具体的な倍率はありません。[customAgents]"
+          },
+          {
+            "title": "追加クレジットと基本枠",
+            "body": "有料の超過クレジットと基本枠は別です。有効にする前に支出設定と条件を確認してください。[plans] 5月19日の公式発表は、入力・出力・キャッシュ token の比率が同等という前提で、API 価格に沿って減る Gemini の共有枠を説明しています。固定質問回数や利用者が報告したモデル倍率を保証するものではありません。[planChanges]"
+          },
+          {
+            "title": "報告は調査の手がかり",
+            "body": "個人の測定結果は検証のきっかけになりますが、全員に共通の倍率を証明しません。公式ルールと観察を区別し、日付とバージョンを確認します。"
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-reset-announcements",
+        "title": "Antigravity リセット告知の確認方法",
+        "description": "記録基準、除外対象、出典の確認。",
+        "answer": "出典付きの公開告知を記録します。各アカウントの残量を測るものではありません。",
+        "sections": [
+          {
+            "title": "投稿者・文言・対象",
+            "body": "原文 URL、投稿者、公開時刻、対象モデルを保持します。リセットを明言した告知が対象です。質問、お願い、個人の体験はリセットイベントに含めません。"
+          },
+          {
+            "title": "告知一件につき一記録",
+            "body": "投稿 ID で重複を防ぎます。時刻は公開時点で、全員の残量が同時に回復した時刻ではありません。同じ UTC の出来事でも現地の日付は異なります。"
+          },
+          {
+            "title": "記録の空白を理解",
+            "body": "情報源と収集環境の可用性に依存します。ホームの最終成功時刻と監視状態を確認してください。オフライン表示はリセットがなかった証拠になりません。少ない記録から周期は予測しません。"
+          },
+          {
+            "title": "三種類の内容を区別",
+            "body": "履歴は告知、祈りは公開されたお願い、報告は出典付きの体験です。Google アカウントにはアクセスしません。誤りは出典と比較し、リンク先のコミュニティへ訂正をお知らせください。"
+          }
+        ]
+      }
+    ]
+  },
+  "ko": {
+    "ui": {
+      "guides": "초기화 가이드",
+      "reports": "커뮤니티 제보",
+      "home": "초기화 추적",
+      "intro": "Antigravity의 개인 할당량 갱신 시간과 주간 사용량 제한, 전체 사용자를 위한 공개 초기화 공지를 살펴보세요. 아래 가이드에서 계정별 사용량 확인 방법, 한도 초과 시 점검 사항, 원문 출처를 확인할 수 있습니다.",
+      "updated": "확인 날짜",
+      "sources": "출처",
+      "related": "관련 글",
+      "all": "전체",
+      "quota": "사용량",
+      "performance": "성능",
+      "experience": "사용 경험",
+      "userReport": "사용자 제보",
+      "readSource": "원문 보기",
+      "context": "사용 환경",
+      "caution": "이 제보만으로 알 수 없는 점",
+      "methodTitle": "제보 선정 기준",
+      "method": "출처, 날짜, 사용 환경이 있는 공개된 직접 경험을 선별합니다. 개인 경험이며 전체 사용자를 대표하는 조사나 확인된 장애가 아닙니다. 번역과 편집 요약에도 출처를 보존합니다.",
+      "nextTitle": "다음 단계",
+      "next": "새 증거나 후속 소식이 있으면 같은 페이지를 갱신합니다. 별도 주제 페이지에는 여러 독립 출처, 명확한 범위, 자체 분석이 필요합니다. 불만 한 건만으로 만들지 않습니다.",
+      "back": "모든 가이드",
+      "reportIntro": "Antigravity의 할당량, 모델, 클라이언트에 관한 공개 사용 경험을 모았습니다. 각 사례의 원문 링크와 날짜, 사용 환경, 해석할 때의 한계를 함께 확인할 수 있습니다."
+    },
+    "guides": [
+      {
+        "slug": "antigravity-quota-reset-time",
+        "title": "Antigravity 사용량은 언제 초기화되나요?",
+        "description": "개인 갱신 시간, 주간 제한, 전체 사용자 초기화의 차이.",
+        "answer": "개인 갱신 시간은 본인 계정의 사용량 화면에서 확인하세요. 전체 사용자 공지는 별도 사건이며, 사이트 시계는 공지 이후 지난 시간을 나타냅니다.",
+        "sections": [
+          {
+            "title": "내 갱신 시간 확인",
+            "body": "설정의 모델 사용량을 여세요. CLI에서는 /usage 또는 /quota를 입력합니다. 해당 모델과 계정에 표시된 갱신 시간을 기록하고 다른 사람의 타이머를 그대로 적용하지 마세요.[usage]"
+          },
+          {
+            "title": "짧은 주기와 주간 제한",
+            "body": "주간 상한에 도달하면 짧은 주기가 갱신되어도 다시 사용하지 못할 수 있습니다. 두 한도, 현재 요금제, 이용 가능한 모델을 함께 확인하세요.[plans]"
+          },
+          {
+            "title": "추적 시계의 의미",
+            "body": "홈 타이머 아래의 날짜를 누르면 실리콘밸리 시간(PST 또는 PDT)과 기기의 현지 시간 사이를 전환할 수 있습니다. 기록 달력은 브라우저 시간대를 사용합니다. 같은 공지도 두 곳에서 날짜가 하루 다를 수 있습니다. 타이머는 공지가 게시된 뒤 흐른 시간을 셉니다. 개인 할당량의 갱신 시각은 계정 사용량 화면에서 확인하세요."
+          },
+          {
+            "title": "예상 시간이 지났다면",
+            "body": "같은 모델과 제한 주기를 다시 확인하고 오류 전문, 시간, 시간대를 저장하세요. 잔량과 실제 사용 가능 상태가 다르면 사용량 문제 가이드를 읽어 보세요."
+          }
+        ]
+      },
+      {
+        "slug": "gemini-reset",
+        "title": "Gemini 초기화 최근 날짜와 사용량 갱신 시각",
+        "description": "Antigravity의 최근 Gemini 사용량 초기화 날짜, 적용 범위와 원문 공지를 확인하세요. Antigravity, Gemini 앱, API의 갱신 규칙도 비교할 수 있습니다.",
+        "answer": "Antigravity는 때때로 Gemini 사용량 초기화를 공지합니다. 계정의 정기 갱신 시각은 사용 중인 제품과 도달한 한도에 따라 달라집니다.",
+        "sections": [
+          {
+            "title": "5시간이 지났는데 왜 계속 제한되나요?",
+            "body": "짧은 갱신 창이 초기화되어도 주간 상한으로 이용이 제한될 수 있습니다. 제품, 모델, 요금제와 두 사용량 창을 확인한 뒤 갱신 실패 여부를 판단하세요. 유료 요금제와 체험판 차이는 Antigravity 한도 가이드에서 설명합니다. [plans]"
+          },
+          {
+            "title": "표시된 시간이 지나도 할당량이 회복되지 않으면 어떻게 하나요?",
+            "body": "정확한 오류 메시지, 모델, 요금제, 표시된 갱신 시간과 시간대를 기록하고 제품의 사용량 화면을 다시 확인하세요. API는 올바른 프로젝트에서 어떤 한도를 초과했는지 확인해야 합니다. 일일 갱신이 분당 제한까지 없애지는 않습니다. Antigravity 오류라면 사용량 초과 해결 가이드를 참고하세요. [geminiApi]"
+          },
+          {
+            "title": "새 채팅을 시작하면 수동으로 할당량이 초기화되나요?",
+            "body": "새 대화는 대화 맥락을 바꾸는 것이며 계정 할당량을 초기화하는 기능이 아닙니다. Google은 연산량과 요금제 기반 한도를, API는 프로젝트 기반 한도를 설명합니다. 채팅 삭제, 재설치 또는 키 교체를 검증된 할당량 복구 방법으로 제시해서는 안 됩니다. [geminiApps] [geminiApi]"
+          },
+          {
+            "title": "이 사이트가 다음 Gemini 초기화를 예측하나요?",
+            "body": "이 사이트에는 확인된 공개 공지의 고정 일정이 없습니다. 홈페이지 시계는 최근 기록된 Antigravity 초기화 이후의 경과 시간이며 다음 초기화까지의 카운트다운이 아닙니다. 개인 갱신은 사용량 화면에서, 공개 이벤트는 연결된 원문 공지에서 확인하세요."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-quota-exceeded",
+        "title": "Antigravity 한도 초과 또는 초기화 지연 확인",
+        "description": "사용량 경고나 갱신 지연을 살펴보는 순서.",
+        "answer": "먼저 모델, 요금제, 제한 주기를 확인하세요. 사용량 경고만으로 초기화 실패를 단정할 수 없습니다.",
+        "sections": [
+          {
+            "title": "변경하기 전에 기록",
+            "body": "정확한 문구, 발생 시간, 시간대, 클라이언트 버전, 요금제, 모델을 기록하세요. 한도 초과, 서버 용량 부족, 기타 오류는 구분해야 합니다."
+          },
+          {
+            "title": "내 계정 사용량 확인",
+            "body": "설정의 모델 사용량 또는 CLI의 /usage에서 짧은 주기와 주간 한도를 확인하세요. 패널 새로고침은 사용량 조회이며 할당량을 채우는 명령이 아닙니다.[usage]"
+          },
+          {
+            "title": "공지 적용 범위 확인",
+            "body": "특정 모델이나 사용자만 해당할 수 있습니다. 원문과 시간을 먼저 보세요. 다른 사람의 이용 재개는 참고 정보일 뿐 내 잔량의 증거가 아닙니다."
+          },
+          {
+            "title": "재현 가능한 정보로 문의",
+            "body": "패널과 이용 가능 상태가 계속 다르면 저장한 내용을 제품 피드백이나 지원 채널에 전달하세요. 로그의 개인정보는 가리세요. 재설치, 파일 삭제, 반복 요청은 검증된 만능 해결책이 아닙니다."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-usage-limits",
+        "title": "Antigravity 사용량 제한: 짧은 주기와 주간 상한",
+        "description": "한도 주기와 작업마다 다른 사용량 이해하기.",
+        "answer": "고정된 질문 수나 모두에게 같은 일일 초기화를 가정하지 말고 모델과 주기별로 확인하세요.",
+        "sections": [
+          {
+            "title": "요금제 안내부터 확인",
+            "body": "2026년 11월 24일 확인 기준으로 Google은 Ultra와 유료 Pro에 5시간마다 갱신되는 할당량과 주간 한도를 안내하며, 무료 및 AI Plus 기본 할당량은 매주 갱신됩니다. 모델 접근 권한과 용량은 요금제에 따라 다릅니다. 실제 적용 시각은 계정의 사용량 패널에서 확인하세요. [plans]"
+          },
+          {
+            "title": "유료 Pro와 Pro 체험판 구분하기",
+            "body": "일반 무료·프로모션 Pro 체험판에는 유료 Pro의 모든 혜택이 포함되지 않습니다. Google 문서는 대상 고급 기기에 포함된 체험판을 예외로 안내합니다. 유료 Pro의 Neon·Carbon·Argon·Hydrogen은 Gemini 할당량을 공유합니다. 모델을 사용할 수 없다고 신고할 때는 계정 동기화 오류로 판단하기 전에 유료·체험·프로모션 중 어떤 요금제인지 기록하세요. [plans]"
+          },
+          {
+            "title": "질문 하나에도 여러 단계",
+            "body": "에이전트는 한 요청에 추론과 도구 실행을 여러 번 수행할 수 있습니다. 작업, 모델, 대화 맥락을 통제하지 않고 질문 수만 비교하면 오해하기 쉽습니다. 조건을 맞추고 전후 사용량을 기록하세요."
+          },
+          {
+            "title": "맞춤 CLI 에이전트가 할당량을 더 많이 쓰나요?",
+            "body": "그렇습니다. Antigravity CLI 저장소 협업자에 따르면 맞춤 에이전트, 플러그인 에이전트 및 그 하위 에이전트에는 더 높은 할당량 차감률이 적용됩니다. 표준 차감률로 자신만의 지침을 쓰려면 기본 에이전트를 실행하고 규칙이나 스킬에 지침을 넣으세요. 답변에는 구체적인 배수가 나오지 않았습니다. [customAgents]"
+          },
+          {
+            "title": "추가 크레딧과 기본 할당량",
+            "body": "유료 초과 크레딧은 기본 할당량과 별개입니다. 활성화 전에 지출 설정과 조건을 확인하세요.[plans] 5월 19일 공식 발표는 입력·출력·캐시 토큰 비율이 비슷하다는 전제에서 API 가격에 따라 소모되는 Gemini 공유 할당량을 설명합니다. 고정 질문 횟수나 커뮤니티가 보고한 모델 배수를 보증하지는 않습니다.[planChanges]"
+          },
+          {
+            "title": "제보는 검증의 출발점",
+            "body": "개인 측정은 확인할 현상의 단서지만 모든 계정의 고정 배수를 입증하지 않습니다. 공식 규칙과 관찰을 구분하고 날짜와 버전을 확인하세요."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-reset-announcements",
+        "title": "Antigravity 초기화 공지를 검증하는 방법",
+        "description": "기록 기준, 제외 대상, 원문 확인 방법.",
+        "answer": "출처가 있는 공개 공지를 기록합니다. 모든 계정의 실제 잔량을 측정하지는 않습니다.",
+        "sections": [
+          {
+            "title": "작성자·문구·적용 범위",
+            "body": "원문 URL, 작성자, 게시 시간, 해당 모델을 보존합니다. 초기화를 명시한 공지만 기록합니다. 질문, 초기화 요청, 개인 경험은 초기화 사건에 포함하지 않습니다."
+          },
+          {
+            "title": "공지 하나에 기록 하나",
+            "body": "게시물 ID로 중복을 막습니다. 게시 시간은 모든 계정이 동시에 잔량을 받은 시간이 아닙니다. 같은 UTC 사건도 시간대에 따라 날짜가 달라집니다."
+          },
+          {
+            "title": "수집 공백 이해",
+            "body": "출처와 수집 환경의 가용성에 의존합니다. 홈의 마지막 성공 시각과 모니터 상태를 보세요. 오프라인 상태는 초기화가 없었다는 증거가 아닙니다. 적은 기록으로 주기를 예측하지 않습니다."
+          },
+          {
+            "title": "세 가지 콘텐츠 구분",
+            "body": "이력은 공지, 기도는 게시된 요청, 제보는 출처가 있는 경험입니다. Google 계정에 접근하지 않습니다. 오류는 원문과 비교한 뒤 링크된 커뮤니티로 정정을 알려 주세요."
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "ui": {
+      "guides": "أدلّة إعادة الضبط",
+      "reports": "تقارير المجتمع",
+      "home": "متتبّع إعادة الضبط",
+      "intro": "أدلّة عن مواعيد إعادة ضبط Antigravity، وحدود الحصص والإعلانات الرسمية.",
+      "updated": "آخر مراجعة",
+      "sources": "المصادر",
+      "related": "أدلّة ذات صلة",
+      "all": "كل التقارير",
+      "quota": "الحصص",
+      "performance": "الأداء",
+      "experience": "تجربة الاستخدام",
+      "userReport": "تقرير مستخدم",
+      "readSource": "اقرأ المصدر",
+      "context": "السياق",
+      "caution": "حدود الاستنتاج",
+      "methodTitle": "كيف نختار التقارير",
+      "method": "نختار تجارب منشورة يرويها أصحابها، مع مصدر وتاريخ وسياق يساعد على فهمها. تصف التقارير تجارب فردية. تُحفظ الإحالات إلى أصحابها عند الترجمة والتلخيص.",
+      "nextTitle": "كيف نحدّث التقارير",
+      "next": "نحدّث المجموعة عند ظهور أدلة جديدة أو متابعة من صاحب التقرير. يتطلّب نشر صفحة مستقلة عن موضوع ما مصادر مستقلة متعددة، ونطاقًا واضحًا، وشرحًا أصليًا.",
+      "back": "كل الأدلّة",
+      "reportIntro": "تجارب مباشرة من المستخدمين، مع التواريخ والسياق وحدود ما يمكن استنتاجه منها."
+    },
+    "guides": [
+      {
+        "slug": "antigravity-quota-reset-time",
+        "title": "متى تتجدّد حصة Antigravity؟",
+        "description": "تعرّف على مواعيد تجديد حصة حسابك، والحدود الأسبوعية، وإعلانات إعادة ضبط Antigravity العامة.",
+        "answer": "تعرض لوحة الاستخدام في حسابك موعد تجديد حصتك الشخصية. الإعلانات العامة عن إعادة الضبط أحداث منفصلة، ويقيس مؤقّت هذا الموقع الوقت منذ نشر آخر إعلان.",
+        "sections": [
+          {
+            "title": "اعرف موعد التجديد لحسابك",
+            "body": "افتح قسم استخدام النماذج في إعدادات Antigravity. في واجهة سطر الأوامر، استخدم ‎/usage‎ أو ‎/quota‎. سجّل اسم النموذج والموعد الذي تعرضه لوحة حسابك، إذ قد يختلف موعد الآخرين. [usage]"
+          },
+          {
+            "title": "قد تُطبّق حصة قصيرة وحدّ أسبوعي معًا",
+            "body": "إذا بلغت السقف الأسبوعي، فقد يظل الوصول محدودًا حتى بعد تجديد الحصة القصيرة. راجع الفترتين في لوحة الاستخدام، إضافةً إلى خطتك والنموذج المتاح لك. [plans]"
+          },
+          {
+            "title": "كيف تقرأ المؤقّت والسجل",
+            "body": "اضغط على التاريخ أسفل مؤقّت الصفحة الرئيسية للتبديل بين توقيت وادي السيليكون (PST أو PDT) والتوقيت المحلي. قد يقع الإعلان نفسه في يومين مختلفين بحسب المنطقة الزمنية. يحسب المؤقّت الوقت الذي انقضى منذ الإعلان، وتعرض لوحة استخدام حسابك موعد التجديد الشخصي."
+          },
+          {
+            "title": "إذا مرّ موعد التجديد المتوقع",
+            "body": "راجع النموذج وفترة الاستخدام نفسيهما، واحفظ نص الرسالة والمنطقة الزمنية. إذا ظلّ الرصيد المعروض مختلفًا عمّا تستطيع استخدامه، فراجع دليل تجاوز الحصة."
+          }
+        ]
+      },
+      {
+        "slug": "gemini-reset",
+        "title": "إعادة ضبط Gemini | آخر التواريخ ومواعيد تجديد الحصة",
+        "description": "اعرض آخر إعادة ضبط موثّقة لحصة Gemini في Antigravity وتواريخ الإعلانات الأصلية. قارن مواعيد التجديد في Antigravity وتطبيقات Gemini وواجهة API.",
+        "answer": "تنشر Antigravity أحيانًا إعلانات عن إعادة ضبط حصة Gemini. يعتمد موعد تجديد حصتك الدوري على المنتج الذي تستخدمه وحدّ الاستخدام الذي بلغته.",
+        "sections": [
+          {
+            "title": "لماذا بقي حسابي محدودًا بعد مرور خمس ساعات؟",
+            "body": "قد يظلّ الحدّ الأسبوعي مانعًا للوصول بعد تجديد الحصة القصيرة. تحقّق من المنتج والنموذج والخطة والفترتين. يوضح دليل Antigravity المفصّل فروق الخطط المدفوعة والفترات التجريبية. [plans]"
+          },
+          {
+            "title": "ماذا أفعل إذا لم تتجدّد الحصة في الموعد المعروض؟",
+            "body": "احفظ نص رسالة الخطأ، واسم النموذج، وخطة الحساب، والوقت المعروض ومنطقته الزمنية. أعد التحقّق في لوحة استخدام المنتج. لأخطاء واجهة API، حدّد سقف الطلبات الذي بلغته في المشروع الصحيح. تجديد الحدّ اليومي لا يغيّر حدّ الطلبات في الدقيقة. إذا ظهر الخطأ في Antigravity فراجع دليل تجاوز الحصة. [geminiApi]"
+          },
+          {
+            "title": "هل تؤدّي محادثة جديدة إلى تجديد حصة Gemini؟",
+            "body": "تغيّر المحادثة الجديدة سياق المحادثة فقط. تربط Google حدود الاستخدام بموارد الحوسبة والخطة، بينما ترتبط حدود واجهة API بالمشروع. لا توجد طريقة مثبتة لاستعادة الحصة عبر حذف المحادثات أو إعادة تثبيت التطبيق أو تبديل مفتاح API. [geminiApps] [geminiApi]"
+          },
+          {
+            "title": "هل يمكن التنبّؤ بموعد إعادة الضبط التالي؟",
+            "body": "لا يتوفّر جدول مؤكّد للإعلانات العامة. يقيس مؤقّت الصفحة الرئيسية الوقت منذ آخر إعلان مسجّل. راجع لوحة استخدام حسابك للموعد الدوري الخاص بك، والإعلانات الأصلية لمعرفة عمليات إعادة الضبط العامة."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-quota-exceeded",
+        "title": "تجاوز الحصة في Antigravity أو تأخّر تجديدها: ما الذي يجب التحقّق منه؟",
+        "description": "خطوات للتحقّق عند ظهور رسالة عن بلوغ حدّ الاستخدام أو تأخّر تجديد الحصة.",
+        "answer": "ابدأ باسم النموذج وخطة الحساب والفترة التي ينطبق عليها الحدّ. رسالة تجاوز الحصة وحدها لا تثبت أن إعادة الضبط لم تتم.",
+        "sections": [
+          {
+            "title": "احفظ الرسالة قبل تغيير الإعدادات",
+            "body": "سجّل نصها الدقيق والوقت والمنطقة الزمنية وإصدار التطبيق والخطة والنموذج. ميّز بين بلوغ حدّ الحصة وعدم توفر السعة وأي رسالة أخرى."
+          },
+          {
+            "title": "راجع استخدام حسابك",
+            "body": "افتح «الإعدادات» ثم «استخدام النماذج»، أو استخدم ‎/usage‎ في واجهة سطر الأوامر. قارن النافذة القصيرة بالأسبوعية. تحديث هذه الشاشة يجلب معلومات الحصة. [usage]"
+          },
+          {
+            "title": "تحقّق من نطاق الإعلان",
+            "body": "قد يشمل الإعلان نماذج محددة أو مجموعة معيّنة من المستخدمين. راجع المصدر والتوقيت لمعرفة ما إذا كان ينطبق على حسابك. عودة الوصول لدى مستخدم آخر لا تؤكّد رصيد حسابك."
+          },
+          {
+            "title": "أبلغ عن المشكلة مع التفاصيل",
+            "body": "إذا استمرّ اختلاف الرصيد المعروض عن الوصول الفعلي، أرسل التفاصيل التي حفظتها عبر قنوات الدعم أو الملاحظات في المنتج، واحجب البيانات الخاصة. لم يثبت أن إعادة التثبيت أو حذف الملفات المحلية أو تكرار المحاولة يعيد الحصة في جميع الحالات."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-usage-limits",
+        "title": "حدود استخدام Antigravity: الحصص القصيرة والسقوف الأسبوعية",
+        "description": "كيف تقرأ فترات الحصص وتفهم تفاوت الاستهلاك من مهمة إلى أخرى.",
+        "answer": "راجع الاستهلاك بحسب النموذج وفترة الحصة. يعتمد الاستخدام الفعلي على المهمة، ولا يوجد عدد موحّد من الطلبات أو موعد تجديد يومي للجميع.",
+        "sections": [
+          {
+            "title": "ابدأ بقواعد خطتك",
+            "body": "آخر تحقّق في 24 نوفمبر 2026. تذكر Google تجديد الحصة كل خمس ساعات وسقوفًا أسبوعية لخطتي Ultra وPro المدفوعة، وتجديد الحصة الأساسية أسبوعيًا للخطط المجانية وAI Plus. تختلف النماذج والسعة المتاحة حسب الخطة. راجع لوحة الاستخدام للموعد الذي ينطبق على حسابك. [plans]"
+          },
+          {
+            "title": "فرّق بين Pro المدفوعة والفترة التجريبية",
+            "body": "الفترات التجريبية المجانية أو الترويجية المعتادة لا تشمل جميع مزايا Pro المدفوعة. تستثني وثائق Google بعض تجارب الأجهزة المؤهّلة. في Pro المدفوعة، تشمل حصة Gemini المشتركة نماذج Neon وCarbon وArgon وHydrogen. عند الإبلاغ عن عدم توفر نموذج، حدّد ما إذا كانت الخطة مدفوعة أو تجربة أو عرضًا ترويجيًا. [plans]"
+          },
+          {
+            "title": "يختلف الاستهلاك من طلب إلى آخر",
+            "body": "قد ينفّذ الوكيل عدّة خطوات من الاستدلال واستخدام الأدوات استجابةً لطلب واحد. للمقارنة، ثبّت قدر الإمكان درجة تعقيد المهمة والنموذج وسياق المحادثة، ثم سجّل الاستخدام قبل المهمة وبعدها."
+          },
+          {
+            "title": "هل يستهلك الوكيل المخصّص في CLI حصة أكبر؟",
+            "body": "أوضح أحد المشاركين في مستودع Antigravity CLI أن الوكلاء المخصّصين ووكلاء الإضافات والوكلاء الفرعيين يستهلكون الحصة بمعدّل أعلى. لاستخدام المعدّل المعتاد مع تعليماتك، شغّل الوكيل الافتراضي وضع تعليماتك في القواعد أو المهارات. لم يحدّد الرد مقدار الزيادة. [customAgents]"
+          },
+          {
+            "title": "أرصدة الاستخدام الإضافي منفصلة عن الحصة الأساسية",
+            "body": "راجع إعدادات الإنفاق والشروط قبل تفعيل الأرصدة المدفوعة. [plans] يصف إعلان 19 مايو حصة Gemini مشتركة يُحسب استهلاكها وفق أسعار API، مع أوزان متقاربة لتوكنات الإدخال والإخراج والتخزين المؤقت. لم يحدّد عدد الطلبات ولم يؤكّد مضاعفات الاستهلاك التي ذكرها بعض المستخدمين. [planChanges]"
+          },
+          {
+            "title": "اختبر ملاحظات المجتمع على حسابك",
+            "body": "قد تقترح قياسات المستخدمين تجربة مفيدة، لكنها لا تحدّد معدّلًا ثابتًا للجميع. ميّز بين الملاحظات الفردية والقواعد الرسمية، وراجع تاريخ القياس وإصدار التطبيق."
+          }
+        ]
+      },
+      {
+        "slug": "antigravity-reset-announcements",
+        "title": "كيف نتحقّق من إعلانات إعادة ضبط Antigravity؟",
+        "description": "ما الذي يحفظه سجل إعادة الضبط؟ تعرّف على طريقة مراجعة الإعلان الأصلي.",
+        "answer": "نسجّل إعلانات إعادة الضبط المنشورة علنًا ونربطها بمصادرها. لمعرفة الحصة الفعلية لحسابك، راجع لوحة الاستخدام الخاصة بك.",
+        "sections": [
+          {
+            "title": "نتحقّق من الناشر والصياغة والنطاق",
+            "body": "نحفظ رابط المنشور والناشر ووقت النشر والنماذج المشمولة. يجب أن يذكر المنشور إعادة ضبط الحصة صراحةً. لا نسجّل الأسئلة والطلبات وتجارب الاستخدام الفردية كإعلانات."
+          },
+          {
+            "title": "نحتفظ بسجل واحد لكل إعلان",
+            "body": "نزيل التكرار استنادًا إلى معرّف المنشور. الوقت المسجّل هو وقت النشر، وقد يختلف عن وقت تجديد حصة كل حساب. يمكن أن يظهر الحدث نفسه في يوم تقويمي مختلف بحسب المنطقة الزمنية."
+          },
+          {
+            "title": "حدود التغطية",
+            "body": "تعتمد المتابعة على توفر المصادر وعمل أدوات الرصد. تعرض الصفحة الرئيسية وقت آخر تحقّق ناجح وحالة المتابعة. إذا توقّفت الأداة أو تأخّرت، فقد يفوتنا إعلان. لا يكفي هذا السجل لتحديد جدول مسبق."
+          },
+          {
+            "title": "ما الذي تجده في كل قسم؟",
+            "body": "يحتوي السجل على الإعلانات، وتضم لوحة التمنّيات طلبات المجتمع، وتعرض التقارير تجارب المستخدمين مع مصادرها. إذا وجدت خطأً في السجل، قارن المنشور بمصدره وأرسل التصحيح عبر قنوات المجتمع."
+          }
+        ]
+      }
+    ]
+  }
+}

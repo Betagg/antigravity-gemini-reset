@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "argon-quota-comparison",
+    "category": "quota",
+    "author": "Yiji_Kong",
+    "publishedAt": "2026-10-28T02:23:00Z",
+    "url": "https://discuss.ai.google.dev/t/gemini-4-argon-draws-antigravity-quota-at-3x-gemini-3-8-flash-per-published-dollar-clean-a-b-same-bucket/196351",
+    "reviewedAt": "2026-11-15",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "Argon and Flash: one user’s quota comparison",
+        "summary": "The author compared Argon High with Flash 3.8 High and reported different quota consumption relative to published API prices. They also observed that usage readings could settle several minutes after a task.",
+        "context": "Antigravity 2.27.0 · Ultra 5× · Windows · one run per model",
+        "caution": "The official May 19 plans announcement describes a shared Gemini pool drawn down according to API pricing, assuming comparable input/output/cache-token ratios. This does not independently validate this user’s measurements or establish a fixed number of prompts per subscription.",
+        "followUp": "On November 13 (UTC), Yiji_Kong added single-turn tests without cache reads, one conversation at a time, on an Ultra $100 plan. Relative to published API-dollar costs, they report 1× for Flash/Hydrogen and 3× for Argon/Carbon/Carbon Orchestrator in both quota buckets; Carbon paid with AI Credits reportedly matched API pricing. These are author measurements, not an independently reproduced or official 3× rule."
+      },
+      "zh-CN": {
+        "title": "Argon 与 Flash：一位用户的额度对比",
+        "summary": "作者对比了 Argon High 和 Flash 3.8 High，认为相对公开 API 价格，两者的额度消耗存在差异；同时观察到任务结束数分钟后，用量读数才趋于稳定。",
+        "context": "Antigravity 2.27.0 · Ultra 5× · Windows · 每个模型各测试一次",
+        "caution": "官方 5 月 19 日套餐公告将 Gemini 描述为按 API 定价扣减的共享池，对比需考虑输入、输出和缓存 token 比例。这不能独立证实该用户的测量，也不能推导订阅可用的固定提问次数。",
+        "followUp": "11 月 13 日（UTC），Yiji_Kong 补充 Ultra 每月 100 美元套餐的单轮测试：无缓存读取，每次只运行一个对话。按公开 API 美元成本归一化后，作者称两个额度池中 Flash / Hydrogen 为 1 倍，Argon / Carbon / Carbon Orchestrator 为 3 倍；Carbon 使用 AI Credits 时则与 API 定价一致。这是作者测量，未经独立复现，也不是官方确认的 3 倍规则。"
+      },
+      "zh-TW": {
+        "title": "Argon 與 Flash：一位使用者的額度比較",
+        "summary": "作者比較了 Argon High 與 Flash 3.8 High，認為相對公開 API 價格，兩者的額度消耗存在差異；也觀察到任務結束數分鐘後，用量讀數才趨於穩定。",
+        "context": "Antigravity 2.27.0 · Ultra 5× · Windows · 每個模型各測試一次",
+        "caution": "官方 5 月 19 日方案公告將 Gemini 描述為依 API 定價扣減的共享池，比較需考慮輸入、輸出與快取 token 比例。這不能獨立證實該使用者的測量，也無法推導訂閱可用的固定提問次數。",
+        "followUp": "11 月 13 日（UTC），Yiji_Kong 補充 Ultra 每月 100 美元方案的單輪測試：無快取讀取，每次只執行一個對話。依公開 API 美元成本正規化後，作者稱兩個額度池中 Flash / Hydrogen 為 1 倍，Argon / Carbon / Carbon Orchestrator 為 3 倍；Carbon 使用 AI Credits 時則符合 API 定價。這是作者測量，未經獨立重現，也不是官方確認的 3 倍規則。"
+      },
+      "es": {
+        "title": "Argon y Flash: la comparación de cuota de un usuario",
+        "summary": "El autor comparó Argon High con Flash 3.8 High y observó diferencias de consumo en relación con los precios públicos de la API. Las lecturas de uso podían tardar varios minutos en estabilizarse.",
+        "context": "Antigravity 2.27.0 · Ultra 5× · Windows · una prueba por modelo",
+        "caution": "El anuncio oficial del 19 de mayo describe un fondo Gemini compartido según precios de API, suponiendo proporciones comparables de tokens de entrada, salida y caché. No verifica por sí mismo las mediciones del usuario ni establece un número fijo de consultas por suscripción.",
+        "followUp": "El 13 de noviembre (UTC), Yiji_Kong añadió pruebas de un turno sin lecturas de caché, una conversación cada vez, con Ultra de 100 USD al mes. Al normalizar por el coste público de la API en dólares, afirma obtener 1× para Flash/Hydrogen y 3× para Argon/Carbon/Orchestrator con Carbon en ambos límites; Carbon con AI Credits coincidiría con la tarifa de API. Son mediciones del autor, sin reproducción independiente ni confirmación oficial de una regla de 3×."
+      },
+      "ja": {
+        "title": "Argon と Flash：ある利用者の利用枠比較",
+        "summary": "投稿者は Argon High と Flash 3.8 High を比較し、公開 API 料金に対する利用枠消費の違いを報告しました。使用量の表示が安定するまで数分かかる場合もあったそうです。",
+        "context": "Antigravity 2.27.0 · Ultra 5× · Windows · 各モデル1回の試行",
+        "caution": "5月19日の公式発表は、入力・出力・キャッシュ token の比率が同等という前提で、API 価格に沿って減る Gemini の共有枠を説明しています。これは本人の測定を独立に裏付けるものでも、契約ごとの固定質問回数を示すものでもありません。",
+        "followUp": "11月13日（UTC）、Yiji_Kong は月額100米ドルの Ultra で、キャッシュ読み取りなし・会話を一つずつ実行する単一ターンの追加テストを報告しました。公開 API のドル費用で正規化すると、両方の枠で Flash / Hydrogen は1倍、Argon / Carbon / Carbon Orchestrator は3倍、AI Credits で支払った Carbon は API 価格通りだったと述べています。本人の測定であり、独立した再現や公式の3倍ルールの確認ではありません。"
+      },
+      "ko": {
+        "title": "Argon과 Flash: 한 사용자의 사용량 비교",
+        "summary": "작성자는 Argon High와 Flash 3.8 High를 비교해 공개 API 가격 대비 사용량 차이를 보고했습니다. 사용량 표시가 안정되기까지 작업 종료 후 몇 분이 걸리기도 했다고 합니다.",
+        "context": "Antigravity 2.27.0 · Ultra 5× · Windows · 모델별 1회 테스트",
+        "caution": "5월 19일 공식 발표는 입력·출력·캐시 토큰 비율이 비슷하다는 전제에서 API 가격에 따라 소모되는 Gemini 공유 할당량을 설명합니다. 이것만으로 사용자 측정을 독립 검증하거나 구독별 고정 질문 횟수를 확정할 수는 없습니다.",
+        "followUp": "11월 13일(UTC) Yiji_Kong은 월 100달러 Ultra에서 캐시 읽기 없이 대화를 하나씩 실행한 단일 턴 추가 시험을 보고했습니다. 공개 API 달러 비용으로 정규화하면 두 할당량 모두 Flash / Hydrogen은 1배, Argon / Carbon / Carbon Orchestrator는 3배였고, AI Credits로 결제한 Carbon은 API 가격과 일치했다고 합니다. 작성자의 측정이며 독립 재현이나 공식 3배 규칙 확인은 아닙니다."
+      },
+      "ar": {
+        "title": "مقارنة استهلاك حصة Argon وFlash لدى مستخدم",
+        "summary": "قارن الكاتب بين Argon High وFlash 3.8 High وأبلغ عن اختلاف استهلاك الحصة مقارنةً بأسعار API المنشورة. ولاحظ أن قراءة الاستخدام قد تستقر بعد دقائق من انتهاء المهمة.",
+        "context": "Antigravity 2.27.0 · Ultra ‎5×‎ · Windows · تشغيل واحد لكل نموذج",
+        "caution": "يصف إعلان 19 مايو حصة Gemini مشتركة تُحسب وفق أسعار API، بافتراض أوزان متقاربة لتوكنات الإدخال والإخراج والتخزين المؤقت. هذا لا يؤكّد القياس الفردي ولا يحدّد عدد طلبات ثابتًا لكل اشتراك.",
+        "followUp": "في 13 نوفمبر بتوقيت UTC، أضاف Yiji_Kong تجارب من تفاعل واحد بلا قراءات من ذاكرة التخزين المؤقت، على خطة Ultra بسعر 100 دولار. أبلغ عن ‎1×‎ لـ Flash وHydrogen و‎3×‎ لـ Argon وCarbon وCarbon Orchestrator في فترتَي الحصة قياسًا إلى تكلفة API، وعن توافق Carbon المدفوع بالأرصدة مع أسعار API. هذه قياسات الكاتب دون إعادة اختبار مستقلة."
+      }
+    }
+  },
+  {
+    "id": "argon-first-impressions",
+    "category": "experience",
+    "author": "Roedy_Rustam",
+    "publishedAt": "2026-10-23T09:36:00Z",
+    "url": "https://discuss.ai.google.dev/t/finally-available-first-impressions-of-gemini-4-argon-in-antigravity-app/191814",
+    "reviewedAt": "2026-10-29",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "A positive first impression of Argon for coding",
+        "summary": "The author described a responsive experience with multi-file TypeScript refactoring and new modules, and reported that context held up well during their work.",
+        "context": "Antigravity App · Argon Medium · personal coding workflow",
+        "caution": "A first impression, not a controlled benchmark. The author also promotes a personal development tool in the post.",
+        "followUp": "No independent follow-up test is included in this collection yet."
+      },
+      "zh-CN": {
+        "title": "Argon 编程体验：一条正面初评",
+        "summary": "作者分享了多文件 TypeScript 重构和新增模块的使用体验，认为响应较快，工作过程中上下文保持良好。",
+        "context": "Antigravity App · Argon Medium · 个人编程工作流",
+        "caution": "这是初步体验，不是受控评测。原帖也介绍了作者自己的开发工具。",
+        "followUp": "当前合集尚无独立后续测试。"
+      },
+      "zh-TW": {
+        "title": "Argon 程式開發體驗：一則正面初評",
+        "summary": "作者分享多檔案 TypeScript 重構與新增模組的使用體驗，認為回應較快，工作過程中上下文保持良好。",
+        "context": "Antigravity App · Argon Medium · 個人開發工作流程",
+        "caution": "這是初步體驗，並非受控評測。原文也介紹作者自己的開發工具。",
+        "followUp": "目前合輯尚無獨立後續測試。"
+      },
+      "es": {
+        "title": "Una primera impresión positiva de Argon para programar",
+        "summary": "El autor describe una experiencia ágil al refactorizar TypeScript en varios archivos y crear módulos, con buena continuidad del contexto durante su trabajo.",
+        "context": "Antigravity App · Argon Medium · flujo personal de programación",
+        "caution": "Es una primera impresión, no una evaluación controlada. El autor también promociona una herramienta propia en la publicación.",
+        "followUp": "Todavía no incluimos una prueba independiente de seguimiento."
+      },
+      "ja": {
+        "title": "コーディングでの Argon の好意的な第一印象",
+        "summary": "投稿者は複数ファイルの TypeScript リファクタリングやモジュール追加で応答が速く、作業中の文脈もよく維持されたと述べています。",
+        "context": "Antigravity App · Argon Medium · 個人の開発ワークフロー",
+        "caution": "統制された評価ではなく第一印象です。投稿には作者自身の開発ツールの紹介も含まれます。",
+        "followUp": "この一覧には独立した追試はまだありません。"
+      },
+      "ko": {
+        "title": "코딩에서 Argon에 대한 긍정적인 첫인상",
+        "summary": "작성자는 여러 파일의 TypeScript 리팩터링과 모듈 추가 작업에서 응답이 빠르고 작업 맥락도 잘 유지되었다고 설명합니다.",
+        "context": "Antigravity App · Argon Medium · 개인 개발 작업 흐름",
+        "caution": "통제된 벤치마크가 아닌 첫인상입니다. 게시물에는 작성자 자신의 개발 도구 홍보도 포함되어 있습니다.",
+        "followUp": "아직 이 모음에는 독립적인 후속 테스트가 없습니다."
+      },
+      "ar": {
+        "title": "انطباع أول إيجابي عن Argon في البرمجة",
+        "summary": "أشار الكاتب إلى سرعة الاستجابة أثناء إعادة تنظيم ملفات TypeScript وإنشاء وحدات جديدة، وقال إن سياق المحادثة ظلّ مفيدًا طوال العمل.",
+        "context": "تطبيق Antigravity · Argon Medium · سير عمل برمجي شخصي",
+        "caution": "هذه تجربة أولية بلا اختبار مضبوط. يروّج المنشور أيضًا لأداة تطوير خاصة بالكاتب.",
+        "followUp": "لا يتضمّن هذا السجل متابعة اختُبرت على نحو مستقل."
+      }
+    }
+  },
+  {
+    "id": "desktop-performance",
+    "category": "performance",
+    "author": "Iamemily2050",
+    "publishedAt": "2026-10-25T08:52:00Z",
+    "url": "https://discuss.ai.google.dev/t/desktop-app-gets-slow-while-agents-work-decorative-animations-drive-the-cpu-the-language-server-grows-to-2-9-gb-and-long-conversations-keep-every-step-on-the-page/192071",
+    "reviewedAt": "2026-11-10",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "Desktop slowdown during long agent sessions",
+        "summary": "The author reported animation-related CPU activity and a language-server process reaching about 2.9 GB after hours of use. Long conversations also felt increasingly heavy.",
+        "context": "Antigravity App 2.26.0 · Windows 11 · Ryzen 7 5800H · 32 GB RAM",
+        "caution": "The author could not distinguish a memory leak from an unbounded cache. Desktop UI performance is separate from model reasoning quality.",
+        "followUp": "A reply suggests reduced motion and version 2.28.0. On November 5, Diego_Silva reported crashes in 2.29.0 on Windows 11 Pro with 64 GB RAM after long conversations. This is another personal report, not a verified cause or general fix."
+      },
+      "zh-CN": {
+        "title": "长时间运行 Agent 后的桌面卡顿",
+        "summary": "作者报告动画带来 CPU 活动，语言服务器进程在运行数小时后达到约 2.9 GB，长对话页面也变得更沉重。",
+        "context": "Antigravity App 2.26.0 · Windows 11 · Ryzen 7 5800H · 32 GB 内存",
+        "caution": "作者无法区分内存泄漏和无上限缓存。桌面界面性能也不能等同于模型推理质量。",
+        "followUp": "一条回复建议减少动态效果并升级至 2.28.0。11 月 5 日，Diego_Silva 又报告在 Windows 11 Pro、64 GB 内存的机器上，2.29.0 的长对话会伴随崩溃。这仍是个人经历，不能据此确定原因或通用修复。"
+      },
+      "zh-TW": {
+        "title": "長時間執行 Agent 後的桌面卡頓",
+        "summary": "作者回報動畫帶來 CPU 活動，語言伺服器程序在執行數小時後達到約 2.9 GB，長對話頁面也變得更沉重。",
+        "context": "Antigravity App 2.26.0 · Windows 11 · Ryzen 7 5800H · 32 GB 記憶體",
+        "caution": "作者無法區分記憶體洩漏與無上限快取。桌面介面效能不能等同於模型推理品質。",
+        "followUp": "一則回覆建議減少動態效果並升級至 2.28.0。11 月 5 日，Diego_Silva 又回報在 Windows 11 Pro、64 GB 記憶體的機器上，2.29.0 的長對話會伴隨當機。這仍是個人經驗，不能據此確定原因或通用修復。"
+      },
+      "es": {
+        "title": "Lentitud del escritorio durante sesiones largas de agentes",
+        "summary": "El autor observó actividad de CPU por animaciones y un proceso del servidor de lenguaje de unos 2,9 GB tras horas de uso. Las conversaciones largas también se volvían más pesadas.",
+        "context": "Antigravity App 2.26.0 · Windows 11 · Ryzen 7 5800H · 32 GB de RAM",
+        "caution": "El autor no pudo distinguir entre una fuga de memoria y una caché sin límite. El rendimiento de la interfaz no equivale a la calidad de razonamiento del modelo.",
+        "followUp": "Una respuesta propone reducir el movimiento y actualizar a 2.28.0. El 5 de noviembre, Diego_Silva describió fallos en 2.29.0 tras conversaciones largas en Windows 11 Pro con 64 GB de RAM. Es otro relato personal, no una causa demostrada ni una solución general."
+      },
+      "ja": {
+        "title": "長時間のエージェント利用でデスクトップが重くなる",
+        "summary": "投稿者はアニメーションに伴う CPU 使用と、数時間後に約2.9 GBに達する言語サーバーを報告しています。長い会話の画面も重くなったそうです。",
+        "context": "Antigravity App 2.26.0 · Windows 11 · Ryzen 7 5800H · RAM 32 GB",
+        "caution": "メモリリークと無制限キャッシュの区別はできていません。画面の性能とモデルの推論品質は別の問題です。",
+        "followUp": "返信では動きを減らす設定と 2.28.0 への更新が提案されています。11月5日には Diego_Silva が Windows 11 Pro・64 GB RAM の環境で、2.29.0 の長い会話中にクラッシュすると報告しました。個人の体験であり、原因や一般的な修正を確認したものではありません。"
+      },
+      "ko": {
+        "title": "긴 에이전트 세션에서 느려지는 데스크톱",
+        "summary": "작성자는 애니메이션에 따른 CPU 활동과 몇 시간 후 약 2.9 GB까지 늘어난 언어 서버 프로세스를 보고했습니다. 긴 대화 화면도 무거워졌다고 합니다.",
+        "context": "Antigravity App 2.26.0 · Windows 11 · Ryzen 7 5800H · RAM 32 GB",
+        "caution": "작성자는 메모리 누수와 무제한 캐시를 구분하지 못했습니다. 화면 성능과 모델의 추론 품질은 별개입니다.",
+        "followUp": "한 답글은 동작 줄이기와 2.28.0 업데이트를 제안했습니다. 11월 5일 Diego_Silva는 Windows 11 Pro·64 GB RAM 환경에서 2.29.0의 긴 대화 중 충돌을 보고했습니다. 또 다른 개인 경험이며 원인이나 일반적인 해결책을 검증한 것은 아닙니다."
+      },
+      "ar": {
+        "title": "تباطؤ تطبيق سطح المكتب خلال جلسات الوكيل الطويلة",
+        "summary": "أبلغ الكاتب عن نشاط للمعالج مرتبط بالحركات، وعن وصول استهلاك خادم اللغة إلى نحو 2.9 غيغابايت بعد ساعات من الاستخدام. كما أصبحت المحادثات الطويلة أثقل.",
+        "context": "Antigravity 2.26.0 · Windows 11 · Ryzen 7 5800H · ذاكرة 32 غيغابايت",
+        "caution": "لم يستطع الكاتب التمييز بين تسرب الذاكرة ونمو ذاكرة التخزين المؤقت. أداء الواجهة مستقل عن جودة استدلال النموذج.",
+        "followUp": "اقترح ردّ تقليل الحركة وتجربة الإصدار 2.28.0. وفي 5 نوفمبر أبلغ Diego_Silva عن أعطال في 2.29.0 على Windows 11 Pro بذاكرة 64 غيغابايت بعد محادثات طويلة. لا يؤكّد هذا سببًا أو إصلاحًا عامًا."
+      }
+    }
+  },
+  {
+    "id": "unused-pro-argon-zero-quota",
+    "category": "quota",
+    "author": "Carlos_Morales_avi",
+    "publishedAt": "2026-10-29T03:31:48Z",
+    "url": "https://discuss.ai.google.dev/t/bug-gemini-4-argon-shows-0-weekly-quota-on-a-separate-paid-google-ai-pro-account-with-virtually-no-antigravity-usage/196609",
+    "reviewedAt": "2026-11-02",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "A largely unused Pro account showing 0% Argon quota",
+        "summary": "The author reports that a second paid Pro account showed no weekly Argon quota despite very little prior Antigravity use. Restarting, updating, and testing a fresh local profile did not change the displayed balance.",
+        "context": "Windows desktop · self-reported paid AI Pro · two accounts on the same computer and network · client version not stated",
+        "caution": "This does not establish a shared device quota, a failed scheduled reset, or a confirmed backend fault. Account eligibility and actual provisioning were not independently verified. Switching accounts is not a demonstrated remedy.",
+        "followUp": "On October 30, forum member Rebbanpalli_Naveen suggested checking subscription eligibility and contacting Google One support. Their staff status is unverified; the author has not confirmed a resolution."
+      },
+      "zh-CN": {
+        "title": "很少使用的 Pro 账户也显示 Argon 周额度为 0%",
+        "summary": "作者称，第二个付费 Pro 账户此前几乎未使用 Antigravity，却显示 Argon 每周剩余额度为 0%。重启、更新及使用全新本地配置后，显示的余额仍未变化。",
+        "context": "Windows 桌面 · 作者自述付费 AI Pro · 两个账户共用电脑与网络 · 未注明客户端版本",
+        "caution": "这不能证明存在设备共享额度、定时重置失败或后台故障。账户资格和实际额度分配均未独立核实，切换账户也不是已验证的解决方法。",
+        "followUp": "10 月 30 日，论坛成员 Rebbanpalli_Naveen 建议核对订阅资格并联系 Google One 支持。其官方身份未经核实，原作者尚未确认解决。"
+      },
+      "zh-TW": {
+        "title": "很少使用的 Pro 帳戶也顯示 Argon 週額度為 0%",
+        "summary": "作者表示，第二個付費 Pro 帳戶先前幾乎未使用 Antigravity，卻顯示 Argon 每週剩餘額度為 0%。重新啟動、更新及使用全新本機設定後，顯示的餘額仍未變化。",
+        "context": "Windows 桌面 · 作者自述付費 AI Pro · 兩個帳戶共用電腦與網路 · 未註明用戶端版本",
+        "caution": "這不能證明存在裝置共用額度、定時重置失敗或後端故障。帳戶資格和實際額度分配均未獨立核實，切換帳戶也不是已驗證的解決方法。",
+        "followUp": "10 月 30 日，論壇成員 Rebbanpalli_Naveen 建議核對訂閱資格並聯絡 Google One 支援。其官方身分未經核實，原作者尚未確認解決。"
+      },
+      "es": {
+        "title": "Una cuenta Pro apenas utilizada muestra un 0 % de cuota de Argon",
+        "summary": "El autor afirma que una segunda cuenta Pro de pago mostraba cero cuota semanal de Argon pese a haber usado muy poco Antigravity. Reiniciar, actualizar y probar un perfil local nuevo no cambiaron el saldo mostrado.",
+        "context": "Escritorio Windows · AI Pro de pago según el autor · dos cuentas en el mismo equipo y red · versión no indicada",
+        "caution": "Esto no demuestra una cuota compartida por dispositivo, un reinicio programado fallido ni un fallo del servidor confirmado. No verificamos de forma independiente la elegibilidad ni la asignación de la cuenta. Cambiar de cuenta no es una solución demostrada.",
+        "followUp": "El 30 de octubre, el miembro del foro Rebbanpalli_Naveen sugirió comprobar la elegibilidad de la suscripción y contactar con Google One. No verificamos que sea personal oficial; el autor no ha confirmado una solución."
+      },
+      "ja": {
+        "title": "ほぼ未使用の Pro アカウントでも Argon の週枠が0%と表示",
+        "summary": "投稿者によると、Antigravity をほとんど使っていない2つ目の有料 Pro アカウントでも、Argon の週利用枠が0%でした。再起動、更新、新しいローカルプロファイルでの確認後も表示は変わらなかったそうです。",
+        "context": "Windows デスクトップ · 有料 AI Pro と自己申告 · 同じPCとネットワークで2アカウントを利用 · バージョン不明",
+        "caution": "端末単位の共有枠、定期リセットの失敗、サーバー障害が証明されたわけではありません。アカウントの対象資格や割り当ては独立して確認できておらず、アカウント切り替えも実証済みの解決策ではありません。",
+        "followUp": "10月30日、フォーラム参加者 Rebbanpalli_Naveen は契約の対象資格の確認と Google One サポートへの相談を提案しました。公式スタッフかは未確認で、投稿者による解決の報告もありません。"
+      },
+      "ko": {
+        "title": "거의 사용하지 않은 Pro 계정도 Argon 주간 잔량 0% 표시",
+        "summary": "작성자는 Antigravity를 거의 사용하지 않은 두 번째 유료 Pro 계정에서도 Argon 주간 잔량이 0%였다고 보고했습니다. 재시작, 업데이트, 새 로컬 프로필로 확인한 뒤에도 표시된 잔량은 바뀌지 않았다고 합니다.",
+        "context": "Windows 데스크톱 · 유료 AI Pro라는 작성자의 설명 · 같은 컴퓨터와 네트워크의 두 계정 · 클라이언트 버전 미기재",
+        "caution": "기기별 공유 한도, 정기 초기화 실패 또는 서버 장애가 입증된 것은 아닙니다. 계정 자격과 실제 할당량은 독립적으로 확인하지 않았으며, 계정 전환도 검증된 해결책이 아닙니다.",
+        "followUp": "10월 30일 포럼 회원 Rebbanpalli_Naveen은 구독 자격 확인과 Google One 지원 문의를 제안했습니다. 공식 직원 여부는 확인하지 않았으며 원 작성자의 해결 확인도 없습니다."
+      },
+      "ar": {
+        "title": "حساب Pro شبه غير مستخدم يعرض حصة Argon عند 0%",
+        "summary": "أفاد الكاتب بأن حساب Pro مدفوعًا ثانيًا لم يُظهر حصة أسبوعية لـ Argon رغم قلّة الاستخدام. لم تتغيّر القراءة بعد إعادة التشغيل والتحديث أو تجربة ملف شخصي محلي جديد.",
+        "context": "تطبيق Windows · AI Pro مدفوع بحسب الكاتب · حسابان على الجهاز والشبكة نفسيهما · الإصدار غير مذكور",
+        "caution": "لا يثبت التقرير اشتراك الجهاز في حصة واحدة، أو فشل تجديد مجدول، أو خللًا مؤكدًا في الخادم. لم تُتحقّق بصورة مستقلة أهلية الحساب أو الحصة المخصّصة له.",
+        "followUp": "في 30 أكتوبر اقترح Rebbanpalli_Naveen التحقّق من أهلية الاشتراك والتواصل مع دعم Google One. لم تتأكّد صفته الرسمية ولم يؤكّد الكاتب حلّ المشكلة."
+      }
+    }
+  },
+  {
+    "id": "ide-inline-suggestion-offset",
+    "category": "performance",
+    "author": "Huu_Phuc_Vo",
+    "publishedAt": "2026-10-29T02:10:23Z",
+    "url": "https://discuss.ai.google.dev/t/report-an-error-about-inline-suggestion-in-antigravity/196598",
+    "reviewedAt": "2026-11-04",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "Misaligned inline suggestions after an IDE update",
+        "summary": "Huu_Phuc_Vo reports that inline suggestions overlapped existing code after upgrading to IDE 2.6.0, making Tab acceptance unreliable. Another participant reports a similar display issue.",
+        "context": "Antigravity IDE 2.6.0 · original author’s OS and extensions not specified",
+        "caution": "This concerns editor completion placement, not Argon reasoning quality. Another forum participant could not reproduce it; their staff status is unverified.",
+        "followUp": "On November 3, Nicolas_Zero said changing line endings from CRLF to LF helped in their own case. Their environment is unspecified, and this is not a confirmed general fix. On November 4, amh15 also reported that switching individual files to LF fixed the display in their Windows PHP/text workflow with Devsense; this remains a user-reported workaround."
+      },
+      "zh-CN": {
+        "title": "IDE 更新后的内联补全错位",
+        "summary": "Huu_Phuc_Vo 称，升级至 IDE 2.6.0 后，补全建议与现有代码重叠，按 Tab 接受也不可靠。另一位参与者报告了类似显示问题。",
+        "context": "Antigravity IDE 2.6.0 · 原作者未注明系统和扩展",
+        "caution": "这是编辑器补全位置问题，不能等同于 Argon 推理质量。另有论坛参与者未能复现，其官方身份未经核实。",
+        "followUp": "11 月 3 日，Nicolas_Zero 表示将换行符从 CRLF 改为 LF 后，自己的问题得到改善。其环境未注明，不能视为通用修复。 11 月 4 日，amh15 也称在 Windows、Devsense 的 PHP 和文本文件工作流中，逐个文件改为 LF 后显示恢复。这仍是用户自述的临时办法。"
+      },
+      "zh-TW": {
+        "title": "IDE 更新後的行內補全錯位",
+        "summary": "Huu_Phuc_Vo 表示，升級至 IDE 2.6.0 後，補全建議與既有程式碼重疊，按 Tab 接受也不可靠。另一位參與者回報類似顯示問題。",
+        "context": "Antigravity IDE 2.6.0 · 原作者未註明系統與擴充功能",
+        "caution": "這是編輯器補全位置問題，不能等同於 Argon 推理品質。另有論壇參與者未能重現，其官方身分未經核實。",
+        "followUp": "11 月 3 日，Nicolas_Zero 表示將換行符號從 CRLF 改為 LF 後，自己的問題獲得改善。其環境未註明，不能視為通用修復。 11 月 4 日，amh15 也表示在 Windows、Devsense 的 PHP 與文字檔工作流程中，逐一將檔案改為 LF 後顯示恢復。這仍是使用者自述的暫時作法。"
+      },
+      "es": {
+        "title": "Sugerencias en línea desalineadas tras actualizar el IDE",
+        "summary": "Huu_Phuc_Vo afirma que las sugerencias se superponían al código tras actualizar al IDE 2.6.0 y no se podían aceptar con Tab de forma fiable. Otro participante describe un problema visual similar.",
+        "context": "Antigravity IDE 2.6.0 · sistema operativo y extensiones del autor no indicados",
+        "caution": "Afecta a la posición de las sugerencias del editor, no demuestra un problema de razonamiento de Argon. Otro miembro del foro no logró reproducirlo; no verificamos que sea personal oficial.",
+        "followUp": "El 3 de noviembre, Nicolas_Zero dijo que cambiar los finales de línea de CRLF a LF ayudó en su caso. No indicó su entorno y no es una solución general confirmada. El 4 de noviembre, amh15 también indicó que cambiar cada archivo a LF corrigió la visualización en Windows con PHP, archivos de texto y Devsense; sigue siendo una solución provisional descrita por un usuario."
+      },
+      "ja": {
+        "title": "IDE 更新後にインライン補完の位置がずれる",
+        "summary": "Huu_Phuc_Vo は IDE 2.6.0 への更新後、補完候補が既存コードに重なり、Tab キーで正確に採用できなくなったと報告しています。別の参加者も似た表示を報告しました。",
+        "context": "Antigravity IDE 2.6.0 · 元の投稿者の OS と拡張機能は不明",
+        "caution": "エディターの補完位置の問題であり、Argon の推論品質を示すものではありません。再現できなかった参加者もいますが、公式スタッフかは未確認です。",
+        "followUp": "11月3日、Nicolas_Zero は改行コードを CRLF から LF に変えると自身の環境では改善したと述べました。環境の詳細は不明で、一般的な修正と確認されたわけではありません。 11月4日には amh15 も、Windows と Devsense で PHP・テキストファイルを個別に LF に変えると表示が直ったと報告しました。引き続き利用者による回避策の報告です。"
+      },
+      "ko": {
+        "title": "IDE 업데이트 후 어긋나는 인라인 완성 위치",
+        "summary": "Huu_Phuc_Vo는 IDE 2.6.0 업데이트 후 완성 제안이 기존 코드와 겹쳐 Tab으로 정확히 수락하기 어렵다고 보고했습니다. 다른 참여자도 비슷한 표시 문제를 보고했습니다.",
+        "context": "Antigravity IDE 2.6.0 · 원 작성자의 운영체제와 확장 기능 미기재",
+        "caution": "편집기의 완성 표시 위치 문제이며 Argon 추론 품질을 입증하지 않습니다. 재현하지 못한 포럼 참여자도 있지만 공식 직원 여부는 확인하지 않았습니다.",
+        "followUp": "11월 3일 Nicolas_Zero는 줄바꿈을 CRLF에서 LF로 바꾸자 자신의 문제가 개선됐다고 했습니다. 환경은 미기재이며 일반적인 해결책으로 확인된 것은 아닙니다. 11월 4일 amh15도 Windows와 Devsense에서 PHP 및 텍스트 파일을 각각 LF로 바꾸자 표시가 정상화됐다고 보고했습니다. 여전히 사용자가 보고한 임시 방편입니다."
+      },
+      "ar": {
+        "title": "اقتراحات الإكمال تظهر في موضع خاطئ بعد تحديث بيئة التطوير",
+        "summary": "أبلغ Huu_Phuc_Vo بأن الاقتراحات تداخلت مع الكود الموجود بعد تحديث بيئة التطوير إلى 2.6.0، فأصبح قبولها بزر Tab غير موثوق. وصف مشارك آخر مشكلة عرض مشابهة.",
+        "context": "Antigravity IDE 2.6.0 · نظام الكاتب وإضافاته غير مذكورين",
+        "caution": "تتعلّق الملاحظة بموضع الإكمال في المحرّر. لم يتمكّن مشارك آخر من تكرارها، ولم تُتحقّق صفته الرسمية.",
+        "followUp": "في 3 نوفمبر قال Nicolas_Zero إن تحويل نهايات الأسطر من CRLF إلى LF ساعد في حالته. وفي 4 نوفمبر ذكر amh15 إصلاحًا مشابهًا لملفات منفردة في سير عمل PHP على Windows مع Devsense. تظلّ هذه حلولًا أبلغ عنها المستخدمون."
+      }
+    }
+  },
+  {
+    "id": "acp-credit-overages",
+    "category": "quota",
+    "author": "nerophon",
+    "publishedAt": "2026-11-03T03:59:56Z",
+    "url": "https://discuss.ai.google.dev/t/antigravity-acp-never-draws-on-ai-credits-when-the-plan-quota-is-exhausted-credits-work-in-the-app/197833",
+    "reviewedAt": "2026-11-05",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "ACP stops at the plan limit while the app uses purchased credits",
+        "summary": "nerophon reports that Argon stopped with a usage-limit message in T3 Code after the included quota ran out, while the same account and model continued using purchased AI credits in the Antigravity app.",
+        "context": "antigravity-acp 1.3.0 · T3 Code · oauth-personal · macOS 26.5 arm64 · self-reported AI Pro with purchased credits",
+        "caution": "A single user’s comparison, not proof of a general ACP restriction or a reset failure. We have not reproduced it or verified account settings.",
+        "followUp": "A forum member suggested this is a version limitation. Their staff status and claimed engineering escalation are unverified; no confirmed resolution from the author."
+      },
+      "zh-CN": {
+        "title": "ACP 达到套餐额度后停止，App 仍可使用已购积分",
+        "summary": "nerophon 称，套餐额度耗尽后，T3 Code 中的 Argon 提示达到用量上限；同一账户、同一模型在 Antigravity App 中仍能使用已购 AI 积分。",
+        "context": "antigravity-acp 1.3.0 · T3 Code · oauth-personal · macOS 26.5 arm64 · 作者自述 AI Pro 并已购积分",
+        "caution": "这是单个用户的对比，不能证明 ACP 普遍存在这一限制或发生了重置故障。我们尚未复现，也未核实账户设置。",
+        "followUp": "一位论坛成员称这属于版本限制；其官方身份和所称工程升级处理均未核实，原作者尚未确认解决。"
+      },
+      "zh-TW": {
+        "title": "ACP 達到方案額度後停止，App 仍可使用已購點數",
+        "summary": "nerophon 表示，方案額度耗盡後，T3 Code 中的 Argon 提示達到用量上限；同一帳戶、同一模型在 Antigravity App 中仍能使用已購 AI 點數。",
+        "context": "antigravity-acp 1.3.0 · T3 Code · oauth-personal · macOS 26.5 arm64 · 作者自述 AI Pro 並已購點數",
+        "caution": "這是單一使用者的比較，不能證明 ACP 普遍存在此限制或發生重置故障。我們尚未重現，也未核實帳戶設定。",
+        "followUp": "一位論壇成員稱這屬於版本限制；其官方身分及所稱工程團隊處理均未核實，原作者尚未確認解決。"
+      },
+      "es": {
+        "title": "ACP se detiene al agotar la cuota, pero la app usa créditos comprados",
+        "summary": "nerophon afirma que Argon mostró un límite de uso en T3 Code al agotar la cuota incluida, mientras la misma cuenta y modelo seguían usando créditos de IA comprados en la app de Antigravity.",
+        "context": "antigravity-acp 1.3.0 · T3 Code · oauth-personal · macOS 26.5 arm64 · AI Pro y créditos comprados según el autor",
+        "caution": "Es la comparación de un solo usuario, no prueba una restricción general de ACP ni un reinicio fallido. No la hemos reproducido ni verificado los ajustes de la cuenta.",
+        "followUp": "Un miembro del foro lo atribuyó a una limitación de versión. Su condición de personal oficial y la supuesta escalación a ingeniería no están verificadas; el autor no confirmó una solución."
+      },
+      "ja": {
+        "title": "ACP は利用枠で停止する一方、アプリでは購入クレジットを利用",
+        "summary": "nerophon によると、付属の利用枠を使い切ると T3 Code の Argon は上限メッセージで停止しましたが、同じアカウントとモデルは Antigravity App で購入済み AI クレジットを使い続けられたそうです。",
+        "context": "antigravity-acp 1.3.0 · T3 Code · oauth-personal · macOS 26.5 arm64 · AI Pro と購入クレジットは自己申告",
+        "caution": "1人の比較報告であり、ACP 全般の制限やリセット失敗を証明するものではありません。再現やアカウント設定の確認は行っていません。",
+        "followUp": "フォーラム参加者はバージョンの制限と説明していますが、公式スタッフか、開発チームへの報告が行われたかは未確認です。投稿者の解決報告もありません。"
+      },
+      "ko": {
+        "title": "ACP는 한도에서 멈추지만 앱은 구매한 크레딧 사용",
+        "summary": "nerophon은 포함된 할당량을 소진하자 T3 Code의 Argon이 사용 한도 메시지로 멈췄지만, 같은 계정과 모델은 Antigravity 앱에서 구매한 AI 크레딧을 계속 사용했다고 보고했습니다.",
+        "context": "antigravity-acp 1.3.0 · T3 Code · oauth-personal · macOS 26.5 arm64 · AI Pro와 크레딧 구매는 작성자 설명",
+        "caution": "한 사용자의 비교이며 ACP 전체의 제한이나 초기화 실패를 입증하지 않습니다. 재현하거나 계정 설정을 검증하지 않았습니다.",
+        "followUp": "포럼 참여자는 버전 제한이라고 설명했지만 공식 직원 여부와 개발팀 전달 주장은 확인되지 않았습니다. 원 작성자의 해결 확인도 없습니다."
+      },
+      "ar": {
+        "title": "توقّف ACP عند حدّ الخطة بينما استخدم التطبيق أرصدة مدفوعة",
+        "summary": "أفاد nerophon بأن Argon توقّف في T3 Code بعد نفاد الحصة المضمّنة، بينما استمرّ النموذج نفسه على الحساب نفسه باستخدام أرصدة AI المدفوعة في تطبيق Antigravity.",
+        "context": "antigravity-acp 1.3.0 · T3 Code · oauth-personal · macOS 26.5 arm64 · AI Pro بحسب الكاتب",
+        "caution": "المقارنة تخصّ مستخدمًا واحدًا. لم نكرّرها، ولم نتحقّق من إعدادات الحساب أو من وجود قيد عام في ACP.",
+        "followUp": "اقترح عضو في المنتدى أن القيد مرتبط بالإصدار. لم تُتحقّق صفته الرسمية ولا التصعيد الهندسي الذي ذكره، ولم يؤكّد الكاتب حلًا."
+      }
+    }
+  },
+  {
+    "id": "btw-background-loop",
+    "category": "quota",
+    "author": "burackb",
+    "publishedAt": "2026-11-04T10:35:54.550Z",
+    "url": "https://discuss.ai.google.dev/t/after-the-latest-antigravity-app-update-btw-side-question-kept-re-running-the-same-turn-in-a-background-loop-259-turns-30m-tokens-weekly-quota-dropped-50-30/198137",
+    "reviewedAt": "2026-11-15",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "A side question that reportedly kept running after its answer",
+        "summary": "burackb reports that a tool-using /btw question in a long /boost conversation resumed repeatedly without new input. On November 6, they revised the local count to 341 post-answer turns, including 259 empty turns; the displayed weekly quota fell from about 50% to 30%.",
+        "context": "Antigravity desktop 2.29.0 · Windows · long conversation · exact model per turn unavailable",
+        "caution": "The turn counts and quota change are self-reported, not an independently reproduced billing audit. Cached and uncached token totals cannot establish a subscription consumption rate or identify a backend cause. This is separate from a global reset.",
+        "followUp": "After initially saying it appeared solved, burackb posted a November 12 (UTC) retest on Desktop 2.31.1 / Windows: the runaway loop did not recur, but all eight /btw questions had zero first-turn cache reads and separate forks lacked earlier side-question context. These personal logs do not verify the proposed cause or billed quota. In contrast, killobes found no /btw loop in their own logs despite high usage. A general fix remains unconfirmed."
+      },
+      "zh-CN": {
+        "title": "侧边提问回答结束后仍继续运行的个人反馈",
+        "summary": "burackb 反馈，长时间运行的 /boost 对话中，调用工具的 /btw 提问在回答后仍无新输入地续跑。11 月 6 日，作者将本地统计更正为回答后共 341 轮，其中 259 轮为空轮次；周额度显示约从 50% 降至 30%。",
+        "context": "Antigravity 桌面端 2.29.0 · Windows · 长对话 · 无法确认各轮实际模型",
+        "caution": "轮数和额度变化均为用户自报，未经独立复现或计费审计。缓存与非缓存 token 总量不能直接换算订阅消耗，也不能确定后端原因；这与全体用户额度重置不同。",
+        "followUp": "在最初表示似乎解决后，burackb 于 11 月 12 日（UTC）补充桌面端 2.31.1 / Windows 复测：没有再次触发无限续跑，但 8 次 /btw 提问首轮缓存读取均为零，独立分支也缺少此前侧边问答的上下文。这些个人日志不能证实作者推测的原因或实际计费额度。作为对照，killobes 虽有较高用量，却未在自己的日志中发现 /btw 循环；仍不能认定已通用修复。"
+      },
+      "zh-TW": {
+        "title": "側邊提問回答結束後仍持續執行的個人回報",
+        "summary": "burackb 回報，長時間執行的 /boost 對話中，呼叫工具的 /btw 提問在回答後，仍於沒有新輸入的情況下續跑。11 月 6 日，作者將本機統計更正為回答後共 341 輪，其中 259 輪為空輪次；週額度顯示約從 50% 降至 30%。",
+        "context": "Antigravity 桌面版 2.29.0 · Windows · 長對話 · 無法確認各輪實際模型",
+        "caution": "輪數與額度變化皆為使用者自述，未經獨立重現或計費稽核。快取與非快取 token 總數不能直接換算訂閱消耗，也無法確定後端原因；這與全體使用者額度重設不同。",
+        "followUp": "在最初表示似乎解決後，burackb 於 11 月 12 日（UTC）補充桌面版 2.31.1 / Windows 複測：未再次觸發無限續跑，但 8 次 /btw 提問首輪快取讀取皆為零，獨立分支也缺少先前側邊問答的脈絡。這些個人紀錄不能證實作者推測的原因或實際計費額度。作為對照，killobes 雖有較高用量，卻未在自身紀錄發現 /btw 循環；仍不能認定已全面修復。"
+      },
+      "es": {
+        "title": "Una pregunta lateral que habría seguido ejecutándose tras responder",
+        "summary": "burackb relata que una pregunta /btw con herramientas dentro de una conversación larga con /boost se reanudaba sin nuevas entradas. El 6 de noviembre revisó su recuento local a 341 turnos tras la respuesta, incluidos 259 vacíos; la cuota semanal mostrada bajó aproximadamente del 50% al 30%.",
+        "context": "Antigravity de escritorio 2.29.0 · Windows · conversación larga · modelo exacto por turno desconocido",
+        "caution": "Las cifras proceden del usuario y no de una reproducción independiente o auditoría de facturación. Los tokens con y sin caché no permiten calcular el consumo de la suscripción ni demostrar una causa del servidor. Es distinto de un restablecimiento global.",
+        "followUp": "Tras decir inicialmente que parecía resuelto, burackb publicó el 12 de noviembre (UTC) una nueva prueba en Desktop 2.31.1 / Windows: no reapareció el bucle, pero las ocho preguntas /btw tuvieron cero lecturas de caché en el primer turno y las ramas separadas carecían del contexto de preguntas laterales anteriores. Sus registros no verifican la causa propuesta ni la cuota facturada. En contraste, killobes no encontró bucles /btw en sus registros pese al consumo elevado. No se confirma una solución general."
+      },
+      "ja": {
+        "title": "回答後も動作を続けたというサイド質問の報告",
+        "summary": "burackb は、長い /boost 会話でツールを使った /btw 質問が、回答後も新しい入力なしで再開されたと報告しています。11月6日にはローカル記録の集計を回答後341ターン（うち空のターン259回）に訂正し、週の残量表示は約50%から30%へ下がったと述べました。",
+        "context": "Antigravity デスクトップ 2.29.0 · Windows · 長い会話 · 各ターンの正確なモデルは不明",
+        "caution": "数値は利用者の自己申告で、独立した再現や課金監査はありません。キャッシュ有無別の token 数から契約枠の消費率やバックエンドの原因を断定できません。全ユーザーへのリセットとは別の事例です。",
+        "followUp": "当初は解決したようだと述べた burackb が、11月12日（UTC）に Desktop 2.31.1 / Windows での再テストを追記しました。無限ループは再発しませんでしたが、8回すべての /btw 質問で初回のキャッシュ読み取りがゼロとなり、別々の分岐には以前のサイド質問の文脈がなかったそうです。個人のログは推測された原因や課金枠の消費を証明しません。一方、killobes は高い使用量でも自身のログに /btw ループはなかったと報告しており、一般的な修正は未確認です。"
+      },
+      "ko": {
+        "title": "답변이 끝난 뒤에도 계속 실행됐다는 보조 질문 사례",
+        "summary": "burackb는 긴 /boost 대화에서 도구를 사용한 /btw 질문이 답변 후에도 새 입력 없이 계속 재개됐다고 보고했습니다. 11월 6일 로컬 집계를 답변 후 총 341턴(빈 턴 259회 포함)으로 정정했으며, 주간 잔여 할당량 표시는 약 50%에서 30%로 줄었다고 합니다.",
+        "context": "Antigravity 데스크톱 2.29.0 · Windows · 긴 대화 · 각 턴의 정확한 모델은 확인 불가",
+        "caution": "수치는 사용자 진술이며 독립 재현이나 과금 감사 결과가 아닙니다. 캐시 및 비캐시 토큰 합계로 구독 할당량 소모율이나 서버 원인을 확정할 수 없습니다. 전체 사용자 대상 초기화와는 별개입니다.",
+        "followUp": "처음에는 해결된 것 같다고 했던 burackb가 11월 12일(UTC) Desktop 2.31.1 / Windows 재시험을 추가했습니다. 무한 반복은 재발하지 않았지만 /btw 질문 8개 모두 첫 턴의 캐시 읽기가 0이었고, 각각의 분기에는 이전 보조 질문의 맥락이 없었다고 합니다. 개인 로그만으로 추정 원인이나 실제 과금 할당량을 검증할 수 없습니다. 반면 killobes는 사용량이 높아도 자신의 로그에 /btw 반복이 없었다고 했습니다. 일반적인 수정 여부는 확인되지 않았습니다."
+      },
+      "ar": {
+        "title": "سؤال جانبي استمرّ في العمل بعد الإجابة بحسب أحد المستخدمين",
+        "summary": "أبلغ burackb بأن سؤال ‎/btw‎ يستخدم الأدوات داخل محادثة ‎/boost‎ طويلة استؤنف مرارًا دون إدخال جديد. وفي 6 نوفمبر عدّل العدد إلى 341 دورة بعد الإجابة، بينها 259 دورة فارغة، مع انخفاض الحصة الأسبوعية المعروضة من نحو 50% إلى 30%.",
+        "context": "Antigravity 2.29.0 لسطح المكتب · Windows · محادثة طويلة · النموذج في كل دورة غير معروف",
+        "caution": "هذه أعداد أبلغ عنها المستخدم. لا تحدّد توكنات التخزين المؤقّت وغيرها وحدها طريقة احتساب حصة الاشتراك أو سببًا في الخادم.",
+        "followUp": "في 12 نوفمبر بتوقيت UTC، لم تتكرّر الحلقة لدى الكاتب على إصدار 2.31.1، لكن ثمانية أسئلة ‎/btw‎ لم تُظهر قراءة من التخزين المؤقت في أول دورة، كما افتقرت المسارات المتفرّعة إلى سياق الأسئلة السابقة. ولم يجد killobes الحلقة في سجلاته رغم الاستخدام المكثّف. لا يوجد إصلاح عام مؤكّد."
+      }
+    }
+  },
+  {
+    "id": "ultra-argon-client-stall",
+    "category": "performance",
+    "author": "undowhai",
+    "publishedAt": "2026-11-08T15:26:02.913Z",
+    "url": "https://discuss.ai.google.dev/t/ultra-gemini-4-argon-fails-in-both-antigravity-desktop-and-cli-but-works-on-gemini-web-and-with-a-pro-account/199031",
+    "reviewedAt": "2026-11-11",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "An Ultra account stalls in Antigravity while comparison routes work",
+        "summary": "undowhai reports that Argon hangs or reaches a five-minute stream timeout in Antigravity Desktop and CLI on an Ultra account. Flash, Argon on Gemini Web, and Argon with a Pro account reportedly work on the same machine and network.",
+        "context": "CLI 1.5.3 · self-reported Google AI Ultra and Pro · desktop build and OS not specified",
+        "caution": "These personal comparisons do not establish a general outage or prove an entitlement, routing or capacity fault. The proposed backend explanations in replies remain unverified.",
+        "followUp": "On November 9, the author reported recurrence and unsuccessful OAuth/cache checks. On November 11, forum moderator chunduriv said the comparison had been passed to the team and called earlier plan/region capacity explanations unconfirmed. The author has not confirmed a resolution."
+      },
+      "zh-CN": {
+        "title": "Ultra 账户在 Antigravity 卡住，其他入口的对比仍正常",
+        "summary": "undowhai 称，Ultra 账户的 Argon 在 Antigravity 桌面端和 CLI 中卡住，或出现五分钟流超时；同一机器和网络上，Flash、Gemini 网页版的 Argon，以及 Pro 账户的 Argon 仍可使用。",
+        "context": "CLI 1.5.3 · 作者自述 Google AI Ultra 与 Pro · 桌面端版本和系统未注明",
+        "caution": "这些个人对比不能证明普遍故障，也不能确定权限同步、路由或容量原因。回复中提出的后端解释仍未经核实。",
+        "followUp": "11 月 9 日，作者报告问题再现，OAuth 和缓存排查未奏效。11 月 11 日，论坛版主 chunduriv 表示已将对比结果转交团队，并明确此前关于套餐和地区容量分配的解释尚未确认；原作者仍未确认解决。"
+      },
+      "zh-TW": {
+        "title": "Ultra 帳戶在 Antigravity 卡住，其他入口的比較仍正常",
+        "summary": "undowhai 表示，Ultra 帳戶的 Argon 在 Antigravity 桌面版與 CLI 卡住，或出現五分鐘串流逾時；同一機器與網路上，Flash、Gemini 網頁版的 Argon，以及 Pro 帳戶的 Argon 仍可使用。",
+        "context": "CLI 1.5.3 · 作者自述 Google AI Ultra 與 Pro · 桌面版版本和系統未註明",
+        "caution": "這些個人比較不能證明普遍故障，也無法確定權限同步、路由或容量原因。回覆中提出的後端解釋仍未經核實。",
+        "followUp": "11 月 9 日，作者回報問題再現，OAuth 與快取排查未奏效。11 月 11 日，論壇版主 chunduriv 表示已將比較結果轉交團隊，並明確指出先前關於方案與地區容量分配的解釋尚未確認；原作者仍未確認解決。"
+      },
+      "es": {
+        "title": "Una cuenta Ultra se bloquea en Antigravity mientras otras vías funcionan",
+        "summary": "undowhai afirma que Argon se queda cargando o agota un plazo de cinco minutos en Desktop y CLI con una cuenta Ultra. Flash, Argon en Gemini Web y Argon con una cuenta Pro funcionarían en el mismo equipo y red.",
+        "context": "CLI 1.5.3 · Google AI Ultra y Pro según el autor · versión de Desktop y sistema operativo no indicados",
+        "caution": "Estas comparaciones personales no demuestran una caída general ni un fallo de permisos, enrutamiento o capacidad. Las explicaciones del servidor propuestas en los comentarios no están verificadas.",
+        "followUp": "El 9 de noviembre, el autor informó de la reaparición del problema y de que revisar OAuth y la caché no ayudó. El 11, el moderador chunduriv dijo haber remitido la comparación al equipo y calificó de no confirmadas las explicaciones previas sobre capacidad por plan o región. El autor no ha confirmado una solución."
+      },
+      "ja": {
+        "title": "Ultra アカウントでは停止し、別の利用経路では動いたという比較",
+        "summary": "undowhai によると、Ultra アカウントの Argon は Antigravity Desktop と CLI で停止するか、5分でストリームがタイムアウトしました。同じ端末と回線で Flash、Gemini Web の Argon、Pro アカウントの Argon は動いたそうです。",
+        "context": "CLI 1.5.3 · Google AI Ultra と Pro は自己申告 · Desktop のバージョンと OS は不明",
+        "caution": "個人の比較から全体障害や権限同期、ルーティング、容量の不具合を断定することはできません。返信にあるバックエンドの説明も未確認です。",
+        "followUp": "11月9日、投稿者は再発し、OAuth やキャッシュの確認も役立たなかったと報告しました。11日にはフォーラムのモデレーター chunduriv が比較結果をチームへ伝えたと述べ、契約プランや地域別の容量に関する以前の説明は未確認と明記しました。投稿者による解決報告はありません。"
+      },
+      "ko": {
+        "title": "Ultra 계정은 Antigravity에서 멈추지만 다른 이용 경로는 작동한 사례",
+        "summary": "undowhai는 Ultra 계정의 Argon이 Antigravity 데스크톱과 CLI에서 멈추거나 5분 뒤 스트림 시간 초과가 발생했다고 보고했습니다. 같은 컴퓨터와 네트워크에서 Flash, Gemini 웹의 Argon, Pro 계정의 Argon은 작동했다고 합니다.",
+        "context": "CLI 1.5.3 · Google AI Ultra와 Pro는 작성자 설명 · 데스크톱 버전 및 운영체제 미기재",
+        "caution": "개인 비교만으로 전체 장애나 권한 동기화·라우팅·용량 문제를 확정할 수 없습니다. 답글에서 제시한 서버 측 설명도 검증되지 않았습니다.",
+        "followUp": "11월 9일 작성자는 문제가 재발했고 OAuth와 캐시 점검도 도움이 되지 않았다고 보고했습니다. 11일 포럼 관리자 chunduriv는 비교 결과를 담당 팀에 전달했다며 요금제·지역별 용량에 대한 앞선 설명은 확인되지 않았다고 밝혔습니다. 작성자의 해결 확인은 없습니다."
+      },
+      "ar": {
+        "title": "تعطّل Argon مع حساب Ultra في التطبيق بينما عملت طرق أخرى",
+        "summary": "ذكر undowhai أن Argon يتوقّف أو يبلغ مهلة خمس دقائق في تطبيق Antigravity وواجهة CLI مع Ultra. وقال إن Flash وArgon عبر Gemini Web، وكذلك Argon مع Pro، عملت على الجهاز والشبكة نفسيهما.",
+        "context": "CLI 1.5.3 · خطتا Google AI Ultra وPro بحسب الكاتب · إصدار التطبيق والنظام غير مذكورين",
+        "caution": "لا تثبت المقارنة توقّفًا عامًا أو خللًا في الأهلية أو التوجيه أو السعة. لم تتأكّد التفسيرات المقترحة في الردود.",
+        "followUp": "في 9 نوفمبر أبلغ الكاتب عن تكرار المشكلة رغم فحص OAuth والتخزين المؤقّت. وفي 11 نوفمبر قال مشرف المنتدى chunduriv إن الفريق تلقّى المقارنة، وإن تفسيرات الخطة والمنطقة غير مؤكّدة. لم يؤكّد الكاتب حلًا."
+      }
+    }
+  },
+  {
+    "id": "game-modding-experience",
+    "category": "experience",
+    "author": "Desiderium",
+    "publishedAt": "2026-11-11T00:28:12.363Z",
+    "url": "https://discuss.ai.google.dev/t/as-a-gamer-gemini-4-and-antigravity-have-been-helping-me-achieve-what-ive-been-dreaming-of-for-nearly-a-decade/199508",
+    "reviewedAt": "2026-11-11",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "A hobbyist’s game-modding experience with Argon and Carbon",
+        "summary": "Desiderium says they used Antigravity with Argon and Carbon over several weeks to build personal Middle-earth: Shadow of War mods, including custom armour appearance and Nazgûl-themed abilities. They also report several days of playtesting.",
+        "context": "Middle-earth: Shadow of War · Argon and Carbon · personal modding project · plan, client version and OS not stated",
+        "caution": "Self-reported project results, not a controlled model comparison. The post links neither reproducible code nor independent tests; feature behaviour and time savings are unverified.",
+        "followUp": "At the November 11 review, the post had no follow-up replies. Further environment details and reproducible testing materials are not provided."
+      },
+      "zh-CN": {
+        "title": "用 Argon 和 Carbon 改造游戏的个人体验",
+        "summary": "Desiderium 分享，自己用 Antigravity 配合 Argon 和 Carbon，在数周内为《Middle-earth: Shadow of War》制作个人 Mod，包括护甲外观调整和纳兹古尔主题能力，并称进行了数日试玩测试。",
+        "context": "Middle-earth: Shadow of War · Argon 与 Carbon · 个人游戏 Mod 项目 · 未注明套餐、客户端版本和系统",
+        "caution": "这是作者自述的项目成果，不是受控模型对比。原帖未链接可复现代码或独立测试，功能表现与节省的开发时间均未经核实。",
+        "followUp": "11 月 11 日复核时，原帖尚无后续回复，也未提供更多环境细节或可复现测试材料。"
+      },
+      "zh-TW": {
+        "title": "用 Argon 與 Carbon 改造遊戲的個人體驗",
+        "summary": "Desiderium 分享，自己用 Antigravity 搭配 Argon 與 Carbon，在數週內為《Middle-earth: Shadow of War》製作個人 Mod，包括護甲外觀調整與納茲古爾主題能力，並表示進行了數日試玩測試。",
+        "context": "Middle-earth: Shadow of War · Argon 與 Carbon · 個人遊戲 Mod 專案 · 未註明方案、用戶端版本與系統",
+        "caution": "這是作者自述的專案成果，並非受控模型比較。原文未連結可重現程式碼或獨立測試，功能表現與節省的開發時間皆未經核實。",
+        "followUp": "11 月 11 日複核時，原文尚無後續回覆，也未提供更多環境細節或可重現測試資料。"
+      },
+      "es": {
+        "title": "La experiencia de un aficionado creando mods con Argon y Carbon",
+        "summary": "Desiderium cuenta que usó Antigravity con Argon y Carbon durante varias semanas para crear mods personales de Middle-earth: Shadow of War, incluidos cambios de apariencia de armaduras y habilidades inspiradas en los Nazgûl. También afirma haber dedicado varios días a probarlos jugando.",
+        "context": "Middle-earth: Shadow of War · Argon y Carbon · proyecto personal de mods · plan, versión del cliente y sistema no indicados",
+        "caution": "Son resultados descritos por el autor, no una comparación controlada de modelos. La publicación no enlaza código reproducible ni pruebas independientes; no verificamos el funcionamiento ni el ahorro de tiempo.",
+        "followUp": "Al revisar el 11 de noviembre no había respuestas de seguimiento. No se aportan más detalles del entorno ni materiales para reproducir las pruebas."
+      },
+      "ja": {
+        "title": "Argon と Carbon でゲーム改造を進めた個人体験",
+        "summary": "Desiderium は Antigravity と Argon・Carbon を使い、数週間で Middle-earth: Shadow of War の個人用 Mod を制作したと述べています。鎧の外見変更やナズグルを題材にした能力などを挙げ、数日間のプレイテストも行ったそうです。",
+        "context": "Middle-earth: Shadow of War · Argon と Carbon · 個人の Mod 制作 · 契約プラン、クライアント版、OS は不明",
+        "caution": "本人による成果報告で、統制されたモデル比較ではありません。再現可能なコードや独立したテストへのリンクはなく、機能の動作や開発時間の短縮は未検証です。",
+        "followUp": "11月11日の確認時点では後続の返信はありません。環境の詳細や再現用のテスト資料も提供されていません。"
+      },
+      "ko": {
+        "title": "Argon과 Carbon으로 게임 모드를 만든 취미 개발자의 경험",
+        "summary": "Desiderium은 Antigravity와 Argon·Carbon을 사용해 몇 주 동안 Middle-earth: Shadow of War의 개인용 모드를 만들었다고 설명합니다. 방어구 외형 변경과 나즈굴 테마 능력 등을 예로 들며 며칠간 플레이 테스트도 했다고 합니다.",
+        "context": "Middle-earth: Shadow of War · Argon과 Carbon · 개인 게임 모드 프로젝트 · 요금제·클라이언트 버전·운영체제 미기재",
+        "caution": "작성자가 설명한 프로젝트 결과이며 통제된 모델 비교가 아닙니다. 재현 가능한 코드나 독립 테스트 링크가 없어 기능 동작과 개발 시간 절감은 검증되지 않았습니다.",
+        "followUp": "11월 11일 확인 당시 후속 답글은 없었습니다. 자세한 환경이나 재현용 테스트 자료도 제공되지 않았습니다."
+      },
+      "ar": {
+        "title": "تجربة هاوٍ في تعديل لعبة باستخدام Argon وCarbon",
+        "summary": "قال Desiderium إنه استخدم Antigravity مع Argon وCarbon لأسابيع لبناء تعديلات شخصية على Middle-earth: Shadow of War، منها مظهر دروع وقدرات مستوحاة من Nazgûl، ثم جرّبها لعدة أيام.",
+        "context": "Middle-earth: Shadow of War · Argon وCarbon · مشروع شخصي · الخطة والإصدار والنظام غير مذكورة",
+        "caution": "هذه نتائج يرويها صاحب المشروع. لا يتضمّن المنشور كودًا قابلًا لإعادة الاختبار أو اختبارات مستقلة للخصائص والوقت الموفّر.",
+        "followUp": "عند المراجعة في 11 نوفمبر، لم تكن هناك ردود متابعة أو تفاصيل إضافية عن البيئة أو مواد قابلة لإعادة الاختبار."
+      }
+    }
+  },
+  {
+    "id": "carbon-cli-tool-use-comparison",
+    "category": "experience",
+    "author": "youthfire",
+    "publishedAt": "2026-11-15T05:07:57.659Z",
+    "url": "https://discuss.ai.google.dev/t/counter-data-tool-aware-minimal-thinking-is-measurably-degrading-output-quality-on-agy-gemini-4-carbon/200671",
+    "reviewedAt": "2026-11-20",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "An Ultra user compares file inspection in CLI and API runs",
+        "summary": "youthfire reports fewer file reads and less visible reasoning in Antigravity CLI tasks from November 14. In a November 16 follow-up, the author says they compared identical prompts and a shared workspace snapshot through an Ultra subscription and the paid API. For a three-bug Python task, three Carbon Medium subscription runs reported zero thinking tokens, while six API runs reported nonzero thinking tokens.",
+        "context": "Google AI Ultra · CLI 1.5.8 → 1.5.11 / app 2.33.0 follow-up · Carbon, Argon and Hydrogen · OS not stated",
+        "caution": "Self-reported tests, not independently reproduced by us. Visible thought summaries and tool-call counts do not measure internal compute or correctness; CLI and API settings can differ. These reports establish neither universal degradation, model substitution nor a fixed context ceiling. Compare changed files and test results on the same repository snapshot, not reasoning length alone.",
+        "followUp": "Recovery reported November 19 (UTC): after 08:00, youthfire repeated the same prompts with subscription login on CLI 1.5.12 and reported successful full-file reads with Neon High, Carbon High and Hydrogen High; Neon XHigh also stopped returning the earlier error. Zone_Duan separately reported recovery on Windows / App 2.33.0, including a completed Orchestrator handoff and SVG output. Their reports still differ on which tool steps show thought summaries. These are small user retests, not independent reproduction, an official fix announcement or proof of the cause; output checks matter more than reasoning length."
+      },
+      "zh-CN": {
+        "title": "Ultra 用户对比 CLI 与 API 的文件检查表现",
+        "summary": "youthfire 称，从 11 月 14 日起，Antigravity CLI 任务中的文件读取和可见推理减少。11 月 16 日，作者补充称，使用相同提示词和同一工作区快照，对比 Ultra 订阅与付费 API。在修复三个 Python 小错误的任务中，三次 Carbon Medium 订阅运行记录的思考 token 为零，六次 API 运行则有非零记录。",
+        "context": "Google AI Ultra · CLI 1.5.8 → 1.5.11 / App 2.33.0 后续复测 · Carbon、Argon、Hydrogen · 操作系统未说明",
+        "caution": "均为用户自测，我们未独立复现。可见思考摘要长度和工具调用数不能衡量内部计算量或正确性，CLI 与 API 设置也可能不同；这些报告不能证实普遍降级、模型替换或固定上下文上限。复用对比时，应固定仓库快照，检查改动文件与测试结果，而非只看思考长度。",
+        "followUp": "11 月 19 日（UTC）出现恢复反馈：08:00 后，youthfire 在 CLI 1.5.12 以订阅登录、相同提示词复测，称 Neon High、Carbon High 和 Hydrogen High 均完成全文读取，Neon XHigh 也不再报此前的错误。Zone_Duan 另在 Windows / App 2.33.0 报告恢复，包括完成 Orchestrator 交接和 SVG 输出。两人对哪些工具步骤显示思考摘要仍有不同观察。这些只是小样本用户复测，非独立复现、官方修复公告或原因证明；应检查产物，而非仅看思考长度。"
+      },
+      "zh-TW": {
+        "title": "Ultra 使用者比較 CLI 與 API 的檔案檢查表現",
+        "summary": "youthfire 表示，從 11 月 14 日起，Antigravity CLI 任務中的檔案讀取與可見推理減少。11 月 16 日，作者補充以相同提示詞及同一工作區快照，比較 Ultra 訂閱與付費 API。在修復三個 Python 小錯誤的任務中，三次 Carbon Medium 訂閱執行記錄的思考 token 為零，六次 API 執行則有非零記錄。",
+        "context": "Google AI Ultra · CLI 1.5.8 → 1.5.11 / App 2.33.0 後續複測 · Carbon、Argon、Hydrogen · 作業系統未說明",
+        "caution": "均為使用者自測，我們未獨立重現。可見思考摘要長度與工具呼叫數不能衡量內部計算量或正確性，CLI 與 API 設定也可能不同；這些報告不能證實普遍降級、模型替換或固定的上下文上限。複用比較時，應固定儲存庫快照，檢查變更檔案與測試結果，而非只看思考長度。",
+        "followUp": "11 月 19 日（UTC）出現恢復回報：08:00 後，youthfire 在 CLI 1.5.12 以訂閱登入、相同提示詞複測，稱 Neon High、Carbon High 和 Hydrogen High 均完成全文讀取，Neon XHigh 也不再出現先前的錯誤。Zone_Duan 另在 Windows / App 2.33.0 回報恢復，包括完成 Orchestrator 交接及 SVG 輸出。兩人對哪些工具步驟顯示思考摘要仍有不同觀察。這些只是小樣本使用者複測，非獨立重現、官方修復公告或原因證明；應檢查產物，而非僅看思考長度。"
+      },
+      "es": {
+        "title": "Un usuario Ultra compara la lectura de archivos en CLI y API",
+        "summary": "youthfire describe menos lecturas de archivos y menos razonamiento visible en tareas de Antigravity CLI desde el 14 de noviembre. El 16 de noviembre añadió una comparación entre su suscripción Ultra y la API de pago, con los mismos prompts y una misma copia del espacio de trabajo. En una tarea de tres errores de Python, tres ejecuciones de Carbon Medium por suscripción registraron cero tokens de razonamiento y seis por API registraron valores distintos de cero.",
+        "context": "Google AI Ultra · seguimiento con CLI 1.5.8 → 1.5.11 / app 2.33.0 · Carbon, Argon e Hydrogen · SO no indicado",
+        "caution": "Pruebas declaradas por usuarios, no reproducidas por nosotros. La longitud del razonamiento visible y el número de llamadas no miden el cómputo interno ni la corrección; CLI y API pueden diferir en configuración. No prueban una degradación universal, sustitución del modelo ni un límite fijo de contexto. Compare archivos modificados y resultados de pruebas con la misma instantánea del repositorio.",
+        "followUp": "Recuperación comunicada el 19 de noviembre (UTC): después de las 08:00, youthfire repitió los mismos prompts mediante suscripción en CLI 1.5.12 y declaró lecturas completas con Neon High, Carbon High e Hydrogen High; Neon XHigh dejó de devolver el error anterior. Zone_Duan informó por separado de recuperación en Windows / app 2.33.0, con transferencia de Orchestrator y un SVG terminado. Sus observaciones aún difieren sobre qué pasos muestran resúmenes de razonamiento. Son pruebas pequeñas de usuarios, no reproducción independiente, anuncio oficial de solución ni prueba de la causa. Hay que comprobar los resultados, no solo la longitud del razonamiento."
+      },
+      "ja": {
+        "title": "Ultra 利用者が CLI と API のファイル確認を比較",
+        "summary": "youthfire は11月14日以降、Antigravity CLI の作業でファイル読み取りと表示される推論が減ったと報告。11月16日の追記では、同じプロンプトとワークスペースのスナップショットを用い、Ultra 契約と従量課金 API を比較したとしています。Python の小さなバグ3件を修正する課題では、Carbon Medium の契約経由3回で思考トークンがゼロ、API 経由6回ではゼロ以外を記録したそうです。",
+        "context": "Google AI Ultra · CLI 1.5.8 → 1.5.11 / App 2.33.0 で追試 · Carbon・Argon・Hydrogen · OS 未記載",
+        "caution": "いずれも利用者自身のテストで、当サイトは独立に再現していません。表示される思考要約の長さやツール呼び出し数は、内部計算量や正確性の指標ではなく、CLI と API の設定も異なり得ます。全般的な性能低下、モデルの差し替え、固定のコンテキスト上限は確認できません。同じリポジトリの状態で変更ファイルとテスト結果を比較してください。",
+        "followUp": "11月19日（UTC）に復旧の報告。08:00以降、youthfire は CLI 1.5.12 の契約ログインで同じプロンプトを再試行し、Neon High・Carbon High・Hydrogen High の全文読み取りに成功、Neon XHigh の従来のエラーも出なくなったと述べています。Zone_Duan も Windows / App 2.33.0 で Orchestrator の引き継ぎと SVG 出力が完了したと報告。ただし、どのツールステップに思考要約が出るかは両者で異なります。少数の利用者による再テストであり、独立した再現、公式修正発表、原因の証明ではありません。思考の長さだけでなく成果物を確認する必要があります。"
+      },
+      "ko": {
+        "title": "Ultra 사용자의 CLI·API 파일 확인 비교",
+        "summary": "youthfire는 11월 14일부터 Antigravity CLI 작업에서 파일 읽기와 표시되는 추론이 줄었다고 보고했습니다. 11월 16일에는 동일한 프롬프트와 작업 공간 스냅샷으로 Ultra 구독과 유료 API를 비교했다고 덧붙였습니다. 작은 Python 오류 세 개를 수정하는 과제에서 Carbon Medium 구독 실행 세 번은 사고 토큰이 0이었고 API 실행 여섯 번은 0이 아닌 값을 기록했다고 합니다.",
+        "context": "Google AI Ultra · CLI 1.5.8 → 1.5.11 / 앱 2.33.0 후속 테스트 · Carbon·Argon·Hydrogen · OS 미기재",
+        "caution": "사용자 자체 테스트이며 당사는 독립 재현하지 않았습니다. 표시되는 사고 요약 길이와 도구 호출 수는 내부 연산량이나 정확성의 지표가 아니며 CLI와 API 설정도 다를 수 있습니다. 보편적 성능 저하, 모델 교체 또는 고정 컨텍스트 한도를 입증하지 못합니다. 같은 저장소 스냅샷에서 변경 파일과 테스트 결과를 비교해야 합니다.",
+        "followUp": "11월 19일(UTC) 복구 보고: 08:00 이후 youthfire는 CLI 1.5.12에서 구독 로그인과 같은 프롬프트로 재시험해 Neon High·Carbon High·Hydrogen High의 전체 파일 읽기가 성공했고 Neon XHigh의 이전 오류도 사라졌다고 했습니다. Zone_Duan도 Windows / 앱 2.33.0에서 Orchestrator 인계와 SVG 출력이 완료됐다고 별도로 보고했습니다. 다만 어느 도구 단계에 사고 요약이 나타나는지는 관찰이 다릅니다. 소수 사용자의 재시험이며 독립 재현, 공식 수정 발표 또는 원인 입증은 아닙니다. 사고 길이보다 실제 결과물을 확인해야 합니다."
+      },
+      "ar": {
+        "title": "مقارنة فحص الملفات عبر CLI وAPI على حساب Ultra",
+        "summary": "أبلغ youthfire عن قراءات ملفات أقل واستدلال مرئي أقل في مهام CLI منذ 14 نوفمبر. وفي متابعة 16 نوفمبر قال إنه اختبر الطلبات نفسها على نسخة مشتركة من المشروع. في مهمة لإصلاح ثلاثة أخطاء Python، أظهرت ثلاث تجارب Carbon Medium عبر الاشتراك صفر توكنات استدلال، بينما أظهرت ست تجارب API توكنات استدلال.",
+        "context": "Google AI Ultra · CLI من 1.5.8 إلى 1.5.11، ومتابعة على تطبيق 2.33.0 · Carbon وArgon وHydrogen",
+        "caution": "لم نكرّر هذه الاختبارات. لا تقيس ملخّصات الاستدلال وعدد استدعاءات الأدوات الحوسبة الداخلية أو صحّة النتائج. قد تختلف الإعدادات بين CLI وAPI، لذا قارن الملفات المعدّلة ونتائج الاختبارات على نسخة المشروع نفسها.",
+        "followUp": "في 19 نوفمبر بتوقيت UTC، أعاد youthfire الطلبات على CLI 1.5.12 وأبلغ عن عودة قراءة الملفات مع Neon High وCarbon High وHydrogen High، وزوال الخطأ لدى Neon XHigh. وأبلغ Zone_Duan عن تحسّن منفصل على Windows وتطبيق 2.33.0. تختلف النتائج بشأن ظهور ملخّصات الاستدلال، ولم يُتحقّق من السبب أو من إصلاح عام."
+      }
+    }
+  },
+  {
+    "id": "modo-shipped-productivity-app",
+    "category": "experience",
+    "author": "junpa",
+    "publishedAt": "2026-11-12T21:05:39.987Z",
+    "url": "https://discuss.ai.google.dev/t/built-shipped-modo-exclusively-with-antigravity-feedback-indie-dev-support-inquiry-for-the-google-team/199963",
+    "reviewedAt": "2026-11-19",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "A solo developer’s shipped productivity app, MODO",
+        "summary": "junpa says they built MODO with Antigravity: a local-first notes and widget app combining SQLite storage, on-device transcription and scanning. A linked Google Play page under Jun Workspace confirms a public Android listing, giving this account a concrete released artifact.",
+        "context": "Solo developer · Android/iOS claimed by author · native mobile features · model, plan, development OS and client version not stated",
+        "caution": "The listing confirms Android availability, not exclusive AI authorship, performance, privacy or security claims; we did not install or audit the app, and iOS was not independently verified. No prompts, repository, manual-fix history or test results are supplied. A reusable case study needs those materials as well as a release link.",
+        "followUp": "On November 18 (UTC), junpa described ongoing production maintenance and asked for task-based automatic model selection to reduce decision fatigue and balance speed, quality and quota. A forum reply about grants is not treated here as verified Google policy. The Google Play page showed a November 18 update; feature claims remain the developer’s."
+      },
+      "zh-CN": {
+        "title": "独立开发者发布效率应用 MODO 的经历",
+        "summary": "junpa 称使用 Antigravity 开发了 MODO：结合 SQLite 本地存储、端侧转写与扫描的便签和小组件应用。原帖链接的 Google Play 页面显示开发者 Jun Workspace 的公开 Android 应用，为这份经历提供了可查看的发布产物。",
+        "context": "独立开发者 · 作者称支持 Android / iOS · 原生移动功能 · 模型、套餐、开发系统及客户端版本未说明",
+        "caution": "商店页面只能确认 Android 应用存在，不能证明全部由 AI 编写，也不能验证性能、隐私或安全宣传；我们未安装审计，iOS 版本也未独立核实。作者未提供提示词、仓库、人工修复记录或测试结果。要提炼可复用方法，除了发布链接，还需要这些过程材料。",
+        "followUp": "11 月 18 日（UTC），junpa 补充正在维护正式产品，并希望按任务自动选择模型，以减少选择负担、平衡速度、质量与额度。论坛中关于资助的回复不作为已核实的 Google 政策。Google Play 页面显示 11 月 18 日更新，功能效果仍属开发者陈述。"
+      },
+      "zh-TW": {
+        "title": "獨立開發者發布效率應用 MODO 的經驗",
+        "summary": "junpa 稱使用 Antigravity 開發了 MODO：結合 SQLite 本機儲存、端側轉寫與掃描的便箋和小工具應用。原文連結的 Google Play 頁面顯示開發者 Jun Workspace 的公開 Android 應用，為這份經驗提供了可查看的發布產物。",
+        "context": "獨立開發者 · 作者稱支援 Android / iOS · 原生行動功能 · 模型、方案、開發系統及用戶端版本未說明",
+        "caution": "商店頁面只能確認 Android 應用存在，不能證明全部由 AI 編寫，也不能驗證效能、隱私或安全宣傳；我們未安裝稽核，iOS 版本也未獨立核實。作者未提供提示詞、儲存庫、人工修復紀錄或測試結果。要提煉可複用方法，除了發布連結，還需要這些過程材料。",
+        "followUp": "11 月 18 日（UTC），junpa 補充正在維護正式產品，並希望依任務自動選擇模型，以減少選擇負擔、平衡速度、品質與額度。論壇中關於資助的回覆不作為已核實的 Google 政策。Google Play 頁面顯示 11 月 18 日更新，功能效果仍屬開發者陳述。"
+      },
+      "es": {
+        "title": "MODO: la app de productividad publicada por un desarrollador independiente",
+        "summary": "junpa afirma haber creado MODO con Antigravity: notas y widgets con almacenamiento SQLite local, transcripción y escaneo en el dispositivo. El enlace a Google Play muestra una app Android pública de Jun Workspace, un resultado publicado que se puede consultar.",
+        "context": "Desarrollador independiente · Android/iOS según el autor · funciones móviles nativas · modelo, plan, SO de desarrollo y versión del cliente no indicados",
+        "caution": "La ficha confirma la presencia en Android, no una autoría exclusivamente por IA ni las afirmaciones de rendimiento, privacidad o seguridad. No instalamos ni auditamos la app; iOS no se verificó de forma independiente. Faltan prompts, repositorio, correcciones manuales y pruebas: materiales necesarios para extraer un método reutilizable.",
+        "followUp": "El 18 de noviembre (UTC), junpa describió el mantenimiento de producción y pidió selección automática del modelo según la tarea para equilibrar velocidad, calidad y cuota. Una respuesta del foro sobre ayudas no se considera política verificada de Google. Google Play mostraba una actualización del 18 de noviembre; las funciones siguen siendo afirmaciones del desarrollador."
+      },
+      "ja": {
+        "title": "個人開発者が公開した生産性アプリ MODO",
+        "summary": "junpa は Antigravity で MODO を開発したと報告。SQLite のローカル保存、端末内文字起こし・スキャンを組み合わせたメモとウィジェットのアプリです。投稿の Google Play リンクには Jun Workspace の Android アプリが公開されており、実際の公開成果物を確認できます。",
+        "context": "個人開発者 · 作者は Android / iOS 対応と説明 · ネイティブモバイル機能 · モデル、プラン、開発 OS、クライアント版は未記載",
+        "caution": "ストアで確認できるのは Android 版の存在であり、AI のみでの制作や性能・プライバシー・安全性の証明ではありません。当サイトはインストールや監査を行っておらず、iOS も独立に未確認です。プロンプト、リポジトリ、手動修正履歴、テスト結果がないため、再利用可能な手法にはこれらの過程資料も必要です。",
+        "followUp": "11月18日（UTC）、junpa は本番運用を継続中と述べ、速度・品質・利用枠のバランスと選択負担の軽減のため、タスクに応じた自動モデル選択を要望しました。助成に関する返信は Google の確認済み方針とは扱いません。Google Play は11月18日更新と表示していましたが、機能の効果は開発者の説明です。"
+      },
+      "ko": {
+        "title": "독립 개발자가 출시한 생산성 앱 MODO",
+        "summary": "junpa는 Antigravity로 MODO를 만들었다고 보고했습니다. SQLite 로컬 저장, 기기 내 전사와 스캔을 결합한 메모·위젯 앱입니다. 원문에 연결된 Google Play에서 Jun Workspace의 공개 Android 앱을 확인해 실제 출시 결과물을 볼 수 있습니다.",
+        "context": "독립 개발자 · 작성자는 Android/iOS 지원 주장 · 네이티브 모바일 기능 · 모델·요금제·개발 OS·클라이언트 버전 미기재",
+        "caution": "스토어는 Android 앱의 존재만 확인하며, AI만으로 작성했다는 주장이나 성능·개인정보·보안을 입증하지 않습니다. 설치·감사하지 않았고 iOS도 독립 확인하지 않았습니다. 프롬프트, 저장소, 수동 수정 내역, 테스트 결과가 없어 재사용 가능한 방법을 정리하려면 이러한 과정 자료도 필요합니다.",
+        "followUp": "11월 18일(UTC) junpa는 출시 앱을 유지보수 중이라며 선택 부담을 줄이고 속도·품질·할당량을 조절할 작업별 자동 모델 선택을 요청했습니다. 지원금에 관한 포럼 답변은 검증된 Google 정책으로 다루지 않습니다. Google Play에는 11월 18일 업데이트가 표시됐지만 기능 효과는 개발자의 설명입니다."
+      },
+      "ar": {
+        "title": "مطوّر منفرد ينشر تطبيق الإنتاجية MODO",
+        "summary": "قال junpa إنه بنى MODO باستخدام Antigravity. يجمع التطبيق المحليّ التخزين للملاحظات والأدوات المصغّرة بين SQLite والتفريغ الصوتي والمسح على الجهاز. وتعرض صفحة Jun Workspace على Google Play نسخة Android منشورة.",
+        "context": "مطوّر واحد · يذكر نسختَي Android وiOS · مزايا هاتف أصلية · النموذج والخطة وبيئة التطوير غير مذكورة",
+        "caution": "تؤكّد الصفحة توفر Android. لم نثبّت التطبيق أو نراجع أداءه أو خصوصيته، ولم نتحقّق من iOS. لا تتوفّر طلبات أو مستودع أو سجلّ تغييرات واختبارات لتكرار التجربة.",
+        "followUp": "في 18 نوفمبر بتوقيت UTC، وصف junpa صيانة التطبيق وطلب اختيار النموذج تلقائيًا بحسب المهمة. لم يُتحقّق من سياسة المنح المذكورة في ردّ المنتدى. أظهرت صفحة Google Play تحديثًا في 18 نوفمبر."
+      }
+    }
+  },
+  {
+    "id": "neon-cache-read-observations",
+    "category": "quota",
+    "author": "Zydr114",
+    "publishedAt": "2026-11-19T06:57:42.748Z",
+    "reviewedAt": "2026-11-22",
+    "url": "https://discuss.ai.google.dev/t/bug-report-severe-server-side-implicit-cache-eviction-on-gemini-4-neon-64-5-miss-rate-at-400k-500k-context-95-redundant-uncached-input/202481",
+    "source": "Google AI Developers Forum",
+    "translations": {
+      "en": {
+        "title": "Neon sessions with intermittent zero cache reads",
+        "summary": "Zydr114 reports 48 calls with zero cache-read tokens among 150 calls in one roughly 50-minute Neon session, alongside a displayed weekly quota drop of about 15%.",
+        "context": "Self-reported Ultra 5× · Neon Extra · Desktop 2.33.0 on Windows / 2.32.2 on CachyOS listed · one session",
+        "caution": "We have not reproduced these measurements. Cache counters and estimated uncached tokens do not establish billed quota, backend eviction or a universal consumption multiplier. Compare build, model, context, pause lengths and actual usage readings on the same workload.",
+        "followUp": "On November 20 (UTC), Manuel3 reported Pro / 1.5.12 / Fedora 45 results: eight Neon sessions, 430 calls and 88.4% aggregate cache hits, with some zero reads after 4–31-second gaps. This is the same evidence as their linked standalone post. Varun Mohan announced a larger cache pool on November 20 and reported 22% more work within quota on November 21. That aggregate claim does not verify recovery for either user; the reviewed threads contain no comparable after-rollout retest. Compare the same workload before and after, rather than assuming 22% more prompts for every account."
+      },
+      "zh-CN": {
+        "title": "Neon 会话中间歇出现零缓存读取的用户记录",
+        "summary": "Zydr114 称，一次约 50 分钟的 Neon 会话中，150 次调用有 48 次缓存读取 token 为零，同时页面显示周额度下降约 15%。",
+        "context": "自述 Ultra 5× · Neon Extra · 列出 Windows Desktop 2.33.0 / CachyOS 2.32.2 · 单次会话",
+        "caution": "我们未独立复现。缓存计数与估算的未缓存 token，不能证明实际计费额度、后端驱逐原因或通用消耗倍数。复用对比时应固定任务，记录版本、模型、上下文、停顿间隔与使用量页面读数。",
+        "followUp": "11 月 20 日（UTC），Manuel3 补充 Pro / 1.5.12 / Fedora 45 的记录：Neon 八次会话、430 次调用，整体缓存命中率 88.4%，但部分调用在间隔 4–31 秒后仍出现零读取；其独立帖子与回复属于同一份证据。Varun Mohan 于 11 月 20 日宣布扩大缓存池，21 日称同等额度可多完成 22% 的工作。这一整体效果声明不能证明两位用户均已恢复；所核对的讨论中尚无可比的更新后复测。应对照同一任务的前后表现，不能理解为每个账户都能多提问 22%。"
+      },
+      "zh-TW": {
+        "title": "Neon 工作階段間歇出現零快取讀取的使用者紀錄",
+        "summary": "Zydr114 表示，一次約 50 分鐘的 Neon 工作階段中，150 次呼叫有 48 次快取讀取 token 為零，同時頁面顯示每週額度下降約 15%。",
+        "context": "自述 Ultra 5× · Neon Extra · 列出 Windows Desktop 2.33.0 / CachyOS 2.32.2 · 單次工作階段",
+        "caution": "我們未獨立重現。快取計數與估算的未快取 token，不能證明實際計費額度、後端驅逐原因或通用消耗倍數。比較時應固定任務，記錄版本、模型、上下文、停頓間隔與用量頁面讀數。",
+        "followUp": "11 月 20 日（UTC），Manuel3 補充 Pro / 1.5.12 / Fedora 45 的紀錄：Neon 八次對話、430 次呼叫，整體快取命中率 88.4%，但部分呼叫在間隔 4–31 秒後仍出現零讀取；其獨立貼文與回覆屬於同一份證據。Varun Mohan 於 11 月 20 日宣布擴大快取池，21 日稱相同額度可多完成 22% 的工作。這項整體成效聲明不能證明兩位使用者均已恢復；所核對的討論中尚無可比的更新後複測。應比較同一任務的前後表現，不能解讀為每個帳戶都能多提問 22%。"
+      },
+      "es": {
+        "title": "Lecturas de caché nulas intermitentes en sesiones de Neon",
+        "summary": "Zydr114 declara 48 llamadas sin tokens leídos de caché entre 150 llamadas de una sesión de Neon de unos 50 minutos, junto con una caída visible de aproximadamente el 15% de la cuota semanal.",
+        "context": "Ultra 5× declarado · Neon Extra · indica Desktop 2.33.0 en Windows / 2.32.2 en CachyOS · una sesión",
+        "caution": "No reproducimos estas mediciones. Los contadores y los tokens sin caché estimados no demuestran cuota facturada, expulsión del servidor ni un multiplicador universal. Compare versión, modelo, contexto, pausas y lecturas reales de uso con la misma tarea.",
+        "followUp": "El 20 de noviembre (UTC), Manuel3 aportó datos de Pro / 1.5.12 / Fedora 45: ocho sesiones de Neon, 430 llamadas y 88,4% de aciertos globales, con algunas lecturas nulas tras pausas de 4–31 segundos. Su publicación independiente y su respuesta son la misma evidencia. Varun Mohan anunció un fondo de caché mayor el 20 de noviembre y afirmó el día 21 que permite hacer un 22% más de trabajo con la misma cuota. Ese resultado agregado no confirma la recuperación de ninguno de los dos usuarios: los hilos revisados no contienen pruebas comparables posteriores al cambio. Compare la misma tarea antes y después; no implica un 22% más de consultas en cada cuenta."
+      },
+      "ja": {
+        "title": "Neon セッション中の断続的なキャッシュ読取ゼロの報告",
+        "summary": "Zydr114 は約50分の Neon セッション150呼び出し中48件でキャッシュ読取トークンがゼロとなり、週間利用枠の表示も約15%減ったと報告しています。",
+        "context": "自己申告の Ultra 5× · Neon Extra · Windows Desktop 2.33.0 / CachyOS 2.32.2 を記載 · 1セッション",
+        "caution": "当サイトは独立に再現していません。キャッシュ数や未キャッシュトークンの推計だけでは、実際の課金利用枠、サーバー側の原因、共通の消費倍率を証明できません。同じ課題で版・モデル・コンテキスト・待機時間・使用量表示を比較してください。",
+        "followUp": "11月20日（UTC）、Manuel3 は Pro / 1.5.12 / Fedora 45 で Neon 8セッション430呼び出し、全体命中率88.4%と報告。一部は4～31秒間隔でも読取がゼロでした。本人の別投稿と返信は同じ証拠です。Varun Mohan は11月20日にキャッシュプール拡大を発表し、21日には同じ利用枠でこなせる作業が22%増えたと述べました。この集計上の主張は両利用者の回復を証明せず、確認したスレッドには比較可能な変更後の追試がありません。同じ課題の前後を比較すべきで、全アカウントの質問回数が22%増えるという意味ではありません。"
+      },
+      "ko": {
+        "title": "Neon 세션 중 간헐적인 캐시 읽기 0 기록",
+        "summary": "Zydr114는 약 50분의 Neon 세션에서 150회 호출 중 48회가 캐시 읽기 토큰 0을 기록했고, 표시된 주간 할당량도 약 15% 줄었다고 보고했습니다.",
+        "context": "자체 보고 Ultra 5× · Neon Extra · Windows Desktop 2.33.0 / CachyOS 2.32.2 기재 · 단일 세션",
+        "caution": "독립 재현하지 않았습니다. 캐시 계수와 추정 비캐시 토큰만으로 실제 청구 할당량, 서버 퇴출 원인이나 보편적 소모 배수를 입증할 수 없습니다. 동일 작업에서 버전·모델·컨텍스트·대기 간격·실제 사용량 표시를 비교해야 합니다.",
+        "followUp": "11월 20일(UTC) Manuel3는 Pro / 1.5.12 / Fedora 45에서 Neon 8세션 430회 호출, 전체 캐시 적중률 88.4%를 보고했지만 일부는 4~31초 간격에도 읽기 0을 보였습니다. 별도 게시물과 답글은 같은 증거입니다. Varun Mohan은 11월 20일 캐시 풀 확대를 발표하고 21일 같은 할당량으로 처리할 수 있는 작업이 22% 늘었다고 밝혔습니다. 이 집계 수준의 주장이 두 사용자의 복구를 입증하지는 않으며, 검토한 스레드에는 변경 후 비교 가능한 재시험이 없습니다. 동일 작업의 전후를 비교해야 하며 모든 계정의 질문 횟수가 22% 늘었다는 뜻은 아닙니다."
+      },
+      "ar": {
+        "title": "قراءات تخزين مؤقت بقيمة صفر على نحو متقطّع في Neon",
+        "summary": "أبلغ Zydr114 عن 48 استدعاءً بلا قراءات من التخزين المؤقت من أصل 150 خلال نحو 50 دقيقة مع Neon. وانخفضت الحصة الأسبوعية المعروضة بنحو 15%.",
+        "context": "Ultra ‎5×‎ بحسب الكاتب · Neon Extra · تطبيق 2.33.0 على Windows و2.32.2 على CachyOS · جلسة واحدة",
+        "caution": "لم نكرّر القياس. لا تثبت عدّادات التخزين المؤقت أو تقديرات التوكنات وحدها طريقة احتساب الحصة أو سبب الإخلاء أو أي مضاعف عام.",
+        "followUp": "في 20 نوفمبر بتوقيت UTC أبلغ Manuel3 عن ثماني جلسات على Pro وCLI 1.5.12 وFedora 45، بإجمالي 430 استدعاءً ونسبة إصابة تخزين مؤقت 88.4%، مع قراءات صفرية بعد بعض الفواصل. أعلن Varun Mohan توسيع سعة التخزين المؤقت في 20 نوفمبر، ثم ذكر إنجاز عمل أكثر بنسبة 22% في 21 نوفمبر. لم يتضمّن أي من التقريرين إعادة اختبار قابلة للمقارنة بعد الإطلاق."
+      }
+    },
+    "references": [
+      {
+        "url": "https://discuss.ai.google.dev/t/gemini-4-neon-frequent-0-cache-hits-mid-session-4s-30s-gaps-and-partial-cache-drops/203273",
+        "label": "Manuel3 · 2026-11-20 UTC"
+      },
+      {
+        "url": "https://x.com/_mohansolo/status/2123848516581892181",
+        "label": "Varun Mohan · 2026-11-20 UTC"
+      },
+      {
+        "url": "https://x.com/_mohansolo/status/2124070033534161407",
+        "label": "Varun Mohan · 2026-11-21 UTC"
+      }
+    ]
+  },
+  {
+    "id": "neon-orchestrator-swarm-ticket-comparison",
+    "category": "experience",
+    "author": "Thor (@coolthor)",
+    "publishedAt": "2026-11-23T00:38:17.000Z",
+    "reviewedAt": "2026-11-23",
+    "url": "https://x.com/coolthor/status/2124663792466293116",
+    "source": "X · author experiment",
+    "references": [
+      {
+        "url": "https://ai-muninn.com/en/blog/antigravity-orchestrator-swarm-real-work",
+        "label": "Author’s commands and run table · 2026-11-23"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Solo models, Orchestrator and /swarm on two coding tickets",
+        "summary": "Thor reports 16 retained runs on two internal coding tasks, all reaching the author’s full-score rubric. Orchestrator appeared faster and used less displayed quota than solo Neon xhigh, but not than Neon high. The author corrected their initial interpretation after matching the effort setting.",
+        "context": "CLI 1.5.14 · headless · one day · plan unnamed, no Carbon access · OS not stated",
+        "caution": "Self-reported results, not reproduced by us. Each cell has only 1–3 runs; 19 setup attempts were discarded. Fixed run order, noisy quota readings and a different worker mix in one swarm limit comparison. Full scores on easy tasks cannot rank model capability, and quota changes are not exact billing.",
+        "followUp": "The linked write-up includes commands, run-level readings and failed setup attempts; the X post is labelled AI-written. No independent retest is verified. Practical takeaway: match reasoning effort before comparing cost, keep quota pools separate, and check output files and tests rather than a success status alone."
+      },
+      "zh-CN": {
+        "title": "两道编程任务里的单模型、Orchestrator 与 /swarm 对比",
+        "summary": "Thor 报告在两道内部编程任务中保留了 16 次运行，均达到作者评分标准的满分。Orchestrator 相比单独使用 Neon xhigh 更快、显示额度消耗更少，但相比 Neon high 并非如此。作者在统一思考档位后修正了最初解读。",
+        "context": "CLI 1.5.14 · 无界面模式 · 单日 · 未注明套餐、无 Carbon 权限 · 未注明操作系统",
+        "caution": "这是作者自测，本站未复现。每组仅 1–3 次，另有 19 次配置尝试被排除；固定执行顺序、额度读数噪声及一次 swarm 的工作模型变化均影响可比性。简单任务全部满分不能排模型能力，额度变化也不等于精确账单。",
+        "followUp": "关联文章列有命令、逐次读数和失败的配置尝试；X 原帖标注由 AI 撰写。尚未核实独立复测。实用检查是先统一思考档位，分别记录不同额度池，并核对产物和测试，不只看成功状态。"
+      },
+      "zh-TW": {
+        "title": "兩道程式任務中的單模型、Orchestrator 與 /swarm 比較",
+        "summary": "Thor 回報在兩道內部程式任務中保留了 16 次執行，皆達到作者評分標準的滿分。Orchestrator 相較單獨使用 Neon xhigh 更快、顯示的額度消耗更少，但相較 Neon high 並非如此。作者在統一思考等級後修正了最初解讀。",
+        "context": "CLI 1.5.14 · 無介面模式 · 單日 · 未註明方案、無 Carbon 權限 · 未註明作業系統",
+        "caution": "這是作者自測，本站未重現。每組僅 1–3 次，另有 19 次設定嘗試被排除；固定執行順序、額度讀數雜訊及一次 swarm 的工作模型變化均影響可比性。簡單任務全部滿分不能排列模型能力，額度變化也不等於精確帳單。",
+        "followUp": "關聯文章列有指令、逐次讀數與失敗的設定嘗試；X 原文標示由 AI 撰寫。尚未核實獨立複測。實用檢查是先統一思考等級，分別記錄不同額度池，並核對產物與測試，不只看成功狀態。"
+      },
+      "es": {
+        "title": "Modelos individuales, Orchestrator y /swarm en dos tareas de código",
+        "summary": "Thor informa de 16 ejecuciones conservadas en dos tareas internas, todas con la máxima puntuación según su rúbrica. Orchestrator resultó más rápido y consumió menos cuota mostrada que Neon xhigh solo, pero no que Neon high. El autor corrigió su interpretación al igualar el nivel de razonamiento.",
+        "context": "CLI 1.5.14 · sin interfaz · un día · plan sin especificar, sin Carbon · SO no indicado",
+        "caution": "Son pruebas del autor, no reproducidas por nosotros: solo 1–3 ejecuciones por configuración y 19 intentos de preparación descartados. El orden fijo, el ruido de las lecturas y un cambio de modelos en un swarm limitan la comparación. Las tareas fáciles con puntuación máxima no permiten clasificar capacidades; la cuota no equivale a facturación exacta.",
+        "followUp": "El artículo enlazado aporta comandos, lecturas por ejecución e intentos fallidos; el post de X se identifica como escrito por IA. No se ha verificado una repetición independiente. Conviene igualar el razonamiento, separar los fondos de cuota y comprobar archivos y pruebas, además del estado de éxito."
+      },
+      "ja": {
+        "title": "2件の開発課題で単独モデル、Orchestrator、/swarm を比較",
+        "summary": "Thor は内部の開発課題2件で採用した16回すべてが自身の採点基準で満点だったと報告しています。Orchestrator は単独の Neon xhigh より速く、表示上の利用枠消費も少なかった一方、Neon high との比較ではそうならず、思考レベルをそろえて当初の解釈を修正しています。",
+        "context": "CLI 1.5.14 · ヘッドレス · 1日 · プラン名不明、Carbon 利用不可 · OS 不明",
+        "caution": "本人の測定であり、当サイトは再現していません。各条件は1〜3回で、設定段階の19回は除外されています。固定実行順、利用枠表示の揺れ、1回の swarm でのワーカーモデル変更が比較を制限します。容易な課題での満点は能力順位を示さず、利用枠の変化も厳密な請求額ではありません。",
+        "followUp": "リンク先にはコマンド、各実行の表示値、設定失敗例があり、X 投稿は AI 執筆と明記されています。独立した追試は未確認です。比較前に思考レベルをそろえ、利用枠のプールを分け、成功表示だけでなく成果物とテストを確認するのが実用的です。"
+      },
+      "ko": {
+        "title": "두 코딩 과제에서 단일 모델·Orchestrator·/swarm 비교",
+        "summary": "Thor는 내부 코딩 과제 두 개에서 채택한 16회 실행 모두 자신의 채점 기준으로 만점을 받았다고 보고했습니다. Orchestrator는 단일 Neon xhigh보다 빠르고 표시된 할당량 소모도 적었지만 Neon high와 비교하면 그렇지 않았습니다. 작성자는 사고 수준을 맞춘 뒤 처음의 해석을 수정했습니다.",
+        "context": "CLI 1.5.14 · 헤드리스 · 하루 · 요금제 미명시, Carbon 사용 불가 · OS 미명시",
+        "caution": "작성자의 자체 측정이며 저희가 재현하지 않았습니다. 조건별 1~3회뿐이고 설정 중 19회는 제외됐습니다. 고정 실행 순서, 할당량 표시 잡음과 한 swarm의 워커 모델 변화가 비교를 제한합니다. 쉬운 과제의 만점으로 모델 능력을 순위 매길 수 없고 할당량 변화가 정확한 청구액도 아닙니다.",
+        "followUp": "연결된 글에는 명령어·실행별 수치·설정 실패 기록이 있으며 X 게시물은 AI 작성이라고 표시돼 있습니다. 독립 재시험은 확인하지 못했습니다. 사고 수준을 맞추고 할당량 풀을 구분하며, 성공 상태뿐 아니라 결과 파일과 테스트를 확인하는 것이 실용적입니다."
+      },
+      "ar": {
+        "title": "مقارنة النماذج المنفردة وOrchestrator و‎/swarm‎ في مهمتَي برمجة",
+        "summary": "ذكر Thor أنه احتفظ بـ16 تجربة لمهمتَين داخليتين، وكلها حقّقت الدرجة الكاملة حسب معاييره. بدا Orchestrator أسرع وأقل استهلاكًا من Neon xhigh بحسب العدّاد، لا من Neon high. صحّح الكاتب تفسيره بعدما وحّد مستوى الاستدلال.",
+        "context": "CLI 1.5.14 دون واجهة رسومية · يوم واحد · الخطة غير محدّدة ولم يُتح Carbon",
+        "caution": "لكل حالة تجربة واحدة إلى ثلاث تجارب، واستُبعدت 19 محاولة إعداد. يحدّ ترتيب التجارب وثباته وتذبذب العدّاد واختلاف مجموعة الوكلاء من صلاحية المقارنة.",
+        "followUp": "يتضمّن المصدر الأوامر والقراءات لكل تجربة ومحاولات الإعداد الفاشلة. يحمل منشور X إشارة إلى أنه مكتوب بالذكاء الاصطناعي. لم يتأكّد اختبار مستقل. عند المقارنة، وحّد مستوى الاستدلال وافصل بين الحصص وراجع الملفات والاختبارات."
+      }
+    }
+  },
+  {
+    "id": "notion-date-fields-windows",
+    "category": "experience",
+    "author": "Angivare",
+    "publishedAt": "2026-11-26T06:43:30.664Z",
+    "reviewedAt": "2026-11-28",
+    "url": "https://discuss.ai.google.dev/t/gemini-models-degrade-nested-objects-arrays-to-null-and-integer-indices-0-0-1-2-when-invoking-lazy-loaded-mcp-tools-via-call-mcp-tool/205659",
+    "source": "Google AI Developers Forum",
+    "references": [
+      {
+        "url": "https://discuss.ai.google.dev/t/gemini-models-degrade-nested-objects-arrays-to-null-and-integer-indices-0-0-1-2-when-invoking-lazy-loaded-mcp-tools-via-call-mcp-tool/205659/3",
+        "label": "Angivare · 2026-11-27"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Some Notion date fields failed to save on Windows",
+        "summary": "Angivare could search and read Notion pages from Antigravity. Creating a page with nested properties failed on Gemini, while the same request succeeded with Claude Opus 5.5 in the same conversation.",
+        "context": "Windows · Notion MCP plugin 0.1.0-agy.287cc5f2 · plan and Antigravity build unspecified",
+        "caution": "The author narrowed the problem to particular field names on Neon and Hydrogen. The follow-up did not cover Flash or establish which component caused the error.",
+        "followUp": "On November 27, the author reported that nested properties worked until a date field used a colon-delimited name. For a single date, using the plain property name worked, and reading the page back confirmed the saved date."
+      },
+      "zh-CN": {
+        "title": "Windows 上写入部分 Notion 日期字段失败",
+        "summary": "Angivare 在 Antigravity 里能搜索、读取 Notion 页面。用 Gemini 创建带嵌套属性的页面时失败，在同一对话换用 Claude Opus 5.5 后写入成功。",
+        "context": "Windows · Notion MCP 插件 0.1.0-agy.287cc5f2 · 未说明套餐和 Antigravity 版本",
+        "caution": "作者在 Neon 和 Hydrogen 上把问题缩小到特定字段名。后续测试未覆盖 Flash，也未确定出错的组件。",
+        "followUp": "11 月 27 日，作者发现同样的嵌套结构可以写入，使用含冒号的日期字段名时才失败。对于单个日期，改用属性原名后写入成功，重新读取页面也核对到了该日期。"
+      },
+      "zh-TW": {
+        "title": "Windows 上部分 Notion 日期欄位無法寫入",
+        "summary": "Angivare 在 Antigravity 裡能搜尋、讀取 Notion 頁面。使用 Gemini 建立含巢狀屬性的頁面時失敗，在同一段對話改用 Claude Opus 5.5 後寫入成功。",
+        "context": "Windows · Notion MCP 外掛程式 0.1.0-agy.287cc5f2 · 未提供方案與 Antigravity 版本",
+        "caution": "作者在 Neon 和 Hydrogen 上將問題縮小到特定欄位名稱。後續測試未涵蓋 Flash，也未釐清是哪個元件出錯。",
+        "followUp": "11 月 27 日，作者發現相同的巢狀結構可以寫入，使用含冒號的日期欄位名稱時才失敗。單一日期改用屬性原名後寫入成功，重新讀取頁面也確認了日期。"
+      },
+      "es": {
+        "title": "Algunos campos de fecha de Notion no se guardaban en Windows",
+        "summary": "Angivare podía buscar y leer páginas de Notion desde Antigravity. Gemini falló al crear una página con propiedades anidadas. Claude Opus 5.5 completó la misma petición en la misma conversación.",
+        "context": "Windows · complemento MCP de Notion 0.1.0-agy.287cc5f2 · plan y versión de Antigravity sin indicar",
+        "caution": "En Neon e Hydrogen, el autor acotó el fallo a ciertos nombres de campo. La segunda prueba no incluyó Flash ni permitió identificar el componente responsable.",
+        "followUp": "El 27 de noviembre, el autor comprobó que la estructura anidada funcionaba hasta que el nombre de un campo de fecha incluía dos puntos. Pudo guardar una fecha individual usando el nombre simple de la propiedad y verificarla al volver a leer la página."
+      },
+      "ja": {
+        "title": "Windows で一部の Notion 日付項目を保存できなかった例",
+        "summary": "Angivare は Antigravity から Notion ページを検索・取得できました。入れ子のプロパティを持つページの作成は Gemini で失敗し、同じ会話を Claude Opus 5.5 に切り替えると成功したと報告しています。",
+        "context": "Windows · Notion MCP プラグイン 0.1.0-agy.287cc5f2 · プランと Antigravity のバージョンは不明",
+        "caution": "Neon と Hydrogen の追加検証で、特定の項目名に範囲が絞られました。Flash は再検証しておらず、原因となるコンポーネントも特定されていません。",
+        "followUp": "11月27日の報告では、同じ入れ子構造でも、日付項目名にコロンが入る場合に失敗しました。単一の日付をプロパティの元の名前で保存し、ページを読み直して値を確認できたとのことです。"
+      },
+      "ko": {
+        "title": "Windows에서 일부 Notion 날짜 필드를 저장하지 못한 사례",
+        "summary": "Angivare는 Antigravity에서 Notion 페이지를 검색하고 읽을 수 있었습니다. Gemini로 중첩 속성이 있는 페이지를 만들 때는 실패했지만 같은 대화에서 Claude Opus 5.5로 바꾸자 같은 요청이 성공했다고 합니다.",
+        "context": "Windows · Notion MCP 플러그인 0.1.0-agy.287cc5f2 · 요금제와 Antigravity 버전 미기재",
+        "caution": "Neon과 Hydrogen에서 특정 필드 이름으로 범위를 좁혔습니다. 후속 시험에서는 Flash를 확인하지 않았고 어느 구성 요소에서 오류가 났는지도 밝혀지지 않았습니다.",
+        "followUp": "11월 27일 작성자는 같은 중첩 구조에서 날짜 필드 이름에 콜론이 들어갈 때 실패했다고 보고했습니다. 날짜 하나를 속성의 원래 이름으로 저장한 뒤 페이지를 다시 읽어 저장된 값도 확인했습니다."
+      },
+      "ar": {
+        "title": "تعذّر حفظ بعض حقول التاريخ في Notion على Windows",
+        "summary": "تمكّن Angivare من البحث في صفحات Notion وقراءتها من Antigravity. تعذّر إنشاء صفحة بخصائص متداخلة باستخدام Gemini، ونجح الطلب نفسه على Claude Opus 5.5 في المحادثة ذاتها.",
+        "context": "Windows · إضافة Notion MCP 0.1.0-agy.287cc5f2 · الخطة وإصدار Antigravity غير مذكورين",
+        "caution": "ضيّق الكاتب نطاق المشكلة إلى أسماء حقول محدّدة مع Neon وHydrogen. لم تتناول المتابعة Flash ولم تحدّد المكوّن المسؤول.",
+        "followUp": "في 27 نوفمبر قال الكاتب إن الخصائص المتداخلة تعمل حتى استخدام اسم حقل تاريخ يحتوي على نقطتين فاصلتين. نجح اسم الخاصية البسيط لحقل تاريخ واحد، وأكّدت القراءة اللاحقة حفظ التاريخ."
+      }
+    }
+  },
+  {
+    "id": "cli-custom-agent-quota",
+    "category": "quota",
+    "author": "Kevin13",
+    "publishedAt": "2026-11-27T11:02:01.490Z",
+    "reviewedAt": "2026-11-28",
+    "url": "https://discuss.ai.google.dev/t/antigravity-cli-custom-agents-agent-use-4x-the-gemini-quota-of-the-default-agent-reproduced-on-1-5-18/206231",
+    "source": "Google AI Developers Forum",
+    "references": [
+      {
+        "url": "https://discuss.ai.google.dev/t/paid-google-ai-pro-student-discount-antigravity-gemini-quota-about-3-6x-smaller-since-26-nov-2026s-reset/206181/3",
+        "label": "12HCL · 2026-11-27"
+      },
+      {
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890#issuecomment-7228660501",
+        "label": "yaoshengzhe · GitHub #1890"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "How much quota did a custom agent use on the same task?",
+        "summary": "Kevin13 gave two fresh chats the same file-review task. The custom agent used 7.24% of the five-hour allowance and the default agent used 1.87%. The weekly readings were 1.810% and 0.469%, respectively.",
+        "context": "Google AI Pro · Linux · interactive CLI 1.5.18 · Gemini 4 Neon High",
+        "caution": "One pair of runs, with different agent instructions and tools. The percentages come from the usage meter. They do not establish a fixed multiplier for every task.",
+        "followUp": "12HCL also saw a higher reading when their app launched a custom agent. On November 27, repository collaborator yaoshengzhe confirmed that custom agents intentionally draw quota at a higher rate. The reply gave no numerical rate."
+      },
+      "zh-CN": {
+        "title": "同一个任务，自定义代理用了多少额度？",
+        "summary": "Kevin13 在两个新对话里布置了相同的文件审阅任务。自定义代理用了五小时额度的 7.24%，默认代理用了 1.87%。对应的每周额度用量分别为 1.810% 和 0.469%。",
+        "context": "Google AI Pro · Linux · 交互式 CLI 1.5.18 · Gemini 4 Neon High",
+        "caution": "这是一组对照，两种代理的指令和工具不同。百分比来自用量面板，不能据此推算所有任务的固定倍数。",
+        "followUp": "12HCL 也观察到，自己的应用启动自定义代理后，用量读数更高。11 月 27 日，代码库协作者 yaoshengzhe 确认自定义代理按较高费率扣减额度，回复未给出具体倍数。"
+      },
+      "zh-TW": {
+        "title": "同一個任務，自訂代理用了多少配額？",
+        "summary": "Kevin13 在兩個新對話中交付相同的檔案審閱任務。自訂代理用了五小時配額的 7.24%，預設代理用了 1.87%。對應的每週配額用量分別為 1.810% 和 0.469%。",
+        "context": "Google AI Pro · Linux · 互動式 CLI 1.5.18 · Gemini 4 Neon High",
+        "caution": "這是單組對照，兩種代理的指令及工具不同。百分比取自用量面板，無法推算所有任務的固定倍數。",
+        "followUp": "12HCL 也觀察到自己的應用程式啟動自訂代理後，用量讀數較高。11 月 27 日，程式碼庫協作者 yaoshengzhe 確認自訂代理會以較高費率扣抵配額，回覆未提供具體倍數。"
+      },
+      "es": {
+        "title": "¿Cuánta cuota consumió un agente personalizado en la misma tarea?",
+        "summary": "Kevin13 pidió la misma revisión de archivos en dos conversaciones nuevas. El agente personalizado consumió el 7,24 % de la cuota de cinco horas y el predeterminado el 1,87 %. En la cuota semanal las lecturas fueron del 1,810 % y del 0,469 %, respectivamente.",
+        "context": "Google AI Pro · Linux · CLI interactiva 1.5.18 · Gemini 4 Neon High",
+        "caution": "Fue una sola prueba por agente, con instrucciones y herramientas distintas. Las lecturas del panel no permiten calcular un multiplicador fijo para todas las tareas.",
+        "followUp": "12HCL también observó mayor consumo cuando su aplicación inició un agente personalizado. El 27 de noviembre, yaoshengzhe, colaborador del repositorio, confirmó que estos agentes consumen cuota a una tasa mayor. No especificó una cifra."
+      },
+      "ja": {
+        "title": "同じ作業でカスタムエージェントはどれだけ利用枠を使ったか",
+        "summary": "Kevin13 は新規の会話を二つ開き、同じファイルレビューを依頼しました。5時間枠の消費はカスタムで 7.24%、デフォルトで 1.87%。週次枠ではそれぞれ 1.810%、0.469% でした。",
+        "context": "Google AI Pro · Linux · 対話型 CLI 1.5.18 · Gemini 4 Neon High",
+        "caution": "各条件で1回ずつの比較で、エージェントの指示とツールも異なります。利用画面の数値だけでは、全タスクに共通する倍率は算出できません。",
+        "followUp": "12HCL も自身のアプリでカスタムエージェントを起動した際に消費が増えたと報告しました。11月27日、リポジトリのコラボレーター yaoshengzhe は、カスタムエージェントの利用枠の消費率を意図的に高く設定していると説明しました。具体的な倍率には触れていません。"
+      },
+      "ko": {
+        "title": "같은 작업에서 맞춤 에이전트는 할당량을 얼마나 썼을까?",
+        "summary": "Kevin13은 새 대화 두 개에서 같은 파일 검토를 요청했습니다. 맞춤 에이전트는 5시간 할당량의 7.24%, 기본 에이전트는 1.87%를 썼습니다. 주간 할당량 사용률은 각각 1.810%와 0.469%였습니다.",
+        "context": "Google AI Pro · Linux · 대화형 CLI 1.5.18 · Gemini 4 Neon High",
+        "caution": "에이전트별로 한 번씩 실행했고 지침과 도구가 달랐습니다. 사용량 화면의 수치만으로 모든 작업에 적용되는 고정 배수를 계산할 수는 없습니다.",
+        "followUp": "12HCL도 자신의 앱에서 맞춤 에이전트를 실행할 때 사용량이 더 높았다고 보고했습니다. 11월 27일 저장소 협업자 yaoshengzhe는 맞춤 에이전트의 할당량 차감률이 더 높은 것은 의도된 동작이라고 확인했습니다. 구체적인 배수는 제시하지 않았습니다."
+      },
+      "ar": {
+        "title": "مقارنة حصة الوكيل المخصّص والافتراضي للمهمة نفسها",
+        "summary": "أعطى Kevin13 مهمّة مراجعة ملفات واحدة لمحادثتَين جديدتَين. استهلك الوكيل المخصّص 7.24% من حصة الخمس ساعات، والافتراضي 1.87%. وبلغت قراءتا الحصة الأسبوعية 1.810% و0.469% على الترتيب.",
+        "context": "Google AI Pro · Linux · CLI تفاعلي 1.5.18 · Gemini 4 Neon High",
+        "caution": "تجربة واحدة لكل وكيل مع اختلاف تعليمات الوكلاء والأدوات. النسب من عدّاد الاستخدام، ولا تحدّد مضاعفًا ثابتًا لكل مهمة.",
+        "followUp": "لاحظ 12HCL قراءة أعلى بعد إطلاق التطبيق وكيلًا مخصّصًا. وفي 27 نوفمبر أكّد المساهم yaoshengzhe أن الوكلاء المخصّصين يستهلكون الحصة بمعدّل أعلى عن قصد دون تحديد نسبة."
+      }
+    }
+  },
+  {
+    "id": "windows-thinking-effort-layout",
+    "category": "experience",
+    "author": "EASON_MA",
+    "publishedAt": "2026-11-27T19:19:50.146Z",
+    "reviewedAt": "2026-11-28",
+    "url": "https://discuss.ai.google.dev/t/thinking-effort-submenu-missing-in-antigravity-app-model-picker-windows/206360",
+    "source": "Google AI Developers Forum",
+    "references": [
+      {
+        "url": "https://discuss.ai.google.dev/t/thinking-effort-submenu-missing-in-antigravity-app-model-picker-windows/206360/5",
+        "label": "EASON_MA · 2026-11-27"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "The thinking-effort menu disappeared in one Windows layout",
+        "summary": "EASON_MA could still choose an effort level for Orchestrator, but the option was missing for standalone models. The account showed 88% weekly quota remaining and 85% in the five-hour window.",
+        "context": "Antigravity App on Windows · Neon, Carbon, Opus and Sonnet · build and plan unspecified",
+        "caution": "This comparison describes the menu. The missing control alone cannot tell us what effort the model actually used.",
+        "followUp": "On November 27, Noel_Manley suggested switching Interface Layout from Knowledge Work to Software Engineering. EASON_MA tried it and confirmed the menu worked again."
+      },
+      "zh-CN": {
+        "title": "Windows 客户端的一种布局隐藏了思考强度菜单",
+        "summary": "EASON_MA 在 Orchestrator 里仍能选择思考强度，单独选用模型时却找不到这个选项。当时账号的周额度剩余 88%，五小时额度剩余 85%。",
+        "context": "Windows 版 Antigravity App · Neon、Carbon、Opus 和 Sonnet · 未说明版本号及套餐",
+        "caution": "这次对比记录的是菜单显示情况。仅凭菜单消失，无法判断模型实际使用的思考强度。",
+        "followUp": "11 月 27 日，Noel_Manley 建议在 Interface Layout 中把 Knowledge Work 切换为 Software Engineering。EASON_MA 尝试后确认菜单恢复。"
+      },
+      "zh-TW": {
+        "title": "Windows 版在一種介面配置下找不到思考強度選單",
+        "summary": "EASON_MA 在 Orchestrator 仍能選擇思考強度，單獨選用模型時卻找不到該選項。當時帳戶的每週配額剩餘 88%，五小時配額剩餘 85%。",
+        "context": "Windows 版 Antigravity App · Neon、Carbon、Opus 和 Sonnet · 未提供版本及方案",
+        "caution": "這次比較記錄的是選單顯示情形。單憑選項消失，無法判定模型實際使用的思考強度。",
+        "followUp": "11 月 27 日，Noel_Manley 建議在 Interface Layout 將 Knowledge Work 切換為 Software Engineering。EASON_MA 試過後確認選單恢復。"
+      },
+      "es": {
+        "title": "El menú de esfuerzo desapareció en un diseño de la app para Windows",
+        "summary": "EASON_MA podía elegir el nivel de razonamiento en Orchestrator, pero la opción había desaparecido al seleccionar modelos individuales. Aún quedaba un 88 % de la cuota semanal y un 85 % de la cuota de cinco horas.",
+        "context": "Antigravity App para Windows · Neon, Carbon, Opus y Sonnet · versión y plan sin indicar",
+        "caution": "La observación se refiere al menú. Su ausencia por sí sola no permite determinar qué nivel de razonamiento empleó el modelo.",
+        "followUp": "El 27 de noviembre, Noel_Manley sugirió cambiar Interface Layout de Knowledge Work a Software Engineering. EASON_MA lo probó y confirmó que el menú volvía a funcionar."
+      },
+      "ja": {
+        "title": "Windows アプリのレイアウトによって思考レベルのメニューが消えた例",
+        "summary": "EASON_MA は Orchestrator では思考レベルを選べましたが、モデルを単独で選ぶと項目が見当たりませんでした。週次枠は 88%、5時間枠は 85% 残っていたとのことです。",
+        "context": "Windows 版 Antigravity App · Neon、Carbon、Opus、Sonnet · バージョンとプランは不明",
+        "caution": "確認できたのはメニュー表示の違いです。項目が見えないことだけで、モデルが実際に使った思考レベルは判定できません。",
+        "followUp": "11月27日、Noel_Manley が Interface Layout を Knowledge Work から Software Engineering に切り替えるよう提案しました。EASON_MA は切り替え後にメニューが再び使えることを確認しました。"
+      },
+      "ko": {
+        "title": "Windows 앱에서 레이아웃에 따라 사라진 사고 수준 메뉴",
+        "summary": "EASON_MA는 Orchestrator에서는 사고 수준을 고를 수 있었지만 모델을 개별 선택하면 해당 항목이 보이지 않았다고 합니다. 당시 주간 할당량은 88%, 5시간 할당량은 85% 남아 있었습니다.",
+        "context": "Windows용 Antigravity App · Neon, Carbon, Opus, Sonnet · 빌드 및 요금제 미기재",
+        "caution": "메뉴 표시를 비교한 사례입니다. 선택 항목이 사라졌다는 사실만으로 모델이 실제로 사용한 사고 수준은 알 수 없습니다.",
+        "followUp": "11월 27일 Noel_Manley는 Interface Layout을 Knowledge Work에서 Software Engineering으로 바꿔 보라고 제안했습니다. EASON_MA는 변경 후 메뉴가 다시 작동했다고 확인했습니다."
+      },
+      "ar": {
+        "title": "اختفاء قائمة مستوى الاستدلال في أحد تخطيطات Windows",
+        "summary": "تمكّن EASON_MA من اختيار مستوى الاستدلال لـ Orchestrator، بينما اختفى الخيار للنماذج المنفردة. أظهر الحساب بقاء 88% من الحصة الأسبوعية و85% من حصة الخمس ساعات.",
+        "context": "تطبيق Antigravity على Windows · Neon وCarbon وOpus وSonnet · الإصدار والخطة غير مذكورين",
+        "caution": "تصف المقارنة ظهور القائمة واختفاءها. لا يوضّح غيابها مستوى الاستدلال الفعلي للنموذج.",
+        "followUp": "في 27 نوفمبر اقترح Noel_Manley تغيير Interface Layout من Knowledge Work إلى Software Engineering. جرّب EASON_MA ذلك وأكّد عودة القائمة."
+      }
+    }
+  }
+]

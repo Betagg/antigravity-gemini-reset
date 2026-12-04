@@ -1,0 +1,12 @@
+.page{--curve:#cfb472;display:block;max-width:860px;margin:auto;padding:24px 24px 60px;color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+.page header,.market nav,.vote,.metric,.legend,.actions,.market nav div,.detail{display:flex;align-items:center}
+.page header{justify-content:space-between;padding:0 0 18px;border-bottom:1px solid var(--ink)}
+.page header a{font:32px Caveat,cursive}.page header small,.market nav>span,.detail span,.vote p,.method,.page footer{color:var(--muted)}
+.market{margin-top:32px}.market nav{justify-content:space-between}.market nav div{gap:4px}
+.market nav button,.market select,.days button,.actions button{background:var(--paper);border:1px solid var(--line);border-radius:7px;color:var(--ink);font:inherit;padding:4px 10px}
+.page button:disabled{opacity:.4}.market nav button{font-size:18px}.market nav>span{font-size:13px}
+.market h1,.vote h2{font-family:"WenKai UI",serif;font-weight:500}.market h1{font-size:clamp(28px,5vw,42px);margin:24px 0 8px}.metric{gap:12px;color:var(--ink)}.metric b{font:700 66px/1 Caveat,cursive}.metric em{font-size:38px}.metric span{font-size:14px}.legend{justify-content:flex-end;gap:15px;font-size:12px;color:var(--ink)}.legend span{display:inline-flex;align-items:center;gap:6px}.legend span::before{content:"";width:19px;height:3px;border-radius:2px;background:var(--curve)}.legend span+span::before{width:7px;height:7px;border-radius:50%;background:var(--ink)}.chart{display:block;width:100%;height:auto;margin:8px 0}.chart text{fill:var(--muted);font:12px system-ui,sans-serif}
+.days{display:flex;gap:4px;flex-wrap:wrap}.days button{font-size:12px}.days button[aria-pressed=true],.actions button[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.detail{gap:14px;flex-wrap:wrap;padding:14px 0;font-size:13px;min-height:54px}.detail a,.method summary{text-decoration:underline;text-underline-offset:3px}
+.vote{justify-content:space-between;gap:18px;flex-wrap:wrap;border-block:1px solid var(--line);padding:19px 0}.vote h2{margin:0;font-size:23px}.vote p{margin:3px 0 0;font-size:13px}.actions{gap:8px}.actions button{padding:9px 18px}.method{margin-top:18px;font-size:13px}.method summary{cursor:pointer}.page footer{margin-top:20px;font-size:12px}
+@media(max-width:530px){.page{padding:16px}.market nav{flex-wrap:wrap;gap:7px}.chart text{font-size:15px}.actions button{min-height:42px}.days button{padding:5px 8px}.market select{font-size:13px}}

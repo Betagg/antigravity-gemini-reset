@@ -1,0 +1,6 @@
+{
+  "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
+  "name": "antigravity-gemini-reset",
+  "database_name": "antigravity-gemini-reset",
+  "database_id": "YOUR_D1_DATABASE_ID"
+}

@@ -1,0 +1,836 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://reset.example/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/" />
+  </url>
+  <url>
+    <loc>https://reset.example/es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/" />
+  </url>
+  <url>
+    <loc>https://reset.example/faq</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/faq" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/faq" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/faq" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/faq" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/faq</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/faq" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/faq" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/faq" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/faq" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/faq</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/faq" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/faq" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/faq" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/faq" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/faq</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/faq" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/faq" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/faq" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/faq" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/faq</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/faq" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/faq" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/faq" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/faq" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/faq</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/faq" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/faq" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/faq" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/faq" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/faq</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/faq" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/faq" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/faq" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/faq" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/faq" />
+  </url>
+  <url>
+    <loc>https://reset.example/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides" />
+  </url>
+  <url>
+    <loc>https://reset.example/guides/antigravity-quota-reset-time</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-reset-time" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/guides/antigravity-quota-reset-time</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-reset-time" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/guides/antigravity-quota-reset-time</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-reset-time" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/guides/antigravity-quota-reset-time</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-reset-time" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/guides/antigravity-quota-reset-time</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-reset-time" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/guides/antigravity-quota-reset-time</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-reset-time" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/guides/antigravity-quota-reset-time</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-reset-time" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-reset-time" />
+  </url>
+  <url>
+    <loc>https://reset.example/gemini-reset</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-reset" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/gemini-reset</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-reset" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/gemini-reset</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-reset" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/gemini-reset</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-reset" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/gemini-reset</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-reset" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/gemini-reset</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-reset" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/gemini-reset</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-reset" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-reset" />
+  </url>
+  <url>
+    <loc>https://reset.example/guides/antigravity-quota-exceeded</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-exceeded" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/guides/antigravity-quota-exceeded</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-exceeded" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/guides/antigravity-quota-exceeded</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-exceeded" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/guides/antigravity-quota-exceeded</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-exceeded" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/guides/antigravity-quota-exceeded</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-exceeded" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/guides/antigravity-quota-exceeded</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-exceeded" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/guides/antigravity-quota-exceeded</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-quota-exceeded" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-quota-exceeded" />
+  </url>
+  <url>
+    <loc>https://reset.example/guides/antigravity-usage-limits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-usage-limits" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/guides/antigravity-usage-limits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-usage-limits" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/guides/antigravity-usage-limits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-usage-limits" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/guides/antigravity-usage-limits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-usage-limits" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/guides/antigravity-usage-limits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-usage-limits" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/guides/antigravity-usage-limits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-usage-limits" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/guides/antigravity-usage-limits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-usage-limits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-usage-limits" />
+  </url>
+  <url>
+    <loc>https://reset.example/guides/antigravity-reset-announcements</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-reset-announcements" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/guides/antigravity-reset-announcements</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-reset-announcements" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/guides/antigravity-reset-announcements</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-reset-announcements" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/guides/antigravity-reset-announcements</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-reset-announcements" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/guides/antigravity-reset-announcements</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-reset-announcements" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/guides/antigravity-reset-announcements</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-reset-announcements" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/guides/antigravity-reset-announcements</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/guides/antigravity-reset-announcements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/guides/antigravity-reset-announcements" />
+  </url>
+  <url>
+    <loc>https://reset.example/community-reports</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/community-reports" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/community-reports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/community-reports" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/community-reports</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/community-reports" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/community-reports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/community-reports" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/community-reports</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/community-reports" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/community-reports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/community-reports" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/community-reports</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/community-reports" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/community-reports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/community-reports" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/community-reports</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/community-reports" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/community-reports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/community-reports" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/community-reports</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/community-reports" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/community-reports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/community-reports" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/community-reports</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/community-reports" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/community-reports" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/community-reports" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/community-reports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/community-reports" />
+  </url>
+  <url>
+    <loc>https://reset.example/gemini-pricing</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-pricing" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-CN/gemini-pricing</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-pricing" />
+  </url>
+  <url>
+    <loc>https://reset.example/es/gemini-pricing</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-pricing" />
+  </url>
+  <url>
+    <loc>https://reset.example/zh-TW/gemini-pricing</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-pricing" />
+  </url>
+  <url>
+    <loc>https://reset.example/ja/gemini-pricing</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-pricing" />
+  </url>
+  <url>
+    <loc>https://reset.example/ko/gemini-pricing</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-pricing" />
+  </url>
+  <url>
+    <loc>https://reset.example/ar/gemini-pricing</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reset.example/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://reset.example/zh-CN/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://reset.example/es/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://reset.example/zh-TW/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://reset.example/ja/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://reset.example/ko/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reset.example/ar/gemini-pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reset.example/gemini-pricing" />
+  </url>
+</urlset>

@@ -1,0 +1,37 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 152px;
+  min-height: 56px;
+  padding: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1.5px dashed var(--muted);
+  border-radius: 10px;
+  box-shadow: 1px 2px 0 var(--ink);
+  font: 14px/1.4 system-ui, "PingFang SC", sans-serif;
+  text-align: left;
+  pointer-events: auto;
+}
+.plus { display: grid; place-items: center; flex: 0 0 25px; font-size: 22px; line-height: 1; }
+.card:hover, .card:focus-visible { background: var(--soft); border-color: var(--ink); }
+.dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(470px, calc(100% - 24px));
+  height: fit-content;
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 0;
+  border-radius: 17px;
+  background: transparent;
+  box-shadow: 0 14px 60px #0005;
+  overscroll-behavior: contain;
+  pointer-events: auto;
+  font: 14px/1.5 system-ui, "PingFang SC", sans-serif;
+}
+.dialog::backdrop { background: #0006; }
+:global(body):has(.dialog[open]) { overflow: hidden; }

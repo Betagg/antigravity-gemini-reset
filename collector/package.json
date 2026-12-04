@@ -1,0 +1,14 @@
+{
+  "name": "gemini-resets-collector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "login": "node --env-file-if-exists=.env index.mjs --login",
+    "check": "node --env-file-if-exists=.env index.mjs --once",
+    "start": "node --env-file-if-exists=.env index.mjs",
+    "install:browser": "playwright install chromium"
+  },
+  "dependencies": { "playwright": "^1.56.1" }
+}

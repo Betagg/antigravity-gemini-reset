@@ -1,0 +1,36 @@
+.page { display: block; max-width: 920px; margin: auto; padding: 32px 28px 70px; font-family: system-ui, "PingFang SC", sans-serif; }
+.testBadge { font: 13px/1.6 system-ui, sans-serif; padding: 9px 12px; background: #fff0dc; color: #78451e; border-radius: 6px; }
+.back { color: var(--muted); font: 14px/1.5 system-ui, sans-serif; text-decoration: underline; text-underline-offset: 4px; }
+.header { margin: 38px 0 34px; }
+.header > span { font-size: 25px; }
+.header h1 { margin: 12px 0; font-size: clamp(30px, 5vw, 44px); font-weight: 500; line-height: 1.3; }
+.header p { font: 16px/1.6 system-ui, sans-serif; color: var(--muted); margin: 0; }
+.layout { display: grid; grid-template-columns: 1fr 320px; gap: 60px; font: 14px/1.5 system-ui, sans-serif; align-items: start; }
+.fields { border: 0; padding: 0; margin: 0; display: grid; gap: 22px; min-width: 0; }
+.fields label { display: grid; gap: 8px; }
+.fields input { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); padding: 11px 12px; font: 16px/1.5 system-ui, sans-serif; }
+.fields input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.fields input[type=file] { padding: 9px; font-size: 13px; }
+.fields input::file-selector-button { border: 0; border-radius: 4px; padding: 6px 9px; margin-right: 8px; cursor: pointer; }
+.fields small, .label { color: var(--muted); font-size: 13px; }
+.review { min-width: 0; }
+.preview { display: grid; place-items: center; min-height: 140px; margin: 8px 0 24px; border: 1px solid var(--line); border-radius: 12px; }
+.card { display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 2px; width: 152px; min-height: 88px; padding: 8px 5px; border: 1px solid #686761; border-radius: 10px; background: #fff; color: #20201e; box-shadow: 1px 2px 0 #34332f; text-align: center; font: 12px/1.4 system-ui, sans-serif; overflow-wrap: anywhere; }
+.card strong { font-size: 14px; max-width: 100%; }
+.card img { object-fit: contain; flex-shrink: 0; }
+.card > span { color: #686660; max-width: 100%; }
+.placeholder { height: 20px; font-size: 18px; line-height: 20px; }
+.plans { border: 0; padding: 0; margin: 0; display: grid; gap: 10px; }
+.plans legend { padding: 0; margin-bottom: 10px; }
+.plans label { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 8px; padding: 14px 12px; cursor: pointer; }
+.plans label:has(:checked) { border-color: var(--ink); }
+.plans input { accent-color: var(--ink); }
+.plans small { margin-left: auto; color: var(--muted); font-size: 12px; }
+.note { font-size: 13px; line-height: 1.7; color: var(--muted); margin: 18px 0; }
+.pay { width: 100%; border: 1px solid var(--ink); border-radius: 8px; background: var(--ink); color: var(--paper); padding: 13px 16px; font: 16px/1.5 system-ui, sans-serif; }
+.pay:disabled { opacity: .5; }
+.payment { text-align: center; font-size: 12px; line-height: 1.8; color: var(--muted); }
+.error { color: #b12424; font-size: 14px; }
+@media(max-width: 690px) { .page { padding: 24px 20px 48px; } .header { margin-top: 28px; } .layout { grid-template-columns: minmax(0, 1fr); gap: 32px; } .review { width: 100%; } }
+
+.page, .page h1, .header > span { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }

@@ -1,0 +1,233 @@
+{
+  "en": {
+    "past": "No reset logged—",
+    "today": "No log yet—",
+    "future": "Future date—",
+    "jokes": [
+      "button on break.",
+      "coffee first.",
+      "reset got lost.",
+      "keyboard asleep.",
+      "refresh key tired.",
+      "deep breaths.",
+      "maybe next time.",
+      "patience on overtime.",
+      "quota kitchen closed.",
+      "unlimited in dreams."
+    ],
+    "futureJokes": [
+      "script pending.",
+      "trailer coming soon.",
+      "crystal ball offline.",
+      "coffee not brewed.",
+      "pigeon grounded.",
+      "no spoilers.",
+      "time machine busy.",
+      "plot twist pending.",
+      "alarm not set.",
+      "patience en route."
+    ],
+    "translation": "Translation",
+    "summary": "Summary",
+    "fallback": "A reset announcement has been recorded for Antigravity; see the original post for the full scope and details.",
+    "modelFallback": "A reset announcement has been recorded for Antigravity, mentioning {models}; see the original post for full details."
+  },
+  "zh-CN": {
+    "past": "无重置记录，",
+    "today": "暂无记录，",
+    "future": "未来日期，",
+    "jokes": [
+      "按钮摸鱼中。",
+      "咖啡先续杯。",
+      "重置又鸽了。",
+      "键盘等困了。",
+      "刷新键累了。",
+      "大家先静静。",
+      "下次一定。",
+      "耐心加班中。",
+      "额度未开席。",
+      "梦里啥都有。"
+    ],
+    "futureJokes": [
+      "剧本还没发。",
+      "预告未上映。",
+      "水晶球没电。",
+      "咖啡还没煮。",
+      "鸽子没起飞。",
+      "谢绝剧透。",
+      "时光机堵车。",
+      "等个反转。",
+      "闹钟没响。",
+      "耐心在路上。"
+    ],
+    "translation": "译文",
+    "summary": "摘要",
+    "fallback": "已收录一则 Antigravity 重置公告，完整范围与说明请查看原帖。",
+    "modelFallback": "已收录一则 Antigravity 重置公告，提及模型：{models}；完整说明请查看原帖。"
+  },
+  "zh-TW": {
+    "past": "無重置紀錄，",
+    "today": "暫無紀錄，",
+    "future": "未來日期，",
+    "jokes": [
+      "按鈕摸魚中。",
+      "咖啡先續杯。",
+      "重置又放鴿子。",
+      "鍵盤等睏了。",
+      "重新整理鍵累了。",
+      "大家先靜靜。",
+      "下次一定。",
+      "耐心加班中。",
+      "額度未開席。",
+      "夢裡啥都有。"
+    ],
+    "futureJokes": [
+      "劇本還沒發。",
+      "預告未上映。",
+      "水晶球沒電。",
+      "咖啡還沒煮。",
+      "鴿子沒起飛。",
+      "謝絕劇透。",
+      "時光機塞車。",
+      "等個反轉。",
+      "鬧鐘沒響。",
+      "耐心在路上。"
+    ],
+    "translation": "譯文",
+    "summary": "摘要",
+    "fallback": "已收錄一則 Antigravity 重置公告，完整範圍與說明請查看原文。",
+    "modelFallback": "已收錄一則 Antigravity 重置公告，提及模型：{models}；完整說明請查看原文。"
+  },
+  "es": {
+    "past": "Sin registro: ",
+    "today": "Aún sin registro: ",
+    "future": "Fecha futura: ",
+    "jokes": [
+      "botón de descanso.",
+      "primero, café.",
+      "el reinicio se perdió.",
+      "teclado dormido.",
+      "recargar cansa.",
+      "respira hondo.",
+      "la próxima vez.",
+      "paciencia en horas extra.",
+      "bufé de cuota cerrado.",
+      "ilimitado en sueños."
+    ],
+    "futureJokes": [
+      "guion pendiente.",
+      "tráiler próximamente.",
+      "bola de cristal sin red.",
+      "café aún sin preparar.",
+      "paloma sin despegar.",
+      "sin spoilers.",
+      "máquina del tiempo ocupada.",
+      "giro de guion pendiente.",
+      "alarma sin programar.",
+      "paciencia en camino."
+    ],
+    "translation": "Traducción",
+    "summary": "Resumen",
+    "fallback": "Se ha registrado un anuncio de reinicio de Antigravity; consulta la publicación original para conocer el alcance y los detalles.",
+    "modelFallback": "Se ha registrado un anuncio de reinicio de Antigravity que menciona {models}; consulta la publicación original para ver los detalles."
+  },
+  "ja": {
+    "past": "記録なし、",
+    "today": "まだ記録なし、",
+    "future": "未来の日付、",
+    "jokes": [
+      "ボタン休暇中。",
+      "まずはコーヒー。",
+      "リセット迷子。",
+      "キーボード睡眠中。",
+      "更新キーお疲れ。",
+      "ひとまず深呼吸。",
+      "また今度。",
+      "忍耐力は残業中。",
+      "利用枠は準備中。",
+      "夢なら無制限。"
+    ],
+    "futureJokes": [
+      "台本は未着。",
+      "予告編は近日公開。",
+      "水晶玉は電池切れ。",
+      "コーヒー準備前。",
+      "伝書鳩は飛行前。",
+      "ネタバレ厳禁。",
+      "タイムマシン渋滞中。",
+      "どんでん返し待ち。",
+      "目覚まし未設定。",
+      "忍耐力は移動中。"
+    ],
+    "translation": "翻訳",
+    "summary": "要約",
+    "fallback": "Antigravity のリセット告知を記録しました。対象範囲と詳細は元の投稿をご確認ください。",
+    "modelFallback": "Antigravity のリセット告知を記録しました。言及されたモデル：{models}。詳細は元の投稿をご確認ください。"
+  },
+  "ko": {
+    "past": "기록 없음, ",
+    "today": "아직 기록 없음, ",
+    "future": "미래 날짜, ",
+    "jokes": [
+      "버튼 휴가 중.",
+      "커피부터 리필.",
+      "초기화 실종.",
+      "키보드 취침 중.",
+      "새로고침 키 지침.",
+      "일단 심호흡.",
+      "다음에는 꼭.",
+      "인내심 야근 중.",
+      "할당량 식당 휴무.",
+      "꿈에선 무제한."
+    ],
+    "futureJokes": [
+      "대본 미도착.",
+      "예고편 개봉 전.",
+      "수정 구슬 방전.",
+      "커피 준비 전.",
+      "비둘기 이륙 전.",
+      "스포일러 금지.",
+      "타임머신 정체 중.",
+      "반전 대기 중.",
+      "알람 미설정.",
+      "인내심 이동 중."
+    ],
+    "translation": "번역",
+    "summary": "요약",
+    "fallback": "Antigravity 초기화 공지를 기록했습니다. 적용 범위와 자세한 내용은 원문을 확인하세요.",
+    "modelFallback": "Antigravity 초기화 공지를 기록했습니다. 언급된 모델: {models}. 자세한 내용은 원문을 확인하세요."
+  },
+  "ar": {
+    "past": "لا توجد إعادة ضبط مسجّلة. ",
+    "today": "لا يوجد سجل اليوم حتى الآن. ",
+    "future": "هذا التاريخ لم يأتِ بعد. ",
+    "jokes": [
+      "الزر في استراحة.",
+      "القهوة أولًا.",
+      "ربما في وقت لاحق.",
+      "لوحة المفاتيح نائمة.",
+      "مفتاح التحديث متعب.",
+      "لنأخذ نفسًا عميقًا.",
+      "ربما في المرّة القادمة.",
+      "حان وقت الصبر.",
+      "مطبخ الحصص مغلق.",
+      "الحصة غير محدودة في الأحلام."
+    ],
+    "futureJokes": [
+      "السيناريو قيد الكتابة.",
+      "الإعلان قريبًا.",
+      "كرة التنبّؤ لا تعمل.",
+      "لم تُعدّ القهوة بعد.",
+      "الحمام الزاجل لم يُقلع.",
+      "لن نحرق الأحداث.",
+      "آلة الزمن مشغولة.",
+      "لا نعرف ما سيحدث.",
+      "المنبّه غير مضبوط.",
+      "الصبر في الطريق."
+    ],
+    "translation": "ترجمة",
+    "summary": "ملخّص",
+    "fallback": "سُجّل إعلان عن إعادة ضبط في Antigravity. راجع المنشور الأصلي لمعرفة النطاق والتفاصيل.",
+    "modelFallback": "سُجّل إعلان عن إعادة ضبط في Antigravity يذكر ⁦{models}⁩. راجع المنشور الأصلي للتفاصيل."
+  }
+}

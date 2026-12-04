@@ -1,0 +1,6 @@
+.root { position: relative; width: fit-content; max-width: 100%; margin-inline: auto; }
+.trigger { display: block; padding: 0; background: transparent; font: inherit; color: inherit; border-radius: 5px; cursor: help; }
+.tooltip { position: absolute; z-index: 40; top: 100%; left: 50%; transform: translateX(-50%); width: max-content; max-width: min(280px, calc(100vw - 40px)); padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); box-shadow: 0 3px 10px #00000012; text-align: left; font-family: Arial, "WenKai UI", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; letter-spacing: normal; text-wrap: wrap; overflow-wrap: anywhere; }
+.details { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 0; }
+.details dt { color: var(--muted); }
+.details dd { margin: 0; }

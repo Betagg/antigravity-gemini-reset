@@ -1,0 +1,80 @@
+.sidebars {
+  display: none;
+}
+@media (min-width: 1280px) {
+  .sidebars {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: absolute;
+    top: clamp(350px, 51vh, 470px);
+    left: 50%;
+    width: min(calc(100vw - 64px), 1552px);
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 152px;
+  min-height: 88px;
+  padding: 8px 5px;
+  border: 1px solid #686761;
+  border-radius: 10px;
+  background: white;
+  color: #20201e;
+  box-shadow: 1px 2px 0 #34332f;
+  font: 12px/1.4 system-ui, sans-serif;
+  text-align: center;
+  pointer-events: auto;
+}
+.card strong { font-size: 14px; }
+.card strong, .card span { max-width: 100%; overflow-wrap: anywhere; }
+.card img { object-fit: contain; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover img {
+    transform-origin: center 70%;
+    animation: logoNod 560ms ease-in-out;
+  }
+}
+
+@keyframes logoNod {
+  0%, 46%, 100% { transform: none; }
+  24% { transform: perspective(56px) translateY(2px) rotateX(29deg); }
+  70% { transform: perspective(56px) translateY(1px) rotateX(19deg); }
+}
+
+.paid { display: grid; gap: 4px; }
+.paid > span { font: 10px/1.5 system-ui, sans-serif; color: var(--muted); }
+.addSlot:disabled { cursor: wait; opacity: .65; }
+.card span { color: #686660; }
+.card:focus-visible, .card:hover { border-color: #20201e; }
+.checkout { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); }
+
+.rail { display: grid; gap: 12px; justify-items: center; }
+.addSlot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 152px;
+  min-height: 56px;
+  padding: 9px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1.5px dashed var(--muted);
+  border-radius: 10px;
+  box-shadow: 1px 2px 0 var(--ink);
+  font: 14px/1.35 system-ui, "PingFang SC", sans-serif;
+  text-align: left;
+  pointer-events: auto;
+}
+.plus { display: grid; place-items: center; flex: 0 0 27px; height: 27px; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink); font: 600 20px/1 system-ui, sans-serif; }
+.slotCopy { display: grid; gap: 3px; }
+.addSlot:hover, .addSlot:focus-visible { border-color: var(--ink); background: var(--soft); }
+.plan { width: 100%; border: 2px solid #2b241e; background: #ff8150; color: #201c17; padding: 13px 20px; border-radius: 32px; box-shadow: 2px 3px 0 #2b241e; font: 700 17px/1.4 system-ui, "PingFang SC", sans-serif; }
+.plan:hover { background: #ff9167; }

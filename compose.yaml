@@ -1,0 +1,11 @@
+services:
+  collector:
+    build:
+      context: .
+      dockerfile: collector/Dockerfile
+    init: true
+    restart: unless-stopped
+    env_file: collector/.env
+    volumes:
+      - ./collector/.profile:/app/collector/.profile
+    shm_size: 256mb

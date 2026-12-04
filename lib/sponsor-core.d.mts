@@ -1,0 +1,10 @@
+export const plans: { weekly: { days: number; amount: number }; monthly: { days: number; amount: number } };
+export const SPONSOR_SLOTS: number;
+export function sessionHash(value: string): Promise<string>;
+export function paidSession(session: unknown): { plan: 'weekly' | 'monthly'; email: string; live: boolean } | null;
+export function verifyStripeSignature(body: string, header: string | null, secret: string | undefined, now?: number): Promise<boolean>;
+export function readLimitedBody(request: Request, maxBytes: number): Promise<string>;
+export function orderStatus(order: { status: string; payment_status?: string; starts_at?: string | null; ends_at?: string | null }, now?: number): string;
+export const reserveSlotSql: string;
+export const approveOrderSql: string;
+export const activeSponsorsSql: string;

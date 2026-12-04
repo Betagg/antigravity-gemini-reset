@@ -1,0 +1,68 @@
+import type { Language } from "@/lib/i18n";
+
+type Update = { date: string; url: string; text: Record<Language, [string, string]> };
+export const updates: Update[] = [
+  { date: "2026-11-27", url: "https://antigravity.google/docs/changelog?tab=hub&version=2.36.0", text: {
+    ar: ["محرّر عائم وسياق المكالمات الصوتية", "يضيف الإصدار 2.36.0 محرّرًا إلى اللوحات المكبّرة وينقل سياق المكالمات الصوتية إلى المحادثات المحلية."],
+    en: ["Floating composer and voice context", "Version 2.36.0 adds a composer to maximized panels and carries voice-call context into local conversations."],
+    "zh-CN": ["悬浮输入框与语音上下文", "2.36.0 为最大化面板加入悬浮输入框，并将语音通话上下文带入本地对话。"],
+    "zh-TW": ["懸浮輸入框與語音上下文", "2.36.0 在最大化面板加入懸浮輸入框，並將語音通話上下文帶入本機對話。"],
+    es: ["Escritura flotante y contexto de voz", "La versión 2.36.0 añade un cuadro de escritura a los paneles maximizados y conserva el contexto de voz en conversaciones locales."],
+    ja: ["フローティング入力欄と音声コンテキスト", "バージョン 2.36.0 では最大化パネルに入力欄が追加され、音声通話の内容をローカル会話に引き継げます。"],
+    ko: ["플로팅 입력창과 음성 맥락", "버전 2.36.0은 최대화 패널에 입력창을 추가하고 음성 통화 맥락을 로컬 대화에 이어줍니다."],
+  } },
+  { date: "2026-11-23", url: "https://antigravity.google/docs/changelog?tab=hub&version=2.35.0", text: {
+    ar: ["سجلّ محادثات غير محدود", "يلغي الإصدار 2.35.0 الحدّ الافتراضي البالغ 500 محادثة، ويضيف واجهة لإدارة المحادثات والبحث في مخرجات HTML بملء الصفحة."],
+    en: ["Unlimited conversation history", "Version 2.35.0 removes the default 500-conversation limit, adds a conversation management API and search in full-page HTML artifacts."],
+    "zh-CN": ["对话历史不再默认限于 500 条", "2.35.0 取消默认的 500 条对话清理上限，新增对话管理 API 和全页 HTML 内容搜索。"],
+    "zh-TW": ["對話紀錄預設不再限於 500 條", "2.35.0 取消預設的 500 條對話清理上限，新增對話管理 API 與全頁 HTML 內容搜尋。"],
+    es: ["Historial de conversaciones ilimitado", "La versión 2.35.0 elimina el límite predeterminado de 500 conversaciones y añade una API de gestión y búsqueda en artefactos HTML."],
+    ja: ["会話履歴の上限を撤廃", "バージョン 2.35.0 では既定の 500 件の会話上限を撤廃し、会話管理 API と HTML アーティファクト検索を追加しました。"],
+    ko: ["대화 기록 기본 제한 해제", "버전 2.35.0은 기본 500개 대화 제한을 없애고 대화 관리 API와 HTML 아티팩트 검색을 추가했습니다."],
+  } },
+  { date: "2026-11-17", url: "https://antigravity.google/docs/changelog?tab=hub&version=2.33.0", text: {
+    ar: ["اتصالات SSH وطلبات دمج GitHub", "يتيح الإصدار 2.33.0 الاتصال بأجهزة Linux عن بُعد عبر SSH وعرض حالة طلبات الدمج في التطبيق."],
+    en: ["SSH and GitHub pull requests", "Version 2.33.0 adds remote Linux connections over SSH and GitHub pull request status in the app."],
+    "zh-CN": ["支持 SSH 和 GitHub PR 状态", "2.33.0 支持通过 SSH 连接远程 Linux，并在应用内查看 GitHub 拉取请求状态。"],
+    "zh-TW": ["支援 SSH 與 GitHub PR 狀態", "2.33.0 支援透過 SSH 連接遠端 Linux，並在應用程式內查看 GitHub 拉取請求狀態。"],
+    es: ["SSH y solicitudes de GitHub", "La versión 2.33.0 añade conexiones SSH a Linux remoto y el estado de solicitudes de GitHub en la aplicación."],
+    ja: ["SSH と GitHub PR に対応", "バージョン 2.33.0 でリモート Linux への SSH 接続と GitHub プルリクエストの状態表示が追加されました。"],
+    ko: ["SSH 및 GitHub PR 지원", "버전 2.33.0에서 원격 Linux SSH 연결과 앱 내 GitHub 풀 리퀘스트 상태 확인을 지원합니다."],
+  } },
+  { date: "2026-10-07", url: "https://antigravity.google/changelog?version=2.21.1", text: {
+    ar: ["البحث في المحادثات والأتمتة", "يتيح الإصدار 2.21.1 البحث في محتوى المحادثات، ويغيّر اسم المهام المجدولة إلى «عمليات الأتمتة»."],
+    en: ["Conversation search and Automations", "Version 2.21.1 adds content search for conversations and renames Scheduled Tasks to Automations."],
+    "zh-CN": ["对话搜索与自动化", "2.21.1 支持按内容搜索对话，定时任务也更名为 Automations。"],
+    "zh-TW": ["對話搜尋與自動化", "2.21.1 支援依內容搜尋對話，排程任務也更名為 Automations。"],
+    es: ["Búsqueda y automatizaciones", "La versión 2.21.1 permite buscar en conversaciones y cambia el nombre de tareas programadas a Automations."],
+    ja: ["会話検索と自動化", "バージョン 2.21.1 で会話内容の検索が追加され、定期タスクは Automations に名称変更されました。"],
+    ko: ["대화 검색과 자동화", "버전 2.21.1에서 대화 내용 검색이 추가되고 예약 작업의 이름이 Automations로 바뀌었습니다."],
+  } },
+  { date: "2026-05-19", url: "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/", text: {
+    ar: ["Antigravity 2.0 وواجهتا CLI وSDK", "قدّمت Google تطبيقًا مستقلًا لسطح المكتب لتشغيل الوكلاء بالتوازي، إلى جانب واجهة سطر الأوامر وحزمة تطوير Antigravity."],
+    en: ["Antigravity 2.0, CLI and SDK", "Google introduced a standalone desktop app for parallel agents, alongside the Antigravity CLI and SDK."],
+    "zh-CN": ["Antigravity 2.0、CLI 和 SDK 发布", "Google 推出支持多智能体并行的独立桌面应用，同时介绍了 Antigravity CLI 和 SDK。"],
+    "zh-TW": ["Antigravity 2.0、CLI 和 SDK 發布", "Google 推出支援多智慧體並行的獨立桌面應用，並介紹 Antigravity CLI 和 SDK。"],
+    es: ["Antigravity 2.0, CLI y SDK", "Google presentó una aplicación de escritorio para agentes paralelos, junto con Antigravity CLI y SDK."],
+    ja: ["Antigravity 2.0、CLI、SDK を発表", "Google は複数エージェントを並行実行できるデスクトップアプリと CLI、SDK を発表しました。"],
+    ko: ["Antigravity 2.0, CLI 및 SDK 출시", "Google이 여러 에이전트를 병렬 실행하는 데스크톱 앱과 CLI, SDK를 선보였습니다."],
+  } },
+  { date: "2025-12-17", url: "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-3-flash/", text: {
+    ar: ["إطلاق Gemini 3 Flash", "بدأت Google إتاحة Gemini 3 Flash لمستخدمي Antigravity."],
+    en: ["Gemini 3 Flash arrives", "Google began rolling out Gemini 3 Flash to Antigravity users."],
+    "zh-CN": ["Gemini 3 Flash 上线", "Google 开始向 Antigravity 用户推出 Gemini 3 Flash。"],
+    "zh-TW": ["Gemini 3 Flash 上線", "Google 開始向 Antigravity 使用者推出 Gemini 3 Flash。"],
+    es: ["Llega Gemini 3 Flash", "Google comenzó a implementar Gemini 3 Flash para usuarios de Antigravity."],
+    ja: ["Gemini 3 Flash が登場", "Google は Antigravity ユーザー向けに Gemini 3 Flash の提供を開始しました。"],
+    ko: ["Gemini 3 Flash 출시", "Google이 Antigravity 사용자에게 Gemini 3 Flash를 제공하기 시작했습니다."],
+  } },
+  { date: "2025-11-18", url: "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/a-new-era-of-intelligence-with-gemini-3/", text: {
+    ar: ["إطلاق Antigravity", "قدّمت Google منصة تطوير مبنية حول الوكلاء ضمن إصدار معاينة عام."],
+    en: ["Antigravity launches", "Google introduced Antigravity as an agent-first development platform in public preview."],
+    "zh-CN": ["Antigravity 发布", "Google 发布以智能体为中心的开发平台 Antigravity 公开预览版。"],
+    "zh-TW": ["Antigravity 發布", "Google 發布以智慧體為核心的開發平台 Antigravity 公開預覽版。"],
+    es: ["Lanzamiento de Antigravity", "Google presentó Antigravity como plataforma de desarrollo centrada en agentes en vista previa pública."],
+    ja: ["Antigravity を公開", "Google はエージェントを中心とする開発プラットフォーム Antigravity の公開プレビューを開始しました。"],
+    ko: ["Antigravity 공개", "Google이 에이전트 중심 개발 플랫폼 Antigravity의 공개 미리보기를 시작했습니다."],
+  } },
+];

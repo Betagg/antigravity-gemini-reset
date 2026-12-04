@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-20T07:35:55.516366+00:00",
+  "weeklyOverride": {
+    "weekStart": "2026-11-15T16:00:00.000Z",
+    "resetId": "2122836883877347836",
+    "percentage": 77,
+    "adjustedAt": "2026-11-21T04:47:02Z"
+  },
+  "signals": [
+    {
+      "kind": "model-launch",
+      "at": "2026-11-18T21:35:26Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "label": "Gemini 4 Neon",
+      "multiplier": 1.15
+    },
+    {
+      "kind": "quota-discussion",
+      "at": "2026-11-20T04:10:16Z",
+      "url": "https://x.com/_mohansolo/status/2123629978311078311",
+      "label": "Varun \u00b7 quota discussion",
+      "multiplier": 1.15
+    }
+  ]
+}

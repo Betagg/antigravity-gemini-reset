@@ -1,0 +1,10 @@
+{
+  "reviewedAt": "2026-10-29",
+  "reportsReviewedAt": "2026-11-28",
+  "faqModifiedAt": "2026-12-03",
+  "guides": {
+    "antigravity-quota-reset-time": { "published": "2026-10-29", "reviewed": "2026-11-28" },
+    "antigravity-usage-limits": { "published": "2026-11-15", "reviewed": "2026-11-28" },
+    "gemini-reset": { "published": "2026-11-24", "reviewed": "2026-12-03" }
+  }
+}
