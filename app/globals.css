@@ -739,6 +739,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}.hero{gr
   gap: 5px;
 }
 .forecast-applause-button {
+  position: relative;
+  isolation: isolate;
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -748,6 +750,9 @@ main{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}.hero{gr
   border-radius: 99px;
   background: var(--paper);
   color: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 140ms ease, background 140ms ease, box-shadow 140ms ease;
 }
 .forecast-applause-button:hover:not(:disabled),
 .forecast-applause-button[data-clapped="true"] {
@@ -756,6 +761,71 @@ main{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}.hero{gr
 .forecast-applause-button:focus-visible {
   outline: 2px solid var(--reset-gold);
   outline-offset: 2px;
+}
+.forecast-applause-button:active:not(:disabled) {
+  transform: translateY(1px) scale(.94);
+  box-shadow: inset 0 1px 3px #95702b24;
+}
+.forecast-applause-icon,
+.forecast-applause-value {
+  display: inline-block;
+}
+.forecast-applause-icon[data-animate="true"] {
+  animation: forecast-clap 380ms ease-out;
+}
+.forecast-applause-value[data-animate="true"] {
+  animation: forecast-count-pop 260ms ease-out;
+}
+.forecast-applause-count {
+  min-width: 1ch;
+  font-variant-numeric: tabular-nums;
+}
+.forecast-applause-feedback {
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+}
+.forecast-applause-ring {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #d7ba76;
+  border-radius: 99px;
+  animation: forecast-clap-ring 540ms ease-out both;
+}
+.forecast-applause-increment {
+  position: absolute;
+  inset-inline-end: 5px;
+  top: -9px;
+  color: #966b20;
+  font: 600 13px/1.2 system-ui, sans-serif;
+  animation: forecast-clap-rise 700ms ease-out both;
+}
+@keyframes forecast-clap {
+  0% { transform: rotate(0) scale(1); }
+  30% { transform: rotate(-17deg) scale(1.22); }
+  60% { transform: rotate(12deg) scale(1.12); }
+  82% { transform: rotate(-5deg) scale(1.05); }
+  100% { transform: rotate(0) scale(1); }
+}
+@keyframes forecast-count-pop {
+  0% { transform: translateY(2px); opacity: .65; }
+  55% { transform: translateY(-1px); opacity: 1; }
+  100% { transform: translateY(0); }
+}
+@keyframes forecast-clap-ring {
+  0% { transform: scale(1); opacity: .65; }
+  100% { transform: scale(1.3, 1.5); opacity: 0; }
+}
+@keyframes forecast-clap-rise {
+  0% { transform: translateY(3px) scale(.8); opacity: 0; }
+  20% { transform: translateY(-3px) scale(1); opacity: 1; }
+  65% { opacity: 1; }
+  100% { transform: translateY(-18px); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .forecast-applause-ring { display: none; }
+  .forecast-applause-button:active:not(:disabled) { transform: none; }
+  .forecast-applause-increment { top: -18px; }
 }
 .forecast-applause-count,
 .forecast-applause-error {
@@ -772,6 +842,9 @@ main{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}.hero{gr
 :root[data-theme="dark"] .forecast-applause-button:hover:not(:disabled),
 :root[data-theme="dark"] .forecast-applause-button[data-clapped="true"] {
   background: #483821;
+}
+:root[data-theme="dark"] .forecast-applause-increment {
+  color: #edca7c;
 }
 .announcement-forecast-record a {
   display: inline-flex;

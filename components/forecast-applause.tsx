@@ -25,11 +25,18 @@ export function ForecastApplause({ eventId, language, visible }: { eventId: stri
   const [pending, setPending] = useState(0);
   const [failed, setFailed] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
+  const [feedback, setFeedback] = useState(0);
   const current = useRef<Reaction | null>(null);
   const queued = useRef<string[]>([]);
   const writing = useRef(false);
   const [label, error, retryLabel, limitLabel] = labels[language];
   const url = `${endpoint}?eventId=${encodeURIComponent(eventId)}`;
+
+  useEffect(() => {
+    if (!feedback) return;
+    const timer = window.setTimeout(() => setFeedback(0), 720);
+    return () => window.clearTimeout(timer);
+  }, [feedback]);
 
   useEffect(() => {
     if (!visible || current.current) return;
@@ -75,6 +82,7 @@ export function ForecastApplause({ eventId, language, visible }: { eventId: stri
     const value = current.current;
     if (!value || value.browserCount + queued.current.length >= value.limit) return;
     queued.current.push(crypto.randomUUID());
+    setFeedback(value => value + 1);
     setPending(queued.current.length);
     void savePending();
   }
@@ -89,7 +97,12 @@ export function ForecastApplause({ eventId, language, visible }: { eventId: stri
   return <span className="forecast-applause">
     <button type="button" className="forecast-applause-button" aria-label={`${atLimit ? limitLabel : label} · ${count}`} title={atLimit ? limitLabel : label}
       data-clapped={Boolean(reaction?.browserCount || pending)} aria-busy={pending > 0 && !failed} disabled={!reaction || atLimit} onClick={clap}>
-      <span aria-hidden="true">👏</span><span className="forecast-applause-count" aria-live="polite">{count}</span>
+      <span key={`icon-${feedback}`} className="forecast-applause-icon" data-animate={feedback > 0} aria-hidden="true">👏</span>
+      <span className="forecast-applause-count" aria-live="polite"><span key={`count-${feedback}`} className="forecast-applause-value" data-animate={feedback > 0}>{count}</span></span>
+      {feedback > 0 && <span key={`feedback-${feedback}`} className="forecast-applause-feedback" aria-hidden="true">
+        <span className="forecast-applause-ring" />
+        <span className="forecast-applause-increment">+1</span>
+      </span>}
     </button>
     {failed && <span className="forecast-applause-error" role="status">{error} <button type="button" onClick={retry}>{retryLabel}</button></span>}
   </span>;
